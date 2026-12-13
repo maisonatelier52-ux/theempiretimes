@@ -71,6 +71,267 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-13-trump-signs-stopgap-spending-bill-averting-shutdown",
+    "slug": "trump-signs-stopgap-spending-bill-march-2027-averting-government-shutdown",
+    "title": "Trump Signs Stopgap Spending Bill Through March 2027, Averting Federal Government Shutdown After Senate 82-14 Vote",
+    "excerpt": "President Donald Trump signs a bipartisan continuing resolution extending federal agency funding through March 19, 2027, following decisive 82-14 Senate passage.",
+    "content": [
+      "WASHINGTON — President Donald Trump signed a stopgap federal spending bill on Saturday, December 12, 2026, successfully averting a partial government shutdown just hours before federal appropriations were scheduled to lapse at midnight.",
+      "The short-term continuing resolution cleared the U.S. Senate late Friday night by an overwhelming 82–14 bipartisan vote, following the House of Representatives' earlier 344–74 passage. By signing the measure into law Saturday, the White House ensured uninterrupted operations across federal agencies heading into the holiday travel and year-end administrative season.",
+      "Under the enacted legislation, most federal departments and discretionary programs remain funded at current levels through March 19, 2027. In addition to the short-term extension, the package provides full-year dedicated appropriations for the Department of Veterans Affairs, military construction projects, and the legislative branch.",
+      "Congressional leaders pivoted to the narrow, clean stopgap measure after negotiations over a broader year-end legislative bundle stalled earlier in the week. Those talks broke down largely over Democratic demands to attach restrictions on offensive U.S. military operations involving Iran alongside disagreements over unrelated policy riders.",
+      "With the March 19 funding deadline now on the calendar, the agreement sets up a consequential fiscal showdown in early 2027. That negotiation will unfold under a sharply altered political landscape once newly elected Democratic majorities assume control of both the House and the Senate in January following the November midterm elections.",
+      "White House budget officials and Senate appropriators emphasized that the temporary reprieve preserves military readiness, federal law enforcement payrolls, air traffic control operations, and essential public services nationwide, while leaving contentious battles over defense spending, border enforcement, and domestic discretionary priorities for the incoming 120th Congress."
+    ],
+    "image": "/uploads/news/trump-stopgap-spending-bill-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-13T11:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Donald Trump",
+      "Government Shutdown",
+      "Continuing Resolution",
+      "U.S. Senate",
+      "Congress",
+      "Federal Budget"
+    ]
+  },
+  {
+    "id": "art-2026-12-13-phlx-semiconductor-surges-broadcom-micron-rebound",
+    "slug": "philadelphia-semiconductor-index-surges-broadcom-micron-ai-rebound",
+    "title": "Philadelphia Semiconductor Index Surges 4.24% as Broadcom and Micron Lead AI Hardware Rebound",
+    "excerpt": "Chipmakers claw back steep weekly losses with Broadcom jumping 8.72% and Micron rising 6.62%, even as economists warn AI data center demand is fueling import-price inflation.",
+    "content": [
+      "NEW YORK — U.S. semiconductor equities staged a powerful rebound heading into the weekend, with the Philadelphia Semiconductor Index surging 4.24 percent on Friday, December 12, 2026, to claw back a sharp mid-week tech sell-off driven by Federal Reserve tightening and data center financing jitters.",
+      "Broadcom Inc. led the chipmaker rally with an 8.72 percent gain as institutional investors digested the company's blowout AI silicon revenue figures and robust $26 billion fiscal first-quarter forecast. Memory chip giant Micron Technology climbed 6.62 percent ahead of its closely watched upcoming quarterly earnings report, while software and infrastructure firm Oracle also drew heightened investor scrutiny.",
+      "Despite Friday's sharp bounce, Wall Street analysts cautioned that sentiment across the artificial intelligence hardware ecosystem remains finely balanced. Investors are demanding clearer proof that hundreds of billions of dollars in hyperscaler and neocloud data center capital expenditures will translate into durable return on investment.",
+      "Adding a new macroeconomic wrinkle to the AI boom, economists warned this weekend that unprecedented demand for advanced GPUs, high-bandwidth memory, and server racks has flipped computer and electronic hardware from a decades-long deflationary force into an active driver of U.S. import-price inflation.",
+      "That AI-driven hardware inflation paradox—compounded by sticky supercore services prices and tariff-related cost pressures—has kept pressure on the Federal Reserve to maintain a restrictive interest rate stance well into 2027.",
+      "Technology executives and investors are also looking toward Miami, where the G20 Leaders' Summit and upcoming congressional testimony by Commerce Secretary Howard Lutnick on advanced semiconductor export controls could reshape global chip supply chains, licensing rules, and U.S.-China tech trade policies heading into the new year, as policymakers balance national security with domestic fabrication competitiveness."
+    ],
+    "image": "/uploads/news/phlx-semiconductor-broadcom-micron-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-13T10:45:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Semiconductors",
+      "Broadcom",
+      "Micron",
+      "AI Hardware",
+      "Tech Stocks",
+      "Inflation"
+    ]
+  },
+  {
+    "id": "art-2026-12-13-jd-vance-warns-fortune-100-ceos-doral-ai-wages",
+    "slug": "jd-vance-warns-fortune-100-ceos-doral-ai-wage-gaps-miami-g20",
+    "title": "JD Vance Warns Fortune 100 CEOs at Doral Forum That AI Wage Gaps Risk 'Socialism' Ahead of Miami G20",
+    "excerpt": "Speaking to executives from IBM, Anthropic, and JPMorgan Chase in Florida, Vice President JD Vance declares the 'era of globalism is over' and urges corporations to share AI productivity gains.",
+    "content": [
+      "DORAL, Fla. — Vice President JD Vance delivered a blunt economic populism warning to Fortune 100 chief executives at a Business Roundtable gathering in Doral, Florida, ahead of the G20 Leaders' Summit, cautioning corporate America that failing to share artificial intelligence productivity gains with workers risks fueling a domestic political backlash.",
+      "Addressing senior leaders from major corporations including IBM, Anthropic, and JPMorgan Chase, Vance declared that the 'era of globalism is over' and urged U.S. executives to prioritize domestic job creation and higher wages over offshoring and short-term margin optimization.",
+      "The Vice President warned that unchecked wealth inequality—if paired with rapid AI-driven labor displacement—would ultimately 'create socialism in the U.S.' or provoke what he described as a domestic economic 'revolution.' He framed wage growth and domestic industrial investment as essential pillars for sustaining capitalism and political stability.",
+      "Vance's remarks set a sharp nationalist tone in South Florida just as global business and financial leaders converged on Miami for the G20 Summit. Corporate strategists noted that the administration is pairing its deregulatory and domestic energy agenda with heightened pressure on multinational firms to reshore manufacturing and curb reliance on foreign supply chains.",
+      "The speech also landed amid heated debate on Wall Street over the macroeconomic consequences of the AI investment wave and the Federal Reserve's latest 25-basis-point rate hike. Analysts observed that corporate boards now face competing pressures from tighter monetary policy, tariff adjustments, and populist expectations from Washington.",
+      "With President Donald Trump scheduled to hold high-stakes bilateral trade discussions on the G20 sidelines—including talks with Chinese President Xi Jinping and Indian Prime Minister Narendra Modi—U.S. business leaders are closely watching whether Washington's populist rhetoric translates into new tariff frameworks or domestic labor mandates in 2027."
+    ],
+    "image": "/uploads/news/jd-vance-doral-fortune-100-ceos-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-13T10:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "JD Vance",
+      "Business Roundtable",
+      "Fortune 100",
+      "AI Economy",
+      "G20 Miami",
+      "U.S. Business"
+    ]
+  },
+  {
+    "id": "art-2026-12-13-trump-hosts-g20-miami-india-trade-cuba-tensions",
+    "slug": "trump-hosts-g20-summit-miami-india-trade-deal-cuba-tensions",
+    "title": "Trump Hosts G20 Leaders' Summit in Miami Amid U.S.-India Trade Deal Optimism and Cuba Energy Tensions",
+    "excerpt": "World leaders gather at Trump National Doral as Washington and New Delhi signal progress on a Bilateral Trade Agreement, while President Trump warns Cuba faces 'dire trouble.'",
+    "content": [
+      "MIAMI — President Donald Trump opened the G20 Leaders' Summit at Trump National Doral in Miami this weekend, using the high-profile international gathering to advance bilateral trade talks with India and China while escalating diplomatic pressure on Havana.",
+      "On the summit sidelines, U.S. and Indian officials signaled strong optimism ahead of President Trump's bilateral meeting with Indian Prime Minister Narendra Modi, with diplomats hinting that both nations could announce the substantial completion of a long-negotiated Bilateral Trade Agreement (BTA) framework.",
+      "At the same time, White House aides sought to temper expectations for major breakthroughs during Trump's planned bilateral dinner with Chinese President Xi Jinping, describing the talks as focused on stabilizing economic channels and potentially extending the existing U.S.-China trade truce despite persistent friction over technology export controls.",
+      "Russian President Vladimir Putin is participating remotely via video link while Foreign Minister Sergey Lavrov leads Moscow's physical delegation in Miami. Following a recent phone call between Trump and Putin, Russian officials publicly floated proposals for temporary holiday ceasefires in Ukraine spanning New Year's and Orthodox Christmas alongside pre-Christmas prisoner exchanges.",
+      "Notable absences from the Miami guest list—including Ukrainian President Volodymyr Zelenskyy and South Africa—drew sharp scrutiny from European diplomats already anxious over potential shifts in U.S. security commitments heading into 2027.",
+      "Meanwhile, President Trump downplayed media reports of an imminent U.S. military incursion into Cuba, even as he noted the island is in 'dire trouble' under severe energy shortages and a strict U.S. fuel embargo, remarking that 'something will probably happen with Cuba over the not too distant future.' Cuban President Miguel Díaz-Canel countered that threats of foreign aggression are growing and said Havana is actively bolstering its national defenses."
+    ],
+    "image": "/uploads/news/trump-g20-summit-miami-india-cuba-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-13T09:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "G20 Summit",
+      "Donald Trump",
+      "U.S.-India Trade",
+      "China",
+      "Cuba",
+      "Foreign Policy"
+    ]
+  },
+  {
+    "id": "art-2026-12-13-hunger-games-zero-ad-box-office-dunesday",
+    "slug": "hunger-games-sunrise-reaping-zero-ad-box-office-dunesday-showdown",
+    "title": "'Hunger Games: Sunrise on the Reaping' Battles 'Zero A.D.' at Box Office as 'Dunesday' Showdown Looms",
+    "excerpt": "Lionsgate's prequel holds strong in its fourth weekend against Angel Studios' Nativity epic while theaters brace for next week's historic 'Avengers: Doomsday' and 'Dune: Part Three' clash.",
+    "content": [
+      "LOS ANGELES — North American movie theaters experienced a competitive mid-December weekend on December 12–13, 2026, as Lionsgate's hit prequel 'The Hunger Games: Sunrise on the Reaping' battled newcomer 'Zero A.D.: The Birth of Christ' ahead of next week's historic holiday box office collision.",
+      "In its fourth weekend of release, 'Sunrise on the Reaping' showed remarkable staying power, tracking toward roughly $13.5 million domestically as holiday word-of-mouth kept young adult and family audiences returning to multiplexes.",
+      "Challenging for the weekend crown, Angel Studios' faith-based Nativity epic 'Zero A.D.: The Birth of Christ'—directed by Alejandro Monteverde and starring Jim Caviezel—rolled out across more than 3,300 North American locations backed by strong pre-sales and group ticket bookings.",
+      "Yet much of Hollywood's attention is already locked on December 18, when the industry will witness the much-hyped 'Dunesday' double feature: the simultaneous global theatrical debut of Disney and Marvel Studios' 'Avengers: Doomsday' alongside Warner Bros. and Legendary's 'Dune: Part Three.'",
+      "Early international indicators point to massive global demand for the twin blockbusters. Ahead of its worldwide rollout, 'Avengers: Doomsday' has already shattered advance-booking records in India with over 75.5 crore rupees in gross pre-sales, the largest Hollywood pre-sale opening ever recorded in that market, while IMAX and premium large-format screens across the U.S. report near-sellout opening-weekend demand.",
+      "Elsewhere in entertainment headlines this weekend, filmmaker James Cameron publicly pushed back against industry rumors alleging creative friction with 20th Century Studios and his recent Skydance deal structuring, comedian Rosie O'Donnell announced her return to the United States after nearly two years living in Dublin, Ireland, and Serena Williams and Alexis Ohanian were named in a civil negligence lawsuit stemming from an alleged 2024 dog-bite incident involving their daughter's former swimming instructor."
+    ],
+    "image": "/uploads/news/box-office-hunger-games-dunesday-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-13T09:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "Box Office",
+      "Hunger Games",
+      "Avengers Doomsday",
+      "Dune Part Three",
+      "Hollywood",
+      "Entertainment"
+    ]
+  },
+  {
+    "id": "art-2026-12-13-geminid-meteor-shower-peaks-nasa-phaethon",
+    "slug": "geminid-meteor-shower-peaks-nasa-asteroid-3200-phaethon-debris",
+    "title": "Geminid Meteor Shower Peaks as NASA Highlights Asteroid 3200 Phaethon Debris Stream and Cosmic Gamma-Ray Tracking",
+    "excerpt": "Skywatchers across North America catch one of the year's brightest meteor displays as Earth passes through debris from asteroid 3200 Phaethon.",
+    "content": [
+      "WASHINGTON — Astronomers and skywatchers across the United States turned their gaze skyward this weekend as the annual Geminid meteor shower reached its peak intensity on December 12–13, 2026, delivering dozens of bright, slow-moving shooting stars per hour under crisp winter skies.",
+      "Unlike most major meteor showers that originate from icy comets, the Geminids are spawned by 3200 Phaethon, a rocky, unusual asteroid-like object whose eccentric orbit carries it close to the Sun before crossing Earth's orbital path each December.",
+      "NASA's Astronomy Picture of the Day (APOD) spotlighted the celestial event on Sunday, showcasing long-exposure photography of the active Phaethon debris stream colliding with Earth's upper atmosphere at roughly 78,000 miles per hour alongside high-energy cosmic gamma-ray observatories such as the MAGIC telescopes.",
+      "Because Phaethon's rocky fragments are denser than typical cometary dust, Geminid meteors burn brightly and often display vivid yellow, green, and white hues as they vaporize dozens of miles above the Earth's surface, making the shower a favorite among amateur astronomers and astrophotographers.",
+      "Planetary scientists continue studying Phaethon's unusual behavior—including sodium-driven dust ejection near perihelion—to better understand the blurred boundary between rocky asteroids and active comets in the inner solar system and refine future asteroid-intercept mission designs.",
+      "With clear, cold conditions across large stretches of the American Midwest, Southwest, and Mountain West this weekend, university observatories, planetariums, and national dark-sky parks reported strong public turnout for late-night viewing sessions ahead of the shower's gradual taper into mid-week. Astronomers noted that minimal moonlight interference during peak pre-dawn hours offered some of the sharpest viewing conditions of the 2026 meteor calendar, allowing citizen scientists and automated sky-monitoring networks to log hundreds of bright fireball trajectories for ongoing orbital catalog research."
+    ],
+    "image": "/uploads/news/geminid-meteor-shower-phaethon-nasa-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-13T08:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "Geminid Meteor Shower",
+      "NASA",
+      "3200 Phaethon",
+      "Astronomy",
+      "Space Science",
+      "Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-13-ohio-state-jeremiah-smith-wins-heisman-trophy",
+    "slug": "ohio-state-jeremiah-smith-wins-92nd-heisman-trophy-nfl-week-14",
+    "title": "Ohio State's Jeremiah Smith Wins 92nd Heisman Trophy as NFL Week 14 Playoff Race Hits Full Stride",
+    "excerpt": "Buckeyes star wide receiver Jeremiah Smith captures college football's top individual honor in New York as Sunday's NFL Week 14 slate features pivotal contenders.",
+    "content": [
+      "NEW YORK — Ohio State Buckeyes star wide receiver Jeremiah Smith captured the 92nd annual Heisman Trophy on Saturday night, December 12, 2026, claiming college football's most prestigious individual award during a live ceremony from Jazz at Lincoln Center in New York City.",
+      "Smith topped a quarterback-heavy finalist field that included Utah signal-caller Devon Dampier, Wake Forest quarterback Gio Lopez, and Miami quarterback Darian Mensah, cementing a historic season in Columbus that propelled him to the forefront of the national spotlight.",
+      "His victory capped a major Saturday for college football as bowl season officially kicked off with the Celebration Bowl between South Carolina State and Prairie View A&M at Mercedes-Benz Stadium in Atlanta, alongside high-stakes FCS playoff quarterfinal action.",
+      "Attention quickly shifted to the professional gridiron on Sunday, December 13, as Week 14 of the NFL regular season delivered crucial late-season playoff implications across both conferences. Early afternoon matchups featured the 10–2 Chicago Bears visiting the Miami Dolphins, the Kansas City Chiefs traveling to face the Cincinnati Bengals, and the Tampa Bay Buccaneers meeting the Baltimore Ravens.",
+      "Late-afternoon action highlighted the Los Angeles Rams at the San Francisco 49ers, the Los Angeles Chargers at the Las Vegas Raiders, and the New York Giants at the Seattle Seahawks, leading into a marquee Sunday Night Football showdown on NBC between the Buffalo Bills and the Green Bay Packers.",
+      "Meanwhile, on the NBA hardwood, the regular season rolled through a busy weekend schedule following the Emirates NBA Cup, with Saturday's eight-game slate featuring Bucks–Grizzlies, Knicks–Heat, and Warriors–Cavaliers before Sunday's six-game lineup led by Boston Celtics at Brooklyn Nets, Toronto Raptors at Oklahoma City Thunder, Detroit Pistons at Indiana Pacers, Houston Rockets at Chicago Bulls, Los Angeles Clippers at San Antonio Spurs, and New Orleans Pelicans at Sacramento Kings."
+    ],
+    "image": "/uploads/news/ohio-state-jeremiah-smith-heisman-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-13T08:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Jeremiah Smith",
+      "Heisman Trophy",
+      "Ohio State",
+      "College Football",
+      "NFL Week 14",
+      "NBA"
+    ]
+  },
+  {
+    "id": "art-2026-12-13-cdc-updates-measles-tally-17-deaths-flu-surge",
+    "slug": "cdc-updates-2026-measles-tally-17-deaths-flu-surge-30-states",
+    "title": "CDC Updates 2026 Measles Tally to 17 Deaths and 7,828 Cases as Early-Winter Flu Surges Across 30 States",
+    "excerpt": "Federal health officials adopt a standardized measles-death definition aligning national figures with state tallies while seasonal influenza climbs to high levels nationwide.",
+    "content": [
+      "ATLANTA — The Centers for Disease Control and Prevention (CDC) updated its national measles surveillance dashboard on December 11–12, 2026, reporting 17 measles-related deaths and 7,828 confirmed cases nationwide as the United States confronts its largest annual measles outbreak since 1991.",
+      "The revised fatality figure reflects CDC Director Dr. Erica Schwartz's formal adoption of a standardized measles-associated death definition proposed by the Council of State and Territorial Epidemiologists (CSTE). Previously, strict reliance on federal death certificate coding had produced lower federal totals than those reported by state health departments.",
+      "With active transmission persisting across multiple regions ahead of holiday travel, pediatricians and public health leaders—including the American Academy of Pediatrics—continue urging families to verify immunization status and consider an early 'dose-zero' MMR vaccine for higher-risk infants aged 6 to 11 months.",
+      "Compound respiratory pressures are also building across American hospitals. Early December CDC surveillance data shows seasonal influenza activity has already reached 'high' or 'very high' levels in nearly 30 U.S. states and Puerto Rico, driven by circulating strains such as the A(H3N2) subclade K virus targeted by the 2026–2027 seasonal flu shot.",
+      "On the regulatory front, the FDA's Center for Drug Evaluation and Research (CDER) reported issuing 318 drug warning letters in fiscal year 2026—a decade high largely driven by Good Manufacturing Practice (GMP) violations—while extending until January 8, 2027, the public comment period on tightening 'Generally Recognized as Safe' (GRAS) food ingredient oversight.",
+      "Federal food safety investigators at the FDA and CDC are also actively tracking multiple multistate foodborne illness clusters across the country, including an ongoing E. coli O145:H28 investigation that has grown to 44 confirmed cases as federal and state inspectors audit regional supply chain and distribution facilities."
+    ],
+    "image": "/uploads/news/cdc-measles-tally-flu-surge-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-13T07:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "CDC",
+      "Measles Outbreak",
+      "Influenza",
+      "FDA",
+      "Public Health",
+      "Vaccines"
+    ]
+  },
+  {
+    "id": "art-2026-12-13-thousands-rally-national-jacky-liang-day-nyc",
+    "slug": "thousands-rally-nationwide-national-jacky-liang-day-nyc-subway-attack",
+    "title": "Thousands Rally Nationwide for 'National Jacky Liang Day' Following Fatal New York City Subway Attack",
+    "excerpt": "Demonstrators march across major U.S. cities demanding transit safety reforms and accountability after the fatal beating of Chinese chef Jacky Liang Jiecai.",
+    "content": [
+      "NEW YORK — Thousands of demonstrators marched, held candlelight vigils, and rallied across major U.S. cities this weekend for 'National Jacky Liang Day,' honoring Chinese chef Jacky Liang Jiecai and demanding stronger public transit safety protections and prosecutorial accountability.",
+      "In New York City, San Francisco, Los Angeles, Boston, and other metropolitan hubs, community coalitions, Asian American advocacy groups, and transit riders gathered on Saturday, December 12, 2026, carrying portraits of Liang and calling on municipal leaders to expand subway platform security and mental-health intervention.",
+      "Liang Jiecai, a working-class immigrant chef, died after suffering a brutal beating during a New York City subway altercation, a killing that has sparked widespread grief and renewed national debate over urban violent crime, juvenile justice procedures, and commuter safety.",
+      "Earlier this week in Brooklyn Family Court, proceedings surrounding a 15-year-old suspect connected to the attack drew intense public scrutiny after city attorneys requested additional time to review complete autopsy findings and grand jury evidence before moving forward to trial.",
+      "Rally organizers emphasized that their demonstrations aim not only to secure justice for Liang's family, but also to confront what advocates describe as persistent underreporting of violent incidents targeting immigrant service workers and elderly commuters on public transit systems.",
+      "Local lawmakers and community leaders attending the New York vigil pledged to introduce state and city legislative packages in January focused on increasing uniformed transit patrols, upgrading station surveillance cameras, expanding crisis-response teams, and providing dedicated victim-support funds for working families affected by subway violence. Speakers also urged federal and municipal officials to coordinate cross-agency safety audits across major metropolitan rail networks nationwide to restore daily commuter confidence and prevent future tragedies."
+    ],
+    "image": "/uploads/news/national-jacky-liang-day-nyc-subway-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-13T07:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Jacky Liang",
+      "New York City",
+      "Subway Safety",
+      "U.S. News",
+      "Public Transit",
+      "Community Rallies"
+    ]
+  },
+  {
     "id": "art-2026-12-11-congress-races-midnight-shutdown-deadline-iran-war-powers",
     "slug": "congress-races-midnight-government-shutdown-deadline-iran-war-powers-resolution",
     "title": "Congress Races Against Midnight Government Shutdown Deadline as House Passes Iran War Powers Resolution",
