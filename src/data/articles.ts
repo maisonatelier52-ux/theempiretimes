@@ -71,6 +71,268 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-15-congress-lame-duck-week-fisa-trump-g20",
+    "slug": "congress-final-lame-duck-week-fisa-surveillance-trump-g20-florida",
+    "title": "Congress Enters Final Lame-Duck Week Divided Over FISA Surveillance Powers as Trump Hosts G20 in Florida",
+    "excerpt": "Lawmakers confront unresolved surveillance disputes before Democrats take control of Congress in January while President Trump hosts world leaders at Trump National Doral and Mar-a-Lago.",
+    "content": [
+      "WASHINGTON — Congress entered its final lame-duck legislative week on December 14–15, 2026, with lawmakers sharply divided over federal surveillance authorities, even as President Donald Trump hosted global leaders in South Florida for the 21st G20 Leaders' Summit.",
+      "With newly elected Democratic majorities preparing to assume control of both the House and Senate in January, Republicans on Capitol Hill remain split over renewing key Foreign Intelligence Surveillance Act (FISA) spying powers. One GOP faction is demanding strict judicial warrant requirements before intelligence agencies can review intercepted communications involving Americans, while defense hawks warn such restrictions would hamper urgent national security operations.",
+      "Although lawmakers averted a partial government shutdown late last week by passing stopgap funding through March 19, 2027, unfinished business continues to pile up. In the Senate, lawmakers are also moving to abandon the nomination of Gen. Christopher LaNeve, a former aide to Defense Secretary Pete Hegseth, for a top Army post amid pushback inside Armed Services circles.",
+      "Meanwhile, President Trump turned South Florida into the center of global diplomacy this week, hosting the G20 Leaders' Summit at Trump National Doral Miami alongside a high-security dinner at Mar-a-Lago featuring performances by Andrea Bocelli.",
+      "Addressing assembled prime ministers and presidents at Mar-a-Lago, Trump remarked, 'You are the most powerful people in the world... I must be honest with you: there are a few I don't respect even in the slightest, but I will say most of them are unbelievable people,' underscoring his signature transactional style on the world stage.",
+      "The Florida pageantry contrasted sharply with Trump's domestic political headwinds following November's midterm elections, as the administration simultaneously pressed forward with executive hearings targeting Federal Reserve Governor Lisa Cook and braced for a contentious 120th Congress next month."
+    ],
+    "image": "/uploads/news/congress-lame-duck-fisa-g20-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-15T10:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Congress",
+      "FISA",
+      "Donald Trump",
+      "G20 Miami",
+      "Lame Duck",
+      "U.S. Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-15-openai-skydive-commerce-quantum-export-rules",
+    "slug": "openai-launches-skydive-voice-interface-commerce-quantum-export-rules",
+    "title": "OpenAI Launches 'Skydive' Voice-Controlled Computer Interface as Commerce Department Imposes Quantum Export Rules",
+    "excerpt": "OpenAI rolls out its hands-free Skydive interface for ChatGPT Pro and Business Premium users on the same day federal BIS export controls take effect for advanced quantum computing technology.",
+    "content": [
+      "SAN FRANCISCO — OpenAI officially launched 'Skydive' on December 14–15, 2026, introducing a next-generation voice-controlled computer interface designed to execute complex desktop workflows strictly through spoken commands.",
+      "Built to respond significantly faster than earlier voice-assistant tools, Skydive enables users to manage email inboxes, schedule calendar appointments, manipulate files, and even construct 3D models hands-free. The rollout initially targets ChatGPT Pro and Business Premium subscribers as OpenAI intensifies its push into enterprise productivity.",
+      "On the regulatory front, the U.S. Department of Commerce's Bureau of Industry and Security (BIS) brought sweeping new national security export controls into effect on Tuesday, December 15, establishing worldwide licensing requirements for advanced quantum computing systems and specialized semiconductor components.",
+      "Federal officials stated that the interim final rule is designed to prevent foreign adversaries from acquiring fault-tolerant quantum architectures capable of breaking military-grade encryption. Simultaneously, the White House unveiled a bilateral Technology Prosperity Deal with Argentina focused on trusted 5G/6G networks, critical minerals supply chains, and superintelligence infrastructure.",
+      "Across Wall Street, however, technology investors continued weighing valuation risks and a potential macroeconomic 'crowding-out effect' from unprecedented AI capital expenditures.",
+      "Economists and market strategists warned that massive capital, semiconductor fabrication, and power-grid allocation toward hyperscale AI data centers is creating a lopsided industrial landscape—one that props up marquee chip suppliers and cloud operators while risking tighter credit, higher borrowing costs, and slower growth for non-tech manufacturing and consumer sectors heading into 2027. Meanwhile, enterprise software buyers are closely tracking whether voice-first agents like Skydive can deliver measurable productivity returns."
+    ],
+    "image": "/uploads/news/openai-skydive-quantum-export-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-15T10:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "OpenAI",
+      "Skydive",
+      "Quantum Computing",
+      "Export Controls",
+      "AI Infrastructure",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-15-us-vietnam-india-trade-deals-boeing-g20",
+    "slug": "us-seals-19-billion-vietnam-aircraft-trade-package-india-pact-g20",
+    "title": "U.S. Seals $19 Billion Vietnam Aircraft & Trade Package Alongside India Interim Pact at Miami G20",
+    "excerpt": "Commercial agreements with Hanoi include over 20 Boeing 777 aircraft and broad tariff eliminations while Washington and New Delhi conclude interim bilateral trade talks.",
+    "content": [
+      "MIAMI — The United States concluded two major commercial and trade breakthroughs on the sidelines of the G20 Leaders' Summit in Florida on December 14–15, 2026, locking in a $19 billion-plus commercial package with Vietnam alongside an interim bilateral trade agreement with India.",
+      "Under the U.S.–Vietnam agreement announced during meetings with Vietnamese President To Lam, Hanoi pledged to eliminate tariffs on nearly all U.S. industrial and agricultural exports—including chemicals, machinery, and farm commodities—while committing to multi-billion-dollar purchases of American aerospace, energy, and defense equipment.",
+      "The centerpiece of the Vietnam package includes commercial aviation orders exceeding $19 billion featuring more than 20 Boeing 777 widebody aircraft and CFM International engines, alongside a technology cooperation memorandum of understanding signed by Meta Platforms.",
+      "In parallel negotiations, U.S. Trade Representative Jamieson Greer and Indian Commerce Minister Piyush Goyal announced the substantial conclusion of an Interim India–U.S. Bilateral Trade Agreement following bilateral talks between President Donald Trump and Prime Minister Narendra Modi.",
+      "The interim pact expands mutual market access and establishes a framework aimed at reaching $500 billion in annual bilateral trade by 2030, delivering a major commercial boost for American manufacturers, energy exporters, and agricultural producers across the Midwest and Gulf Coast, while signaling Washington's broader push toward bilateral trade frameworks.",
+      "Meanwhile, corporate treasurers, equity analysts, and bond traders remained focused on Federal Reserve policy after St. Louis Fed President Alberto Musalem and Minneapolis Fed President Neel Kashkari reiterated that stubborn inflation remains a central hurdle—keeping U.S. Treasury yields and the dollar elevated as major year-end economic outlooks from Fitch Ratings and the UCLA Anderson Forecast flag structural bottlenecks and high debt-financing reliance heading into 2027."
+    ],
+    "image": "/uploads/news/us-vietnam-india-trade-boeing-g20-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-15T09:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Boeing",
+      "U.S.-Vietnam Trade",
+      "U.S.-India Trade",
+      "G20 Miami",
+      "Federal Reserve",
+      "Business"
+    ]
+  },
+  {
+    "id": "art-2026-12-15-g20-miami-wto-divide-xi-jinping-putin",
+    "slug": "g20-summit-miami-wto-trade-divide-xi-jinping-putin-remote",
+    "title": "G20 Summit in Miami Faces Consensus Divide Over WTO Trade Rules as Xi Jinping Criticizes Tariffs and Putin Speaks Remotely",
+    "excerpt": "Disputes over World Trade Organization language threaten the first G20 summit without a joint communique since 2008 as China, Europe, and Russia clash on trade and Ukraine.",
+    "content": [
+      "MIAMI — The 2026 G20 Leaders' Summit at Trump National Doral in Miami entered its second day on December 15, 2026, facing the prospect of concluding without a traditional joint leaders' declaration for the first time since the forum's 2008 inception.",
+      "Deep divisions erupted over U.S.-drafted language concerning energy policy and World Trade Organization (WTO) rules, raising expectations that Washington could be forced to issue a unilateral 'Chair's statement' rather than a consensus communique. Under President Donald Trump's 'America First' stewardship, the summit has pivoted sharply away from multilateral development pledges toward bilateral transactional deals.",
+      "Chinese President Xi Jinping, appearing alongside Trump in the summit's official family photo and plenary sessions, used his opening remarks to deliver a pointed rebuke of tariff barriers and economic protectionism, championing 'unfettered trade' and open supply chains amid ongoing U.S. restrictions on advanced semiconductor exports.",
+      "Controversial guest-list exclusions also shaped the diplomatic atmosphere in South Florida, with South Africa uninvited by Washington following prior diplomatic disputes and Ukrainian President Volodymyr Zelenskyy omitted from the formal summit roster.",
+      "Russian President Vladimir Putin addressed the gathering remotely via video link rather than traveling to Florida, defending Moscow's position and claiming Russia is prepared to negotiate an end to the war in Ukraine alongside Washington and European capitals.",
+      "Putin's virtual remarks drew immediate pushback from European delegates and British Prime Minister Andy Burnham, who used plenary interventions to denounce Russian aggression, demand accountability for ongoing strikes on Ukrainian infrastructure, and reaffirm long-term security guarantees for Kyiv. Trade ministers from several emerging economies also warned that a breakdown in G20 consensus on WTO dispute-settlement rules could fragment global commerce into competing regional blocs in 2027."
+    ],
+    "image": "/uploads/news/g20-miami-wto-xi-putin-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-15T09:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "G20 Summit",
+      "Xi Jinping",
+      "Vladimir Putin",
+      "WTO",
+      "U.S. Foreign Policy",
+      "World News"
+    ]
+  },
+  {
+    "id": "art-2026-12-15-christopher-nolan-odyssey-golden-globes-critics-choice",
+    "slug": "christopher-nolan-the-odyssey-golden-globe-critics-choice-nominations",
+    "title": "Christopher Nolan's 'The Odyssey' Dominates 2027 Golden Globe and Critics Choice Nominations as Idris Elba Unveils 'Bola'",
+    "excerpt": "Nolan's ancient epic leads the Golden Globes with nine nods and sets a record 19 Critics Choice nominations ahead of January ceremonies, while Apple drops a first look at Idris Elba's 'Bola.'",
+    "content": [
+      "LOS ANGELES — Hollywood's 2026–2027 awards race kicked into high gear this week as Christopher Nolan's monumental ancient epic 'The Odyssey' emerged as the undisputed frontrunner across major precursor nominations.",
+      "For the 84th Annual Golden Globe Awards—set to air live on CBS and Paramount+ on January 10, 2027, with comedian Nikki Glaser hosting—'The Odyssey' secured a leading nine nominations, including Best Motion Picture (Drama) and Best Director. Olivia Wilde's 'The Invite' and the Spanish-language drama 'La Bola Negra' followed closely with seven nominations apiece.",
+      "At the 32nd Annual Critics Choice Awards, 'The Odyssey' made history by pulling in a record-breaking 19 nominations, outpacing strong contenders including 'Project Hail Mary' and 'Behemoth!' ahead of the January 3, 2027 ceremony hosted by Janelle James.",
+      "Music categories have also drawn heavy pop-culture attention, with Critics Choice Best Song nominees featuring Taylor Swift and Jack Antonoff ('Toy Story 5'), James Blake and Ludwig Göransson ('The Odyssey'), and Guitarricadelafuente ('La Bola Negra'), alongside rising film-score enthusiasm for major year-end orchestral releases.",
+      "Beyond the awards circuit, Apple Original Films unveiled the official first look for 'Bola,' a psychological drama directed by, starring, and produced by Idris Elba alongside Wunmi Mosaku and Charlie Cox. Adapted from Neil LaBute's play 'This Is How It Goes,' the film opens in select U.S. theaters on February 19, 2027, before streaming globally on Apple TV+ on February 26.",
+      "Meanwhile, pop star Rosalía announced that her concert film 'ROSALÍA – The LUX Tour – Live from Miami' will premiere globally on Prime Video on Christmas Day, December 25, following a sweeping Latin Grammy run for her 'LUX' album cycle. Combined with upcoming Walk of Fame inductions and major year-end theatrical tentpoles, the busy December slate has energized studios, theater chains, and streaming platforms heading into the peak of the 2027 Oscar precursor season."
+    ],
+    "image": "/uploads/news/christopher-nolan-odyssey-awards-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-15T08:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "Christopher Nolan",
+      "The Odyssey",
+      "Golden Globes",
+      "Critics Choice",
+      "Idris Elba",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-15-nasa-bennu-triphosphate-roman-carina-panorama",
+    "slug": "nasa-discovers-triphosphate-asteroid-bennu-roman-carina-panorama",
+    "title": "NASA Discovers Life-Essential Triphosphate in Asteroid Bennu Samples as Roman Telescope Unveils Billion-Pixel Carina Panorama",
+    "excerpt": "OSIRIS-REx sample analysis published in Nature Astronomy identifies ATP's core three-phosphate chain on Bennu, coinciding with the Roman Space Telescope's 2-million-star Carina Nebula image.",
+    "content": [
+      "WASHINGTON — NASA scientists announced two landmark astrophysical discoveries on December 14–15, 2026, revealing that asteroid Bennu samples contain a key molecular building block of cellular energy while unveiling a billion-pixel panorama captured by the Nancy Grace Roman Space Telescope.",
+      "In research published in 'Nature Astronomy,' teams analyzing pristine material returned by the OSIRIS-REx mission confirmed the presence of triphosphate—the critical three-phosphate chain found inside adenosine triphosphate (ATP), the universal energy-carrying molecule powering all known cellular life on Earth.",
+      "Planetary chemists said the discovery strengthens evidence that prebiotic chemical ingredients formed naturally in the early solar system and were delivered to ancient Earth via carbon-rich asteroids, offering fresh clues into how non-living chemistry transitioned into biology.",
+      "Alongside the Bennu breakthrough, NASA released a breathtaking nine-hour wide-field exposure from the newly operational Roman Space Telescope mapping roughly 2 million stars across the Carina Nebula Complex in a single billion-pixel mosaic.",
+      "Astrophysicists noted that Roman's expansive field of view—hundreds of times wider than the Hubble Space Telescope's infrared camera—allows researchers to track star-forming nurseries, glowing dust pillars, exoplanet transit fields, and massive stellar clusters simultaneously at unprecedented survey speed and panoramic scale, enabling breakthroughs in dark-energy cosmology, gravitational lensing, and deep-space galaxy evolution.",
+      "Elsewhere across the agency, Deep Space Network engineers confirmed that Voyager 1 continues transmitting both engineering telemetry and scientific data from interstellar space as the iconic probe approaches 49 years of continuous flight, while NASA's skywatching trackers monitored the waning Geminid meteor shower and Europa Clipper's recent Earth gravity-assist flyby on its long-duration journey toward Jupiter's icy ocean moon Europa."
+    ],
+    "image": "/uploads/news/nasa-bennu-triphosphate-roman-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-15T08:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "NASA",
+      "Asteroid Bennu",
+      "OSIRIS-REx",
+      "Roman Space Telescope",
+      "Voyager 1",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-15-jaguars-rout-steelers-mnf-nba-tuesday-slate",
+    "slug": "jacksonville-jaguars-rout-pittsburgh-steelers-27-9-monday-night-football",
+    "title": "Jacksonville Jaguars Rout Pittsburgh Steelers 27-9 on Monday Night Football as NBA Tips Off Tuesday Slate",
+    "excerpt": "Jacksonville's dominant defense shuts down Pittsburgh at EverBank Stadium to close NFL Week 14, shifting the winter sports spotlight to Tuesday's Spurs-Cavaliers and Nuggets-Blazers matchups.",
+    "content": [
+      "JACKSONVILLE, Fla. — The Jacksonville Jaguars delivered a commanding prime-time performance on Monday Night Football, December 14, 2026, routing the Pittsburgh Steelers 27–9 at EverBank Stadium to close out Week 14 of the NFL regular season.",
+      "Backed by a relentless defensive front and disciplined coverage in the secondary, Jacksonville bottled up Pittsburgh's offense from the opening quarter, holding the Steelers without a touchdown drive and turning key stops into sustained scoring possessions in front of a lively home crowd.",
+      "The victory gave the Jaguars a critical late-season boost in the AFC playoff standings while forcing Pittsburgh to regroup on a short week ahead of the final stretch of December divisional games and crucial postseason tiebreakers.",
+      "Attention across American professional sports shifted to the NBA hardwood on Tuesday, December 15, following a massive 11-game Monday slate that featured marquee contests including New York Knicks at Houston Rockets, Golden State Warriors at Memphis Grizzlies, Miami Heat at Chicago Bulls, Milwaukee Bucks at Dallas Mavericks, and Washington Wizards at Boston Celtics.",
+      "Tuesday night's streamlined two-game NBA schedule spotlights a 7:00 p.m. ET Eastern-Western clash as Victor Wembanyama and the San Antonio Spurs visit the Cleveland Cavaliers at Rocket Arena, followed by a 10:00 p.m. ET Western Conference matchup pitting Nikola Jokić and the Denver Nuggets against the Portland Trail Blazers.",
+      "Meanwhile, Major League Baseball front offices remained deep in winter offseason negotiations, evaluating high-profile free-agent pitching targets, bullpen depth, and multi-team trade scenarios ahead of spring training report dates in February. Across the NFL and NBA alike, teams are bracing for a grueling holiday-week stretch of divisional rivalries, national prime-time broadcasts, and tight playoff-seeding battles as the 2026 calendar enters its final two weeks of high-stakes regular-season action and conference postseason positioning."
+    ],
+    "image": "/uploads/news/jaguars-steelers-mnf-nba-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-15T07:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "NFL",
+      "Monday Night Football",
+      "Jacksonville Jaguars",
+      "Pittsburgh Steelers",
+      "NBA",
+      "Sports"
+    ]
+  },
+  {
+    "id": "art-2026-12-15-fda-approves-kindosys-pdcd-foundayo-oral-glp1",
+    "slug": "fda-approves-kindosys-pdcd-treatment-oral-glp1-foundayo",
+    "title": "FDA Approves 'Kindosys' First-Ever Treatment for Rare Mitochondrial Disorder PDCD Alongside Once-Daily Oral GLP-1 'Foundayo'",
+    "excerpt": "Regulators clear Saol Therapeutics' sodium dichloroacetate oral solution for pediatric mitochondrial disease and approve a new oral GLP-1 diabetes therapy as flu hospitalizations surge.",
+    "content": [
+      "SILVER SPRING, Md. — The U.S. Food and Drug Administration (FDA) cleared two significant new therapies in mid-December 2026, approving 'Kindosys' as the first-ever dedicated treatment for a rare, often fatal pediatric mitochondrial disorder alongside 'Foundayo,' a new once-daily oral GLP-1 medication for type 2 diabetes.",
+      "Developed by Saol Therapeutics, Kindosys (sodium dichloroacetate oral solution) received landmark approval for primary pyruvate dehydrogenase complex deficiency (PDCD), a severe genetic metabolic condition that typically manifests in infancy or early childhood. Clinical survival analyses demonstrated a significantly lower risk of mortality compared with matched untreated patients.",
+      "Separately, the FDA granted approval to Foundayo, a once-daily oral GLP-1 receptor agonist indicated for adults with type 2 diabetes mellitus, following an expedited review conducted under the agency's Commissioner's National Priority Voucher pilot program.",
+      "On the consumer safety front, federal regulators also expanded a public health alert warning consumers to discard specific lots of Rio Grande Ground Cinnamon after laboratory testing detected elevated lead levels, while issuing a Class 2 device correction notice for custom ALM Ortho bone-anchored orthopedic implants regarding updated sterilization drying instructions.",
+      "Meanwhile, public health officials at the Centers for Disease Control and Prevention (CDC) reported that seasonal influenza activity continues climbing sharply across the country, with Influenza A(H1N1)pdm09 accounting for over 99 percent of subtyped specimens and driving rising winter hospital admission rates across multiple regions.",
+      "Federal epidemiologists also implemented the CDC's newly standardized national measles-death definition—raising the official 2026 U.S. fatality count to 17—amid ongoing multistate outbreaks following PAHO's late-2026 determination that the United States has lost its measles elimination status, prompting renewed pediatric vaccination outreach."
+    ],
+    "image": "/uploads/news/fda-kindosys-pdcd-foundayo-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-15T07:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "FDA",
+      "Kindosys",
+      "PDCD",
+      "Foundayo",
+      "GLP-1",
+      "CDC",
+      "Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-15-federal-judge-dismisses-comey-case-lisa-cook-hearing",
+    "slug": "federal-judge-dismisses-james-comey-case-white-house-lisa-cook-hearing",
+    "title": "Federal Judge Dismisses Criminal Case Against Former FBI Director James Comey as White House Holds Lisa Cook Hearing",
+    "excerpt": "U.S. District Judge Trevor McFadden rules DOJ charges against Comey exceeded the five-year statute of limitations, while Fed Governor Lisa Cook boycotts a White House removal panel.",
+    "content": [
+      "WASHINGTON — A federal judge dismissed the Justice Department's criminal prosecution against former FBI Director James Comey on Monday, December 14, 2026, on the same day a White House panel convened behind closed doors to weigh removing Federal Reserve Governor Lisa Cook.",
+      "U.S. District Judge Trevor McFadden, a Trump appointee, tossed out the DOJ's October criminal information accusing Comey of directing a leak of sensitive national defense information to The New York Times in October 2016. Judge McFadden ruled that the filing fell outside the standard five-year statute of limitations, rejecting prosecutors' attempt to apply a ten-year national security extension without securing a grand jury indictment.",
+      "The ruling marks the second time within a year that a federal court has thrown out a criminal case against Comey. Defense attorney Patrick Fitzgerald denounced the prosecution as 'vindictive,' while administration officials indicated the Justice Department may still examine grand jury options and potential appellate review.",
+      "Across town in the White House Roosevelt Room on Monday, a three-member panel appointed by President Donald Trump held a controversial closed-door hearing to determine whether legal 'cause' exists to fire Federal Reserve Governor Lisa Cook over 2021 mortgage paperwork allegations that have drawn intense scrutiny from legal scholars.",
+      "Cook and her legal team boycotted the proceeding, condemning it as an 'ambush' and a kangaroo court after the administration acknowledged in a pre-hearing letter that no active DOJ criminal investigation exists against her.",
+      "In June 2026, the U.S. Supreme Court blocked Trump's earlier 2025 effort to oust Cook on due-process grounds. Cook's attorneys argued Monday that without even probable cause for criminal charges, the White House cannot legally establish cause to remove an independent Federal Reserve governor—setting up a renewed constitutional separation-of-powers clash widely expected to return to federal court."
+    ],
+    "image": "/uploads/news/james-comey-case-dismissed-cook-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-15T06:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "James Comey",
+      "Lisa Cook",
+      "Federal Reserve",
+      "DOJ",
+      "Federal Courts",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-13-trump-signs-stopgap-spending-bill-averting-shutdown",
     "slug": "trump-signs-stopgap-spending-bill-march-2027-averting-government-shutdown",
     "title": "Trump Signs Stopgap Spending Bill Through March 2027, Averting Federal Government Shutdown After Senate 82-14 Vote",
