@@ -71,6 +71,268 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-16-senate-swears-in-sherrod-brown-ndaa-libya-arms",
+    "slug": "senate-swears-in-sherrod-brown-ndaa-iran-impasse-libya-arms-plan",
+    "title": "Senate Swears In Sherrod Brown Amid NDAA & Iran War-Powers Impasse as Libya $6B Arms Plan Draws Bipartisan Alarm",
+    "excerpt": "Senator-elect Sherrod Brown takes the oath of office in the final days of the 119th Congress as defense bill disputes and a proposed $6 billion Libya military sale spark Capitol Hill pushback.",
+    "content": [
+      "WASHINGTON — The U.S. Senate swore in Senator-elect Sherrod Brown (D-OH) during a busy mid-December legislative sprint on December 15–16, 2026, subtly shifting the chamber's final-week arithmetic as lawmakers clashed over the annual defense policy bill and a controversial $6 billion arms proposal for Libya.",
+      "With Democrats preparing to assume majority control of both chambers in January, outgoing Senate leaders are racing to clear a backlog of judicial and executive-branch nominations alongside the National Defense Authorization Act (NDAA) and a Foreign Intelligence Surveillance Act (FISA) extension.",
+      "Negotiations over the NDAA have hit stubborn roadblocks over congressional proposals to restrict Pentagon funding for potential offensive military operations involving Iran, provisions that President Donald Trump has threatened to veto if included in the final bill.",
+      "Adding to foreign policy friction on Capitol Hill, lawmakers voiced bipartisan alarm this week over emerging details of a $6 billion Trump administration proposal—negotiated by Africa envoy Massad Boulos—to sell C-130J military cargo aircraft and provide training to joint military commands in Libya.",
+      "Key members of the Senate Foreign Relations and Armed Services committees warned that transferring advanced U.S. military aircraft into Libya's fractured security environment risks equipment misuse and potential overlap with Russian-linked militias operating in North Africa.",
+      "Meanwhile, environmental advocates and western lawmakers continued debating the long-term fallout of the recently enacted Bipartisan American Affordability and Jobs Act (BAAJA), which overhauls federal environmental review timelines and infrastructure permitting across public lands and watersheds nationwide. House and Senate negotiators remain under intense pressure to resolve remaining defense and intelligence riders before adjourning for the year-end recess, even as outgoing committee chairs race to lock in bipartisan national security priorities."
+    ],
+    "image": "/uploads/news/sherrod-brown-senate-ndaa-libya-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Sherrod Brown",
+      "U.S. Senate",
+      "NDAA",
+      "Libya Arms Sale",
+      "Bipartisan",
+      "U.S. Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-16-openai-sam-altman-pitches-ai-agency-oracle-cloud",
+    "slug": "openai-sam-altman-pitches-federal-ai-agency-oracle-cloud-surges-80",
+    "title": "OpenAI's Sam Altman Pitches Lawmakers on New Federal AI Regulatory Agency as Oracle Cloud Surges 80%",
+    "excerpt": "Altman and Greg Brockman urge Washington to establish a federal AI oversight body with inspection powers while Oracle rallies 9.9% on $42 billion in new Google and Meta contracts.",
+    "content": [
+      "WASHINGTON — OpenAI executives Sam Altman and Greg Brockman traveled to Capitol Hill this week to pitch lawmakers and Trump administration officials on establishing a new U.S. federal agency dedicated to regulating frontier artificial intelligence, equipped with formal inspection and development-halt authorities.",
+      "During meetings with key congressional committees, Altman and Brockman argued that a centralized licensing and safety-auditing framework is essential to manage next-generation AI capabilities without fracturing compliance standards across fifty individual state legislatures.",
+      "The Washington push coincided with a sharp divergence in enterprise technology earnings. Oracle Corp. (ORCL) surged roughly 9.9 percent on December 15 after reporting fiscal second-quarter cloud revenue of $14.3 billion—an 80 percent year-over-year jump—alongside $42 billion in new cloud infrastructure contracts signed with Alphabet's Google and Meta Platforms.",
+      "While Oracle beat Wall Street revenue estimates by nearly $1 billion and raised full-year guidance, analysts flagged a $24.4 billion negative free cash flow figure driven by aggressive capital spending on hyperscale AI data centers.",
+      "Across the broader tech sector, joint threat-intelligence teams from Anthropic, OpenAI, and Meta also announced the disruption of a coordinated Russia-based network that misused AI and social platforms to deceptively recruit foreign nationals into Russia's war effort in Ukraine.",
+      "Industry observers noted that as frontier AI firms seek federal regulatory clarity in Washington and cloud giants lock in multi-billion-dollar infrastructure commitments, investors are scrutinizing whether heavy data center debt and negative cash flow can sustain long-term returns into 2027. Congressional aides indicated that hearings on Altman's proposed oversight agency could begin early in the next legislative session, setting up a major policy debate between federal pre-emption advocates and state technology regulators."
+    ],
+    "image": "/uploads/news/sam-altman-ai-agency-oracle-cloud-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-16T11:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Sam Altman",
+      "OpenAI",
+      "Oracle",
+      "AI Regulation",
+      "Cloud Computing",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-16-dow-plummets-786-nvidia-slides-119-fed",
+    "slug": "dow-plummets-786-points-erases-2026-gains-nvidia-slides-119-fed",
+    "title": "Dow Plummets 786 Points to Erase 2026 Gains as Nvidia Slides to $119.22 and Wholesale Inflation Pressures Fed",
+    "excerpt": "Wall Street suffers a broad selloff as the Dow closes at 47,713.51, Nvidia hits its lowest close since May 2025, and sticky core PPI data keeps 2027 rate hikes on the table.",
+    "content": [
+      "NEW YORK — Wall Street endured a punishing Tuesday session on December 15, 2026, with the Dow Jones Industrial Average plunging 786.04 points, or 1.62 percent, to close at 47,713.51—completely erasing its gains for the 2026 calendar year.",
+      "The S&P 500 dropped 1.3 percent to finish below the 6,900 threshold, leaving the benchmark index nearly 10 percent below its October record high, while the Nasdaq Composite declined 0.87 percent under heavy selling across financial, consumer, and energy shares alongside falling crude oil prices.",
+      "Chipmaker Nvidia (NVDA) extended its steep fourth-quarter slide, falling another 3.56 percent to $119.22—its lowest closing price since May 2025. Down more than 50 percent from its October peak, the semiconductor giant has shed roughly $2.9 trillion in market capitalization amid halted China chip shipments and reports of extended payment terms for major clients including Amazon and Meta.",
+      "Market anxiety deepened as traders digested November Producer Price Index (PPI) figures. Although headline wholesale inflation rose at a slightly softer-than-feared 5.7 to 5.9 percent annual pace, stubborn core wholesale pricing pressures reinforced concerns that inflation remains entrenched.",
+      "Federal Reserve officials, including New York Fed President John Williams, signaled that additional monetary tightening or interest rate hikes could remain on the table in 2027 if AI-driven infrastructure spending and tariff costs continue feeding price pressures.",
+      "Following the central bank's 25-basis-point hike earlier in December, institutional desks are bracing for heightened year-end volatility as portfolio managers rebalance away from high-multiple growth equities into defensive cash, utilities, and short-duration U.S. Treasuries. Strategists warned that any further signs of persistent wholesale inflation could deepen the fourth-quarter equity pullback and weigh on corporate borrowing costs across industrial, consumer, and technology sectors heading into early 2027."
+    ],
+    "image": "/uploads/news/dow-786-drop-nvidia-slide-fed-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-16T11:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Dow Jones",
+      "Nvidia",
+      "Wall Street",
+      "Producer Price Index",
+      "Federal Reserve",
+      "Markets"
+    ]
+  },
+  {
+    "id": "art-2026-12-16-trump-concludes-g20-doral-declaration-tripp-accords",
+    "slug": "trump-concludes-g20-doral-declaration-tripp-accords-allies-pact",
+    "title": "Trump Concludes G20 With 'Doral Declaration' and South Caucasus 'TRIPP Accords' as Brazil, Canada, and Mexico Forge Separate Pact",
+    "excerpt": "Miami summit ends with a deregulation-focused Doral Declaration omitting climate pledges, a $500B India trade framework, and a China semiconductor dinner, while allies sign an independent pact.",
+    "content": [
+      "MIAMI — President Donald Trump wrapped up the 2026 G20 Leaders' Summit at Trump National Doral in Miami with the adoption of the 'Doral Declaration,' a pro-deregulation, energy-security blueprint that omitted traditional climate-change commitments and highlighted deepening rifts with several Western and emerging-market partners.",
+      "Brazil declined to endorse the final Doral text over disagreements regarding trade rules, energy transition language, and environmental policy. On the summit sidelines, Brazil, Canada, and Mexico unveiled an independent trilateral framework covering trade, critical minerals, and climate cooperation—explicitly bypassing Washington.",
+      "Despite multilateral friction, the White House scored several bilateral agreements. Alongside leaders from Armenia, Azerbaijan, Turkey, Kazakhstan, and Uzbekistan, Trump signed the Trump Route for International Peace and Prosperity (TRIPP) Accords Declaration linking South Caucasus peace to a Central Asian-to-European transit corridor.",
+      "At a closing press conference, Trump also announced that India had agreed to an interim trade framework committing to spend at least $500 billion on American technology, aircraft, and clean coal while reducing industrial tariffs. Separately, Japanese Prime Minister Sanae Takaichi met with Trump to reaffirm the U.S.-Japan alliance and North Korean denuclearization goals.",
+      "Concluding the summit, Trump hosted Chinese President Xi Jinping for a 2.5-hour private dinner focused on stabilizing trade, AI guardrails, and Taiwan, with Chinese state media reporting tentative agreement to cooperate on semiconductor exports.",
+      "Meanwhile, U.S. envoys Steve Witkoff and Jared Kushner traveled to Belarus to oversee a massive, multi-phased prisoner exchange between Russia and Ukraine involving thousands of detainees, even as European allies criticized Vladimir Putin's virtual G20 inclusion and reaffirmed long-term security support for Kyiv amid shifting transatlantic diplomatic priorities and renewed European defense coordination."
+    ],
+    "image": "/uploads/news/g20-doral-declaration-tripp-accords-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-16T10:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Doral Declaration",
+      "G20 Miami",
+      "TRIPP Accords",
+      "Xi Jinping",
+      "India Trade",
+      "Foreign Policy"
+    ]
+  },
+  {
+    "id": "art-2026-12-16-avengers-doomsday-oscars-dionne-warwick-retires",
+    "slug": "avengers-doomsday-theaters-99th-oscar-shortlists-dionne-warwick-retires",
+    "title": "'Avengers: Doomsday' Arrives in Theaters as Academy Unveils 99th Oscar Shortlists and Dionne Warwick Announces Retirement",
+    "excerpt": "Marvel's Phase 6 crossover hits cinemas as 'The Odyssey' lands on seven Oscar shortlists, NBC crowns 'The Voice' Season 30 winner, and Dionne Warwick bids farewell after 66 years.",
+    "content": [
+      "LOS ANGELES — Entertainment headlines surged on December 15–16, 2026, as Marvel Studios' Phase 6 tentpole 'Avengers: Doomsday' officially arrived in theaters worldwide alongside the Academy of Motion Picture Arts and Sciences' release of the 99th Oscar shortlists.",
+      "Directed by the Russo brothers, 'Avengers: Doomsday' unites the Avengers, Fantastic Four, X-Men, and Wakandan heroes in a massive multiversal crossover setting up 'Secret Wars,' igniting huge global turnout across IMAX and premium large-format auditoriums.",
+      "Meanwhile, the Academy unveiled its official shortlists across 12 categories for the 99th Oscars, with Christopher Nolan's Homeric epic 'The Odyssey'—starring Matt Damon—securing spots on seven shortlists and extending its momentum ahead of January's Golden Globes and Critics Choice ceremonies.",
+      "On television, NBC wrapped its milestone 30th season of 'The Voice' with a two-hour live finale, leading into a busy holiday broadcast slate featuring ABC's 'iHeartRadio Jingle Ball' and CBS's 'I Love Lucy: 75 Years of Laughter' retrospective. Streaming audiences also eyed upcoming debuts including 'Coyote vs. Acme' and Samuel L. Jackson's 'Tulsa King' spinoff.",
+      "In music news, legendary vocalist Dionne Warwick announced her official retirement from live performing after an extraordinary 66-year career, bidding fans farewell with the message 'Over & Out.' Separately, Usher and Chris Brown wrapped their 53-show joint R&B tour, and the late David Bowie was named inaugural recipient of the UN's Global Limelight Award.",
+      "In local cultural news, Los Angeles's iconic independent landmark The Last Bookstore launched an emergency GoFundMe appeal to cover back-rent and vendor debts, underscoring ongoing financial pressures facing urban brick-and-mortar cultural institutions even as major studio tentpoles dominate holiday multiplexes across North America and drive strong year-end ticket sales across IMAX, Dolby Cinema, and neighborhood theaters nationwide during the lucrative December box office window."
+    ],
+    "image": "/uploads/news/avengers-doomsday-oscars-dionne-warwick-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-16T10:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Avengers Doomsday",
+      "Oscars 2027",
+      "The Odyssey",
+      "Dionne Warwick",
+      "The Voice",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-16-nasa-roman-telescope-blocks-starlight-planet-x2",
+    "slug": "nasa-roman-telescope-blocks-starlight-exoplanet-imaging-planet-x2",
+    "title": "NASA's Roman Telescope Blocks 99.9999% of Starlight for Exoplanet Imaging as Simulations Point to Hidden 'Planet X2'",
+    "excerpt": "Roman's coronagraph instrument achieves a major starlight-suppression breakthrough for photographing distant worlds, while new orbital simulations revive the search for a hidden outer solar system planet.",
+    "content": [
+      "WASHINGTON — NASA announced a major optical engineering milestone on December 15–16, 2026, confirming that the Nancy Grace Roman Space Telescope's coronagraph instrument successfully demonstrated the ability to block more than 99.9999 percent of a host star's glare.",
+      "The breakthrough allows astronomers to suppress overwhelming starlight by a factor of more than one million, clearing the path to directly photograph faint, rocky and gas-giant exoplanets orbiting nearby stars that were previously lost in stellar brightness.",
+      "Engineers said the test validates high-precision deformable mirrors and coronagraphic masks operating in space, laying technological groundwork for future flagship observatories designed to search habitable-zone Earth-like worlds for atmospheric biosignatures.",
+      "Closer to home in the outer solar system, newly published computer simulations from astronomical researchers suggested that an undiscovered planet up to twice the mass of Earth—dubbed 'Planet X2'—may be lurking in the distant fringes beyond Neptune.",
+      "According to the modeling studies, gravitational tugs from such a hidden world could explain the clustered, tilted orbital paths observed among extreme trans-Neptunian objects (ETNOs) far outside the Kuiper Belt.",
+      "Elsewhere in orbital operations, NASA prepared live coverage for upcoming International Space Station (ISS) cargo port relocations involving docked SpaceX Dragon spacecraft, while European and Japanese mission teams continued monitoring BepiColombo's dual-orbiter science configuration around Mercury. Researchers said the combined advances in spaceborne coronagraphy and outer-system orbital modeling mark a pivotal close to 2026 for planetary science and exoplanet discovery, setting up ambitious observation campaigns throughout 2027. Astrophysicists added that Roman's ability to isolate faint planetary light could soon transform how scientists catalog nearby rocky worlds and outer-system dwarf planets with unprecedented precision and sensitivity."
+    ],
+    "image": "/uploads/news/roman-telescope-coronagraph-planet-x2-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-16T09:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "NASA",
+      "Roman Space Telescope",
+      "Exoplanets",
+      "Planet X2",
+      "ISS",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-16-wembanyama-drops-39-spurs-tulsa-bowl-cfp",
+    "slug": "wembanyama-drops-39-spurs-cavaliers-tulsa-salute-veterans-bowl-cfp",
+    "title": "Wembanyama Drops 39 as Spurs Edge Cavaliers While Tulsa Wins Salute to Veterans Bowl Ahead of 12-Team CFP",
+    "excerpt": "Victor Wembanyama's 39-point, 12-rebound masterclass lifts San Antonio past Cleveland and Nikola Jokić scores 30 in Denver's win, while college football's bowl season heats up before Friday's CFP kickoff.",
+    "content": [
+      "CLEVELAND — San Antonio Spurs star Victor Wembanyama delivered a dominant two-way masterclass on Tuesday night, December 15, 2026, pouring in 39 points and grabbing 12 rebounds to rally the Spurs to a thrilling 117–113 road victory over the Cleveland Cavaliers.",
+      "James Harden paced Cleveland with 24 points and nine assists, but Wembanyama's perimeter shot-making and rim protection proved decisive down the stretch as San Antonio secured one of its sharpest road wins of the young winter campaign.",
+      "In the late Western Conference matchup, Nikola Jokić scored 30 points to guide the Denver Nuggets past the Portland Trail Blazers 120–111 before being ejected late in the fourth quarter following a heated on-court tangle and double-technical foul with Portland guard Ja Morant.",
+      "On the college football gridiron, bowl season delivered dramatic Tuesday action in Montgomery, Alabama, where Tulsa edged Kennesaw State 29–23 in the IS4S Salute to Veterans Bowl on a 31-yard touchdown pass from Dexter Williams II to Oran Singleton with just 14 seconds remaining.",
+      "Following Tuesday night's Frisco Football Classic between Buffalo and North Texas, attention shifts Wednesday, December 16, to the TransPerfect San Juan Bowl in Puerto Rico featuring Fresno State vs. South Alabama—a final appetizer before the 12-team College Football Playoff opens Friday, December 18, with No. 9 Indiana visiting No. 8 BYU.",
+      "Meanwhile, in NFL Week 15 storylines, the Cincinnati Bengals and Minnesota Vikings climbed national power rankings ahead of Monday Night Football in Kansas City between the Patriots and Chiefs, while veteran linemen including DeMarcus Lawrence and Quenton Nelson rested during Tuesday practices. On the ice, NHL cross-conference matchups including Florida vs. Boston and Washington vs. Dallas anchored midweek national hockey broadcasts, keeping winter sports fans busy across basketball, hockey, and college bowl action through the holiday stretch and into the crucial New Year's playoff calendar."
+    ],
+    "image": "/uploads/news/wembanyama-spurs-tulsa-bowl-cfp-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-16T09:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Victor Wembanyama",
+      "San Antonio Spurs",
+      "Nikola Jokic",
+      "College Football",
+      "CFP",
+      "NFL"
+    ]
+  },
+  {
+    "id": "art-2026-12-16-fda-approves-galleri-khondaya-sjogrens",
+    "slug": "fda-approves-grail-galleri-multi-cancer-blood-test-novartis-khondaya",
+    "title": "FDA Grants Landmark Approval to GRAIL's Galleri Multi-Cancer Blood Test and Novartis's Khondaya for Severe Sjögren's Disease",
+    "excerpt": "Regulators authorize the first multi-cancer early detection blood screen for adults 50 and older alongside a first-of-its-kind targeted antibody therapy for Sjögren's disease.",
+    "content": [
+      "SILVER SPRING, Md. — The U.S. Food and Drug Administration (FDA) issued two landmark medical approvals on December 15, 2026, clearing GRAIL's Galleri multi-cancer early detection blood test alongside Novartis's Khondaya for adults living with severe Sjögren's disease.",
+      "The authorization of GRAIL's Galleri test marks the first time the FDA has approved a multi-cancer blood screening assay capable of detecting shared cancer signals across approximately 100 distinct cancer types and subtypes from a single blood draw in adults aged 50 and older.",
+      "Oncologists described the decision as a watershed moment for preventive diagnostics, noting that the liquid-biopsy platform is intended to complement existing single-cancer screenings such as mammograms and colonoscopies by identifying hard-to-detect tumors earlier.",
+      "On the pharmaceutical side, the FDA approved Novartis's Khondaya (ianalumab-bdux) as the first-ever targeted therapy specifically indicated for severe Sjögren's disease, an autoimmune disorder that attacks moisture-producing glands. The dual-mechanism monoclonal antibody works by depleting B-cells while blocking BAFF-R signaling.",
+      "In parallel medical device oversight, the FDA issued an early safety alert for Edwards Lifesciences' ECLIPTIS Left Atrial Appendage Exclusion System after reports of potential clip displacement or detachment that could result in incomplete closure or stroke risk.",
+      "Meanwhile, the Centers for Disease Control and Prevention (CDC) continued tracking moderate, rising seasonal trends in acute respiratory illnesses nationwide, noting regional variations in COVID-19 and influenza emergency department visits alongside newly standardized national measles-fatality reporting. Public health officials urged adults over 50 and high-risk patients to discuss updated winter immunizations and preventive screenings with clinicians as hospitals prepare for peak post-holiday respiratory admissions and winter clinic demand across communities experiencing elevated viral circulation."
+    ],
+    "image": "/uploads/news/fda-galleri-khondaya-sjogrens-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-16T08:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "FDA",
+      "Galleri",
+      "GRAIL",
+      "Khondaya",
+      "Novartis",
+      "Multi-Cancer Screening",
+      "Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-16-dhs-ice-enforcement-baaja-permitting-law",
+    "slug": "dhs-ice-expand-nationwide-enforcement-baaja-permitting-law-federal-lands",
+    "title": "DHS and ICE Expand Nationwide Enforcement Operations as Controversial BAAJA Permitting Law Reshapes Federal Land Reviews",
+    "excerpt": "Federal immigration authorities highlight targeted interior arrests of violent offenders while conservation groups and lawmakers clash over sweeping environmental permitting changes.",
+    "content": [
+      "WASHINGTON — The Department of Homeland Security (DHS) and U.S. Immigration and Customs Enforcement (ICE) stepped up nationwide interior enforcement operations this week, highlighting coordinated arrests of undocumented individuals convicted of violent offenses across multiple U.S. jurisdictions.",
+      "DHS officials said the latest enforcement sweeps prioritize public-safety threats and rely on expanded federal-local task force coordination, even as municipal leaders and civil liberties advocates debate the scope and legal boundaries of interior detention operations.",
+      "Meanwhile, a parallel domestic policy clash intensified over the newly enacted Bipartisan American Affordability and Jobs Act (BAAJA), which significantly alters federal environmental permitting timelines and agency review standards for energy, mining, and infrastructure projects.",
+      "Supporters of the law argue that streamlining multi-year National Environmental Policy Act (NEPA) bottlenecks is essential to lower domestic energy costs, accelerate electric grid transmission lines, and speed up housing and manufacturing construction nationwide.",
+      "However, conservation organizations, tribal advocates, and environmental attorneys warned this week that shortened review windows and narrower judicial-review rules could weaken long-standing protections for federal public lands, endangered wildlife habitats, and regional watersheds.",
+      "As the 119th Congress prepares to adjourn ahead of January's power shift on Capitol Hill, state attorneys general, municipal coalitions, and public-interest litigation groups signaled they are already preparing federal court challenges testing how agencies implement both the expanded interior enforcement directives and the sweeping new permitting statutes across western and coastal states in early 2027. Legal analysts note that upcoming injunctions could quickly reach federal appellate courts, testing executive discretion over both border enforcement, agency rulemaking, and public-land management."
+    ],
+    "image": "/uploads/news/dhs-ice-enforcement-baaja-permitting-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-16T08:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": false,
+    "tags": [
+      "DHS",
+      "ICE",
+      "BAAJA",
+      "Federal Lands",
+      "Environmental Permitting",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-15-congress-lame-duck-week-fisa-trump-g20",
     "slug": "congress-final-lame-duck-week-fisa-surveillance-trump-g20-florida",
     "title": "Congress Enters Final Lame-Duck Week Divided Over FISA Surveillance Powers as Trump Hosts G20 in Florida",
