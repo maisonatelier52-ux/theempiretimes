@@ -71,6 +71,268 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-17-trump-vetoes-epstein-files-act-house-rejects-ndaa",
+    "slug": "trump-vetoes-epstein-files-transparency-act-ii-house-rejects-ndaa",
+    "title": "Trump Vetoes Bipartisan 'Epstein Files Transparency Act II' as House Rejects $1.15 Trillion Defense Bill",
+    "excerpt": "President Donald Trump vetoes overwhelmingly passed Epstein disclosure legislation while a 216-205 House vote stalls the $1.15 trillion NDAA for the first time in decades.",
+    "content": [
+      "WASHINGTON — Capitol Hill plunged into a dual institutional clash on December 16–17, 2026, after President Donald Trump vetoed the bipartisan Epstein Files Transparency Act II on the same day the House of Representatives unexpectedly voted down the annual $1.15 trillion National Defense Authorization Act (NDAA).",
+      "Trump's veto of the Epstein disclosure legislation—which had previously cleared the House 419–4 and passed the Senate unanimously—triggered an immediate confrontation with congressional leadership. In his formal veto message, the president called the measure 'unconstitutional,' an anti-victim and anti-witness disaster, and a partisan diversion draining executive resources. House leaders promptly scheduled a high-stakes veto-override vote.",
+      "Hours earlier, the Republican-controlled House rejected the massive $1.15 trillion NDAA by a 216–205 vote, putting Congress's cornerstone defense policy legislation in jeopardy of failing for the first time since its creation in 1961.",
+      "An unusual cross-ideological coalition sank the defense package: fiscal conservative Republicans balked at rising military outlays amid mounting federal deficits, while House Democrats united against the bill because it omitted restrictions limiting Pentagon funding for the ongoing U.S. military conflict with Iran.",
+      "House leadership scrambled Thursday to salvage defense authorizations through alternative fast-track procedures or by turning to the Senate's version of the bill before the 119th Congress adjourns ahead of January's Democratic takeover.",
+      "Separately, the House voted 333–88 on December 16 to approve a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) through mid-June 2027, temporarily extending overseas electronic surveillance authorities despite lingering civil liberties objections from privacy-focused lawmakers on both sides of the aisle. Senate leaders must still clear the extension before adjourning for the year-end recess to avoid any lapse in intelligence-gathering authorities."
+    ],
+    "image": "/uploads/news/trump-veto-epstein-act-house-ndaa-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Donald Trump",
+      "Epstein Files",
+      "NDAA",
+      "U.S. House",
+      "FISA Section 702",
+      "U.S. Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-17-us-military-nascar-manufacturing-ai-capex",
+    "slug": "us-military-partners-nascar-teams-rapid-manufacturing-ai-capex",
+    "title": "U.S. Military Partners With North Carolina NASCAR Teams on Rapid Battlefield Manufacturing as AI Capex Debate Splits Tech",
+    "excerpt": "Defense logistics planners tap Charlotte-area racing fabricators for agile battlefield parts while Wall Street debates 'AI's second wave' ahead of Micron's earnings report.",
+    "content": [
+      "CHARLOTTE, N.C. — In an unconventional defense-industrial partnership disclosed this week, the U.S. military is collaborating with North Carolina NASCAR race teams and their specialized precision suppliers to adapt motorsports rapid-manufacturing techniques for battlefield equipment and field repairs.",
+      "Defense logistics officials noted that Cup Series race shops routinely engineer, CNC-machine, and stress-test custom carbon-fiber and alloy components in days rather than the months or years typical of legacy Pentagon procurement cycles—capabilities increasingly vital for contested supply chains and unmanned systems.",
+      "Across the broader technology sector, Wall Street strategists and semiconductor investors spent December 16–17 debating the trajectory of 'AI's second wave' as capital-expenditure growth faces sharper scrutiny heading into 2027.",
+      "Semiconductor bellwether Nvidia remained under intense focus after pulling back sharply from its October highs amid disclosures of paused China-bound AI chip shipments and extended client payment terms, prompting portfolio managers to rotate selectively toward memory and domestic fabrication names.",
+      "Pockets of tech recovery emerged ahead of late-week earnings from Micron Technology (MU), with Micron and Intel shares stabilizing mid-week as buyers weighed tight high-bandwidth memory supply against macroeconomic headwinds.",
+      "Industry analysts said the convergence of agile domestic manufacturing—illustrated by the Pentagon's NASCAR collaboration—and disciplined AI hardware spending signals a broader 2027 shift toward execution speed, supply-chain resilience, and measurable return on invested capital. Defense contractors and motorsports engineers alike are studying whether rapid-tooling workflows developed for weekend Cup Series races can be scaled to drone airframes, armored vehicle brackets, and tactical communications enclosures across forward operating bases, unmanned logistics drones, and field-maintenance units worldwide where traditional supply lines face disruption."
+    ],
+    "image": "/uploads/news/us-military-nascar-manufacturing-ai-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-17T14:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "U.S. Military",
+      "NASCAR",
+      "Defense Tech",
+      "Micron",
+      "AI Infrastructure",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-17-markets-brace-january-fed-hike-ppi-retail",
+    "slug": "markets-brace-january-fed-rate-hike-core-ppi-jumps-retail-sales-flat",
+    "title": "Markets Brace for 80% Odds of January Fed Rate Hike After Core PPI Jumps 0.4% and Retail Sales Stall Flat",
+    "excerpt": "Traders price in another 25-basis-point Federal Reserve tightening move following hotter-than-expected core wholesale inflation and flat 0.0% November U.S. retail sales.",
+    "content": [
+      "NEW YORK — U.S. financial markets faced renewed macroeconomic cross-currents on December 16–17, 2026, as interest-rate futures priced in roughly an 80 percent probability of another 25-basis-point Federal Reserve rate hike in January following sticky core wholesale inflation and flat consumer retail data.",
+      "On Wednesday, December 16, Commerce Department figures showed U.S. retail sales came in completely flat at 0.0 percent in November, as lower gasoline prices at the pump offset steady holiday spending across online retailers and service categories.",
+      "That consumer moderation followed a jarring Producer Price Index (PPI) report showing that while headline wholesale prices dipped 0.1 percent sequentially on cheaper energy, core PPI jumped 0.4 percent month-over-month—double the 0.2 percent consensus forecast among Wall Street economists.",
+      "Combined with hawkish commentary from New York Fed President John Williams and the central bank's decision earlier this month to lift the benchmark federal funds range to 4.00–4.25 percent, bond traders rapidly adjusted expectations toward multiple additional rate increases stretching through 2027.",
+      "Equity indexes attempted a fragile mid-week stabilization after Tuesday's steep sell-off briefly pushed both the Dow Jones Industrial Average and the Nasdaq Composite into negative territory for 2026 and dragged the S&P 500 to multi-month lows.",
+      "With major quarterly earnings from Micron Technology and Nike (NKE) due late this week, institutional strategists warned that consumer-discretionary margins, housing affordability, and corporate borrowing costs will remain under intense pressure as higher-for-longer monetary policy takes hold. Economists added that any upside surprise in holiday-quarter wage or services inflation could cement a January rate increase and keep Treasury yields elevated into the first quarter of 2027, testing equity valuations across growth, financial, industrial, and cyclical sectors alike through year-end and early 2027."
+    ],
+    "image": "/uploads/news/markets-fed-rate-hike-ppi-retail-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Federal Reserve",
+      "Interest Rates",
+      "Retail Sales",
+      "Core PPI",
+      "Wall Street",
+      "Economy"
+    ]
+  },
+  {
+    "id": "art-2026-12-17-maduro-manhattan-dismissal-amnesty-troops",
+    "slug": "nicolas-maduro-seeks-dismissal-manhattan-case-amnesty-us-troop-dispersal",
+    "title": "Deposed Venezuelan Leader Nicolás Maduro Seeks Dismissal of Manhattan Narco-Terrorism Case as Amnesty Scrutinizes U.S. Troop Dispersal",
+    "excerpt": "Maduro's lawyers claim foreign head-of-state immunity before U.S. District Judge Analisa Torres while a new Amnesty International report criticizes U.S. troop relocations in Bahrain and Kuwait.",
+    "content": [
+      "NEW YORK — Deposed Venezuelan leader Nicolás Maduro appeared in Manhattan federal court this week as his defense attorneys urged U.S. District Judge Analisa Torres to dismiss federal narco-terrorism charges, setting up a landmark legal test over sovereign immunity and the January 2026 U.S. military capture operation.",
+      "Maduro's legal team argued that he retains foreign head-of-state immunity under international and U.S. law, rendering his prosecution unlawful. Federal prosecutors countered that the United States has not recognized Maduro as Venezuela's legitimate head of state for years, maintaining that the indictment stands squarely within federal jurisdiction.",
+      "Meanwhile, Washington's broader Middle East military posture came under sharp human-rights scrutiny on December 16 after Amnesty International published a report criticizing the Pentagon's decision last winter to relocate roughly 7,500 U.S. service members out of major bases in Bahrain and Kuwait.",
+      "According to the Amnesty report, dispersing troops into commercial hotels and densely populated urban districts to shield personnel from potential Iranian counterattacks risked blurring the distinction between military targets and civilian infrastructure under international humanitarian law.",
+      "Diplomatic fallout from this week's G20 Leaders' Summit in Miami also continued reverberating across global capitals. House Foreign Affairs Ranking Member Gregory Meeks and European analysts criticized the White House for sidelining multilateral climate and Ukraine security pledges in favor of transactional bilateral trade pacts.",
+      "In particular, President Donald Trump's assertion during the summit that Russian President Vladimir Putin wants peace while blaming Ukrainian President Volodymyr Zelenskyy for stalled talks drew pointed pushback from Western allies tracking ongoing Russian strikes across Ukrainian energy infrastructure and front-line cities as winter intensifies across Eastern Europe and diplomatic deadlock persists."
+    ],
+    "image": "/uploads/news/maduro-manhattan-case-amnesty-troops-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-17T13:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Nicolás Maduro",
+      "Venezuela",
+      "Amnesty International",
+      "Middle East",
+      "G20 Fallout",
+      "World News"
+    ]
+  },
+  {
+    "id": "art-2026-12-17-jumanji-open-world-chinese-theatre-dune-part-three",
+    "slug": "jumanji-open-world-premiere-tcl-chinese-theatre-dune-part-three",
+    "title": "'Jumanji: Open World' Premieres at TCL Chinese Theatre as 'Dune: Part Three' Tracking Surges and Streaming Drops Heat Up",
+    "excerpt": "Hollywood's holiday movie season accelerates with Columbia Pictures' red-carpet premiere in Los Angeles, massive pre-sales for 'Dune: Part Three,' and new mid-week streaming releases.",
+    "content": [
+      "HOLLYWOOD — Star-studded holiday premieres and surging year-end ticket pre-sales energized the entertainment industry on December 16–17, 2026, led by Columbia Pictures' red-carpet world premiere of 'Jumanji: Open World' at the historic TCL Chinese Theatre in Los Angeles.",
+      "Crowds lined Hollywood Boulevard as cast and filmmakers celebrated the latest installment of the blockbuster adventure franchise, kicking off a high-stakes December theatrical corridor as studios compete for peak family and holiday-break attendance.",
+      "At the same time, pre-release box office tracking for Warner Bros. and Legendary's 'Dune: Part Three' continued climbing sharply ahead of this weekend's historic holiday showdown, with IMAX and premium large-format auditoriums reporting heavy advance bookings nationwide.",
+      "On streaming platforms, mid-week holiday programming expanded across Prime Video, Netflix, Max, and Hulu, highlighted by Thursday's debut of 'Call Me Bae' Season 2 on Prime Video alongside a wave of late-qualifying prestige dramas transitioning from festival runs to home screens.",
+      "Industry analysts noted that Netflix's aggressive push into live event programming—exemplified by massive recent viewership for the Tyson Fury vs. Anthony Joshua heavyweight boxing showcase—continues reshaping how audiences consume marquee sports and entertainment outside traditional pay-per-view walls.",
+      "Meanwhile, music charts reflected peak seasonal streaming alongside fresh independent album drops from artists such as Slayyyter, while film critics and awards voters finalized year-end top-ten lists ahead of January's Golden Globes and Critics Choice telecasts. Theater chains across North America reported brisk advance sales for mid-December family adventures and sci-fi spectacles alike, raising optimism for a strong year-end box office finish as studios roll out their largest holiday slates of the year to packed domestic and international theaters across IMAX, Dolby, and standard screens nationwide through New Year's."
+    ],
+    "image": "/uploads/news/jumanji-open-world-chinese-theatre-dune-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-17T13:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "Jumanji Open World",
+      "Dune Part Three",
+      "TCL Chinese Theatre",
+      "Streaming",
+      "Box Office",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-17-nasa-roman-10-billion-pixel-milky-way-iss-sprites",
+    "slug": "nasa-roman-telescope-10-billion-pixel-milky-way-300-million-stars",
+    "title": "NASA's Roman Telescope Unveils 10-Billion-Pixel Milky Way Panorama of 300 Million Stars as ISS Captures Red Sprites",
+    "excerpt": "The Nancy Grace Roman Space Telescope captures a sweeping 300-million-star survey of our galaxy while astronauts aboard the ISS photograph rare red sprites alongside Geminid meteors.",
+    "content": [
+      "WASHINGTON — NASA unveiled an extraordinary 10-billion-pixel panorama of the Milky Way captured by the Nancy Grace Roman Space Telescope on December 16–17, 2026, resolving an astonishing 300 million stars in a single wide-field cosmic mosaic.",
+      "Astrophysicists said the ultra-deep Galactic Plane survey demonstrates Roman's unmatched combination of Hubble-class sharpness and panoramic speed, allowing researchers to map dense star-forming dust lanes, binary star populations, and hidden stellar clusters near the Milky Way's crowded core.",
+      "Alongside the Milky Way release, NASA's OSIRIS-REx science teams highlighted follow-up laboratory analyses of asteroid Bennu samples revealing life-enabling phosphorus compounds—including triphosphate chains essential for cellular ATP—reinforcing how widespread prebiotic ingredients were in the early solar system.",
+      "In low-Earth orbit, astronauts aboard the International Space Station (ISS) shared striking high-altitude photographs capturing rare electrical discharges known as red sprites flashing above thunderstorms simultaneously with bright Geminid meteor streaks.",
+      "Scientists explained that transient luminous events like red sprites occur high in the mesosphere above intense lightning storms and remain difficult to study from the ground due to cloud cover, making orbital vantage points aboard the ISS uniquely valuable.",
+      "Meanwhile, NASA flight controllers confirmed that engineers re-established two-way communications with a distant deep-space probe after weeks of radio silence, capping a milestone week for space science and deep-space operations. Together, Roman's 300-million-star Milky Way survey, Bennu's prebiotic phosphorus chemistry, and orbital observations of upper-atmospheric sprites underscore the unprecedented breadth of U.S. astrophysics, planetary exploration, and spaceborne Earth-observation science heading into 2027, setting up next year's deep-space survey, dark-energy mapping, and precision direct exoplanet imaging campaigns."
+    ],
+    "image": "/uploads/news/roman-telescope-10-billion-pixel-milky-way-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-17T12:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "NASA",
+      "Roman Space Telescope",
+      "Milky Way",
+      "ISS",
+      "Red Sprites",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-17-texas-tech-cfp-forfeit-threat-nfl-christmas",
+    "slug": "texas-tech-challenges-cfp-forfeit-threat-castellanos-nfl-christmas-slate",
+    "title": "Texas Tech Challenges CFP Forfeit Threat Over QB Thomas Castellanos Ahead of 12-Team Playoff Kickoff as NFL Sets Christmas Slate",
+    "excerpt": "Red Raiders regents seek a restraining order before Saturday's Miami matchup as the 12-team College Football Playoff begins Friday and the NFL locks in its Christmas tripleheader.",
+    "content": [
+      "LUBBOCK, Texas — A high-stakes legal showdown erupted on the eve of the 12-team College Football Playoff on December 16–17, 2026, after Texas Tech challenged a CFP warning that the Red Raiders could face an automatic forfeit against Miami if quarterback Thomas Castellanos plays while deemed ineligible.",
+      "In response to the playoff committee's eligibility notice ahead of Saturday night's No. 10 Texas Tech at No. 7 Miami first-round clash, Texas Tech Board of Regents chairman Cody Campbell announced plans to seek a temporary restraining order in Lubbock County court to clear Castellanos for Saturday's 7:30 p.m. ET kickoff.",
+      "The courtroom scramble arrives just hours before the historic 12-team CFP opens Friday, December 18, with No. 9 Indiana visiting No. 8 BYU at 8:00 p.m. ET, followed on Saturday by No. 11 Iowa at No. 6 Tennessee and No. 12 Boise State at No. 5 Texas. Top seeds Georgia, Utah, Notre Dame, and Wake Forest await in the quarterfinals.",
+      "In the NFL, the league finalized network assignments and kickoff windows for its Week 16 Christmas blockbuster slate, featuring Texans at Eagles on Christmas Eve (Prime Video) and a Christmas Day tripleheader of Packers–Bears and Bills–Broncos on Netflix followed by Rams–Seahawks on FOX.",
+      "Elsewhere in Week 15 NFL storylines, the Carolina Panthers weighed NFC South clinch scenarios while the Seattle Seahawks praised immediate offensive line stability from veteran guard Quenton Nelson's return.",
+      "On the NBA and NHL fronts, Thursday's national schedule highlights the Dallas Mavericks visiting the Philadelphia 76ers on NBA TV alongside a full slate of mid-December hockey matchups as clubs jockey for winter conference positioning ahead of the holiday break. College athletics officials across the country are also watching the Lubbock County court filing closely, aware that an eleventh-hour restraining order could set a major legal precedent for postseason eligibility disputes across college athletics and future NCAA championship tournaments."
+    ],
+    "image": "/uploads/news/texas-tech-cfp-castellanos-nfl-christmas-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "College Football Playoff",
+      "Texas Tech",
+      "Thomas Castellanos",
+      "NFL Christmas",
+      "NBA",
+      "Sports"
+    ]
+  },
+  {
+    "id": "art-2026-12-17-telix-zircaix-fda-cdc-wastewater-covid",
+    "slug": "telix-resubmits-zircaix-kidney-cancer-bla-fda-cdc-wastewater-covid",
+    "title": "Telix Resubmits Zircaix Kidney Cancer PET Imaging BLA to FDA as CDC Wastewater Tracking Shows Regional COVID-19 Surge",
+    "excerpt": "Telix addresses prior manufacturing feedback for its targeted renal cancer imaging agent while federal health officials expand standardized measles-death reporting and winter viral tracking.",
+    "content": [
+      "WASHINGTON — Oncology diagnostics developer Telix Pharmaceuticals announced the formal resubmission of its Biologics License Application (BLA) to the U.S. Food and Drug Administration for TLX250-Px (Zircaix), a targeted positron emission tomography (PET) imaging agent designed to detect clear cell renal cell carcinoma.",
+      "The resubmission addresses earlier manufacturing questions outlined in a prior Complete Response Letter, positioning Zircaix for renewed FDA review as clinicians seek noninvasive precision imaging tools to distinguish aggressive kidney malignancies from benign renal masses.",
+      "The regulatory filing followed two landmark FDA clearances earlier this week: premarket approval for GRAIL's Galleri multi-cancer early detection blood test for adults 50 and older, and approval of Novartis's Khondaya (ianalumab-bdux) as the first targeted therapy for severe Sjögren's disease.",
+      "On the infectious disease front, the Centers for Disease Control and Prevention (CDC) reported on December 16–17 that national acute respiratory illness levels remain moderate overall, though wastewater surveillance reveals sharp regional spikes in COVID-19 viral activity ahead of holiday travel.",
+      "Emergency department visits for seasonal influenza are holding at moderate levels nationwide, prompting local health departments to urge high-risk residents and older adults to stay current on winter immunizations.",
+      "Meanwhile, federal and state epidemiologists continued implementing the CDC's newly standardized national measles-death definition formulated with the Council of State and Territorial Epidemiologists (CSTE)—raising the official 2026 federal toll to 17 while state agencies in Ohio and Pennsylvania track localized fatalities pushing near 20. Health officials reiterated that routine MMR vaccination remains the most effective barrier against severe pediatric complications, urging clinics and schools to verify immunization records ahead of holiday gatherings, winter travel, and school-term returns."
+    ],
+    "image": "/uploads/news/telix-zircaix-fda-cdc-wastewater-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-17T11:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "FDA",
+      "Telix",
+      "Zircaix",
+      "Kidney Cancer",
+      "CDC",
+      "Wastewater Surveillance",
+      "Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-17-fbi-arrests-macdill-suspect-china-immigration-high",
+    "slug": "fbi-arrests-macdill-afb-bomb-suspect-china-immigration-orders-high",
+    "title": "FBI Arrests Suspected MacDill Air Force Base Bomber Returned From China as Unaccompanied Minor Removal Orders Hit Decade High",
+    "excerpt": "Federal prosecutors charge Florida resident Alen Zheng after his return from China in connection with an explosive device at MacDill AFB, while new data shows over 30,000 child removal orders in 2026.",
+    "content": [
+      "TAMPA, Fla. — Federal law enforcement officials confirmed the arrest and return to the United States of Alen Zheng, a Florida resident accused of planting an explosive device at MacDill Air Force Base before fleeing to China, marking a major counterterrorism and extradition milestone.",
+      "According to the Department of Justice and the FBI, Zheng was taken into federal custody upon his return to U.S. soil to face federal charges tied to the explosive threat at the Tampa military installation, which houses U.S. Central Command and U.S. Special Operations Command headquarters.",
+      "In parallel national immigration news, a newly released joint legal report revealed that U.S. immigration judges ordered more than 30,000 unaccompanied migrant children to leave the country through 2026—a 10-year record high driven by accelerated court dockets and disruptions in federally funded legal representation.",
+      "Legal aid attorneys warned that many minors appeared in immigration courtrooms without counsel after funding for juvenile legal assistance programs was curtailed, increasing the number of in-absentia removal orders across major metropolitan dockets.",
+      "Simultaneously, the Department of Homeland Security and Immigration and Customs Enforcement (ICE) highlighted ongoing nationwide enforcement sweeps targeting undocumented individuals convicted of violent offenses.",
+      "Together, the high-profile MacDill Air Force Base prosecution and record-setting immigration court figures underscore an aggressive year-end push by federal justice and homeland security agencies across both domestic national security and border enforcement. Civil rights organizations and defense attorneys have pledged to challenge the lack of appointed counsel for unaccompanied minors in federal appellate courts as docket backlogs continue growing into 2027, creating steep logistical hurdles for immigration courts, federal defenders, and municipal social-service agencies nationwide as Congress prepares for the January leadership transition."
+    ],
+    "image": "/uploads/news/fbi-macdill-afb-suspect-immigration-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-17T11:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "FBI",
+      "MacDill Air Force Base",
+      "DOJ",
+      "Immigration Courts",
+      "ICE",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-16-senate-swears-in-sherrod-brown-ndaa-libya-arms",
     "slug": "senate-swears-in-sherrod-brown-ndaa-iran-impasse-libya-arms-plan",
     "title": "Senate Swears In Sherrod Brown Amid NDAA & Iran War-Powers Impasse as Libya $6B Arms Plan Draws Bipartisan Alarm",
