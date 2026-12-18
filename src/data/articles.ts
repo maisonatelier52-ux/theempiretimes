@@ -71,6 +71,268 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-18-congress-overrides-trump-veto-epstein-act-ii",
+    "slug": "congress-overrides-trump-veto-epstein-files-transparency-act-ii",
+    "title": "Congress Overwhelmingly Overrides Trump Veto to Enact 'Epstein Files Transparency Act II' Into Law",
+    "excerpt": "House votes 415-5 and Senate votes 98-1 to overturn President Donald Trump's veto, compelling unredacted DOJ disclosures as NDAA defense bill struggles continue.",
+    "content": [
+      "WASHINGTON — Congress delivered a rare and decisive bipartisan rebuke to President Donald Trump on December 17, 2026, overwhelmingly overriding his veto to enact the Epstein Files Transparency Act II into federal law without the president's signature.",
+      "In rapid succession, the House of Representatives voted 415–5 to overturn the veto before the Senate followed immediately with a 98–1 margin, easily surpassing the two-thirds constitutional threshold required in both chambers. The law compels the Department of Justice (DOJ) to release unredacted investigative files concerning late financier Jeffrey Epstein while granting state prosecutors and congressional oversight committees expanded document access.",
+      "Attorney General Todd Blanche signaled following the vote that the Justice Department intends to challenge portions of the newly enacted statute in federal court, setting up an immediate separation-of-powers clash over executive branch investigative privilege.",
+      "Yet even as lawmakers united across party lines on transparency legislation, the House remained deeply fractured over annual military spending, repeatedly rejecting the roughly $1.15 trillion National Defense Authorization Act (NDAA)—a cornerstone defense policy bill that had cleared Congress for more than six consecutive decades.",
+      "The defense package stumbled amid a convergence of conservative Republican deficit objections and unified Democratic opposition over the omission of language restricting Pentagon funding for ongoing U.S. military operations involving Iran.",
+      "Earlier negotiations had also sparked friction after lawmakers stripped out an administration-backed proposal to formally rebrand the Department of Defense as the 'Department of War,' leaving congressional leaders scrambling in the final hours of the 119th Congress to salvage essential military pay, readiness accounts, and procurement authorities before January's leadership handoff, when newly elected Democratic majorities will take the gavel in both the House and Senate."
+    ],
+    "image": "/uploads/news/congress-overrides-trump-veto-epstein-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-18T14:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Congress",
+      "Veto Override",
+      "Epstein Files",
+      "NDAA",
+      "Donald Trump",
+      "U.S. Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-18-micron-revenue-skyrockets-366-percent-margins",
+    "slug": "micron-revenue-skyrockets-366-percent-63-billion-stock-drops-margins",
+    "title": "Micron Revenue Skyrockets 366% to $63.61 Billion on AI Memory Boom, Yet Stock Drops Over 7% on Margin Caution",
+    "excerpt": "Micron crushes fiscal Q1 2027 expectations and projects $68 billion next quarter alongside a $36 billion buyback, but flattening sequential gross margins trigger an after-hours selloff.",
+    "content": [
+      "BOISE, Idaho — Micron Technology delivered one of the most staggering revenue reports of the artificial intelligence era on December 17, 2026, posting a 366 percent year-over-year surge in fiscal first-quarter revenue to $63.61 billion—yet its shares still tumbled more than 7 percent in extended trading.",
+      "Adjusted earnings per share reached $39.93, comfortably surpassing Wall Street consensus expectations near $61.83 billion in quarterly sales, as insatiable hyperscaler demand for high-bandwidth memory (HBM) and enterprise data center DRAM drove unprecedented pricing power.",
+      "Looking ahead, Micron management projected fiscal second-quarter revenue of roughly $68 billion and warned that tight global supply-demand conditions for advanced memory chips are likely to persist through 2027 and 2028. The board also authorized an additional $36 billion share repurchase program.",
+      "Despite the record-shattering financial results, institutional investors zeroed in on flattening sequential gross margins, sparking concern that cyclical memory-chip pricing may be approaching a near-term plateau.",
+      "Market strategists noted that the sharp post-earnings reversal reflects a broader valuation dilemma gripping AI-adjacent semiconductor stocks at the close of 2026, where even triple-digit growth beats face intense scrutiny over capital intensity and peak-margin sustainability.",
+      "With the Federal Reserve having lifted its benchmark policy rate to 4.00–4.25 percent earlier this month, technology portfolio managers are demanding ever-higher cash-flow visibility before extending multiples on hardware suppliers heading into the new year. Analysts added that Micron's massive $36 billion buyback and multi-year supply commitments with leading AI cloud providers underscore strong underlying demand, even as short-term traders lock in profits following an extraordinary 2026 rally that propelled memory-chip stocks to historic valuations across Wall Street and Asian semiconductor exchanges throughout 2026."
+    ],
+    "image": "/uploads/news/micron-revenue-366-percent-ai-margins-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-18T13:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Micron Technology",
+      "AI Memory",
+      "Semiconductors",
+      "Earnings",
+      "HBM",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-18-nike-revenue-drops-11-percent-china-slump",
+    "slug": "nike-revenue-drops-11-percent-china-slump-fed-tightening-2026",
+    "title": "Nike Revenue Drops 11% to $11.02 Billion Amid 29% China Slump as Investors Weigh Fed Tightening",
+    "excerpt": "Footwear giant misses fiscal Q2 2027 Wall Street estimates with diluted EPS of $0.37 as steep Greater China headwinds and Converse weakness offset CEO Elliott Hill's turnaround push.",
+    "content": [
+      "BEAVERTON, Ore. — Nike Inc. reported weaker-than-expected fiscal second-quarter results on December 17, 2026, posting an 11 percent year-over-year revenue decline to $11.02 billion and diluted earnings per share of $0.37, sending shares lower in post-earnings trading.",
+      "For the quarter ended November 30, 2026, both top- and bottom-line figures fell short of Wall Street consensus estimates, underscored by a steep 29 percent plunge in Greater China revenue where intensifying domestic athletic-apparel competition eroded market share.",
+      "Softness extended across Nike Direct digital channels and the company's Converse subsidiary, weighing on gross margins even as wholesale partners worked through legacy footwear inventory reductions.",
+      "Chief Executive Officer Elliott Hill reaffirmed full-year corporate guidance under his 'Full Stride Ahead' turnaround strategy, emphasizing renewed investments in core running, basketball performance innovation, and rebuilt retail-partner relationships ahead of 2027.",
+      "Retail analysts noted, however, that consumer-discretionary brands face a challenging macroeconomic backdrop following the Federal Reserve's 25-basis-point interest rate hike on December 9, which lifted the federal funds target range to 4.00–4.25 percent—the central bank's second rate increase of 2026.",
+      "With sticky inflation keeping borrowing costs elevated for American households and overseas demand uneven, institutional investors warned that Nike's multi-quarter margin recovery will likely require sharper cost discipline, tighter supply-chain management, and stronger full-price sell-through in North America, Europe, and Asia. Market watchers noted that retail competitors continue pressuring legacy athletic footwear brands across key running and lifestyle categories heading into the 2027 spring selling season, forcing executives to balance promotional discounting against long-term brand equity and wholesale partner profitability in key global markets through the holiday quarter."
+    ],
+    "image": "/uploads/news/nike-revenue-drop-china-slump-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-18T13:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": false,
+    "tags": [
+      "Nike",
+      "Earnings",
+      "Retail",
+      "Greater China",
+      "Federal Reserve",
+      "Business"
+    ]
+  },
+  {
+    "id": "art-2026-12-18-state-dept-rebukes-beijing-taiwan-cuba-defenses",
+    "slug": "state-department-rebukes-beijing-trump-xi-taiwan-talks-cuba-defenses",
+    "title": "State Department Rebukes Beijing's Account of Trump-Xi Taiwan Talks as Cuba Bolsters Defenses Amid Surveillance Friction",
+    "excerpt": "Washington calls China's characterization of Miami G20 discussions 'inaccurate' after Taipei protests, while Havana steps up military preparations over U.S. surveillance flights.",
+    "content": [
+      "WASHINGTON — A sharp diplomatic dispute erupted on Friday, December 18, 2026, as a U.S. State Department official formally pushed back against Beijing's characterization of private talks between President Donald Trump and Chinese President Xi Jinping, insisting official American policy toward Taiwan remains unchanged.",
+      "The friction began after China's Ministry of Foreign Affairs asserted that during their Miami G20 dinner, Trump stated the United States 'does not support the views and actions of the leader of the Taiwan region.' Taipei immediately condemned Beijing's statement as 'deliberately distorting the facts,' prompting Washington to label the Chinese readout 'inaccurate.'",
+      "Foreign policy analysts noted that the dispute underscores persistent fragility in U.S.–China relations following the December 14–15 Miami G20 Summit, where transactional trade proposals—including discussions on restarting U.S. crude oil shipments to Chinese refineries—coexisted with acute geopolitical mistrust.",
+      "Elsewhere in the Western Hemisphere, bilateral tensions with Havana escalated this week as Cuban officials reported stepped-up U.S. reconnaissance flights near the island and unveiled updated national defense readiness plans.",
+      "Cuban military leader Gen. Roberto Legrá announced that armed forces on the island are reinforcing defensive postures and preparing for potential airstrikes or further escalations amid severe energy shortages and tightening U.S. economic pressure.",
+      "Meanwhile, Middle East security concerns lingered near the Strait of Hormuz following recent maritime tanker incidents, keeping U.S. naval and diplomatic planners on high alert across multiple global flashpoints heading into the new year. European and Indo-Pacific diplomats also closely monitored Washington's mixed messaging on tariffs, regional defense commitments, and bilateral summits following this week's contentious G20 wrap-up in Miami, as global capitals reassess how Washington balances alliance commitments with bilateral dealmaking."
+    ],
+    "image": "/uploads/news/state-dept-taiwan-trump-xi-cuba-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-18T12:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Taiwan",
+      "U.S.-China Relations",
+      "State Department",
+      "Cuba",
+      "Strait of Hormuz",
+      "World News"
+    ]
+  },
+  {
+    "id": "art-2026-12-18-dunesday-box-office-avengers-doomsday-dune-part-three",
+    "slug": "dunesday-box-office-clash-avengers-doomsday-dune-part-three",
+    "title": "'Dunesday' Box Office Clash Ignites Global Cinemas as 'Avengers: Doomsday' Battles 'Dune: Part Three'",
+    "excerpt": "Round-the-clock screenings launch in Los Angeles and worldwide as Marvel's Russo-directed epic with Robert Downey Jr. squares off against Denis Villeneuve's sci-fi finale.",
+    "content": [
+      "LOS ANGELES — Movie theaters around the world experienced a historic holiday box office event on December 17–18, 2026, as Hollywood's long-anticipated 'Dunesday' showdown arrived—pitting Disney and Marvel Studios' 'Avengers: Doomsday' directly against Warner Bros. and Skydance's 'Dune: Part Three.'",
+      "Directed by Anthony and Joe Russo and featuring Robert Downey Jr.'s widely publicized return to the Marvel Cinematic Universe as Doctor Doom, 'Avengers: Doomsday' generated massive opening-day attendance across domestic and international markets.",
+      "Sharing the marquee, Denis Villeneuve's 'Dune: Part Three' drew widespread critical acclaim and heavy premium large-format and IMAX bookings as audiences flocked to see the conclusion of Paul Atreides' cinematic trilogy.",
+      "Multiplexes in major U.S. metropolitan hubs—including round-the-clock showtimes across Los Angeles—reported sold-out auditoriums and brisk double-feature concessions traffic as fans turned the twin premieres into a communal cultural phenomenon reminiscent of past blockbuster pairings.",
+      "Box office analysts projected that the combined domestic weekend haul from both tentpoles could challenge or surpass standing North American December opening records, providing a crucial fourth-quarter financial boost for theatrical exhibitors.",
+      "Entertainment executives noted that 'Dunesday' arrives alongside a bustling year-end awards corridor, with studios simultaneously campaigning prestige contenders following this week's 99th Academy Award shortlists and ahead of January's Golden Globes and Critics Choice telecasts. Independent theater owners and major circuits alike praised the dual-release event for bringing younger audiences, science-fiction devotees, and superhero fans back into packed auditoriums across the country, proving that major theatrical spectacles still command unmatched cultural urgency in the streaming era and setting a high bar for 2027 franchise releases and studio tentpoles worldwide across IMAX and standard screens."
+    ],
+    "image": "/uploads/news/dunesday-avengers-doomsday-dune-part-three-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-18T12:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Dunesday",
+      "Avengers Doomsday",
+      "Dune Part Three",
+      "Robert Downey Jr.",
+      "Box Office",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-18-nasa-escapade-gold-earth-hubble-galactic-bulge",
+    "slug": "nasa-escapade-gold-probe-farewell-earth-mars-hubble-galactic-bulge",
+    "title": "NASA's ESCAPADE 'Gold' Probe Captures Farewell Earth View En Route to Mars as Hubble Maps Galactic Bulge",
+    "excerpt": "Twin Mars-bound probe snaps visible and infrared Earth images from 38,500 miles away while Hubble surveys a 'dazzling ocean of stars' to support the Roman Space Telescope.",
+    "content": [
+      "WASHINGTON — NASA released striking new visible and infrared images of Earth on Friday, December 18, 2026, captured by the 'Gold' spacecraft—one of the twin probes comprising the ESCAPADE Mars mission—as it departed our planet's neighborhood toward a September 2027 rendezvous with the Red Planet.",
+      "Taken from roughly 38,500 miles away after looping around Lagrange point 2 and completing a trajectory-shaping Earth gravity-assist flyby, the farewell portraits showcase cloud systems and thermal signatures across Earth's atmosphere as the spacecraft accelerates into deep space.",
+      "Once ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) arrives in Martian orbit next year, the dual probes will measure how solar wind particles strip away Mars's upper atmosphere over time.",
+      "In parallel astrophysics news, NASA's Hubble Space Telescope unveiled a breathtaking new image capturing a dense 'ocean of stars' inside the Milky Way's central galactic bulge, laying essential calibration groundwork for the newly operational Nancy Grace Roman Space Telescope's microlensing and exoplanet surveys.",
+      "Astronomers also highlighted an intriguing NASA Astronomy Picture of the Day candidate flagged by citizen scientist Cameron Buccellato using AI on Fermi and Swift telescope data—two gamma-ray bursts with matching brightness profiles that may represent the first clear case of a gravitationally lensed gamma-ray burst.",
+      "Meanwhile, a separate NASA-affiliated study demonstrated how detecting 'ocean glint'—polarized starlight reflecting off shallow planetary angles—could help future observatories confirm liquid-water oceans on distant exoplanets, while Expedition 75 astronauts aboard the ISS conducted microgravity stem-cell research inside the Life Science Glovebox and monitored cellular differentiation using advanced Kibo laboratory microscopes to protect astronaut health during future multi-year deep-space voyages to the Moon and Mars, while also advancing regenerative medicine studies back on Earth."
+    ],
+    "image": "/uploads/news/nasa-escapade-gold-earth-hubble-bulge-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-18T11:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "NASA",
+      "ESCAPADE",
+      "Hubble Space Telescope",
+      "Mars",
+      "Gamma-Ray Burst",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-18-12-team-cfp-kicks-off-indiana-byu-provo",
+    "slug": "12-team-cfp-kicks-off-tonight-indiana-at-byu-lavell-edwards-stadium",
+    "title": "12-Team College Football Playoff Kicks Off Tonight With No. 9 Indiana Visiting No. 8 BYU at LaVell Edwards Stadium",
+    "excerpt": "Defending national champion Indiana faces BYU in Provo's latest-ever home game at 8:00 p.m. ET on ESPN, opening a packed weekend of four campus playoff battles.",
+    "content": [
+      "PROVO, Utah — The 2026 College Football Playoff kicks off tonight, Friday, December 18, at 8:00 p.m. ET on ESPN, as the No. 9 defending national champion Indiana Hoosiers visit the No. 8 BYU Cougars at LaVell Edwards Stadium in the latest calendar-date home football game BYU has ever hosted.",
+      "Oddsmakers list Indiana as a slight road favorite in freezing mountain-west conditions, with the winner advancing to the CFP Quarterfinals to face No. 1 overall seed Georgia in the Peach Bowl on New Year's Day.",
+      "Tonight's opener launches a marathon weekend of four campus-site first-round matchups across the 12-team bracket. Saturday's tripleheader opens at noon ET with No. 11 Iowa visiting No. 6 Tennessee, followed by No. 12 Boise State traveling to face No. 5 Texas at 3:30 p.m. ET.",
+      "The first round concludes Saturday night at 7:30 p.m. ET when No. 10 Texas Tech visits No. 7 Miami amid ongoing off-field eligibility drama surrounding Red Raiders quarterback Thomas Castellanos, while top-four seeds Georgia, Utah, Notre Dame, and Wake Forest await their quarterfinal opponents after earning first-round byes.",
+      "Across professional sports on December 17–18, NFL clubs finalized final-stretch December game plans heading into a pivotal Week 15 weekend slate, while NBA and NHL teams rolled through busy Thursday and Friday regular-season schedules.",
+      "College athletics administrators noted that the expanded campus-hosted first round continues generating massive regional economic activity and television ratings across the country as postseason intensity peaks before the holiday break. Fans in Provo prepared for freezing winter conditions inside LaVell Edwards Stadium as BYU looks to defend its home turf against Indiana's balanced offense and veteran championship pedigree in front of a sold-out crowd and a nationwide primetime television audience on ESPN, with a Peach Bowl quarterfinal berth against top-seeded Georgia on the line in Atlanta on New Year's Day afternoon in one of college football's marquee venues."
+    ],
+    "image": "/uploads/news/cfp-kickoff-indiana-byu-provo-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-18T11:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "College Football Playoff",
+      "Indiana Hoosiers",
+      "BYU Cougars",
+      "LaVell Edwards Stadium",
+      "CFP",
+      "Sports"
+    ]
+  },
+  {
+    "id": "art-2026-12-18-fda-approves-glemway-cagrisema-infusion-pump-alert",
+    "slug": "fda-approves-novo-nordisk-glemway-cagrisema-infusion-pump-alert",
+    "title": "FDA Approves Novo Nordisk's 'Glemway' Dual-Action Weight-Loss Drug as Agency Issues Infusion Pump Safety Alert",
+    "excerpt": "Glemway (CagriSema) becomes the first GLP-1 and amylin combination cleared for chronic weight management ahead of a January 2027 launch, while FDA flags IV flow-restriction risks.",
+    "content": [
+      "SILVER SPRING, Md. — The U.S. Food and Drug Administration (FDA) approved Novo Nordisk's 'Glemway' (semaglutide and cagrilintide injection, 2.4 mg/2.4 mg) on December 17, 2026, clearing the first chronic weight-management therapy combining a GLP-1 receptor agonist with an amylin analog.",
+      "Known clinically as CagriSema, Glemway achieved an average weight reduction of roughly 23 percent in pivotal trials and secured a milestone label inclusion demonstrating statistically significant improvements in physical function and mobility scores—the first such labeling claim granted to an anti-obesity medication. Novo Nordisk plans a full U.S. commercial launch in early January 2027.",
+      "On the same day, the FDA issued an urgent medical-device safety advisory warning hospitals and clinicians about over-infusion, under-infusion, or delayed therapy risks when large-volume infusion pumps are paired with certain intravenous sets containing flow-restricting small-pore filters, Y-sites, or check valves.",
+      "In parallel device oversight, federal regulators classified the recall and removal of Heraeus Medical Components' vascular guidewires as a Class I recall, the agency's most serious risk designation.",
+      "Meanwhile, the Centers for Disease Control and Prevention (CDC) reported that national seasonal influenza activity remains heavily elevated ahead of the winter holidays, driven predominantly by Influenza A(H1N1)pdm09 subclade E strains.",
+      "Federal forecasting models project continued high hospital admission rates through late December, while public health officials also monitor active measles transmission clusters under the CDC's newly standardized 2026 fatality reporting framework. Clinicians urged high-risk patients, older adults, and hospital pharmacy teams to review updated winter respiratory guidance and verify infusion-set compatibility immediately so patient care remains uninterrupted during the busy holiday staffing period across U.S. hospitals, surgical centers, and outpatient clinics."
+    ],
+    "image": "/uploads/news/fda-glemway-cagrisema-infusion-pump-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-18T10:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "FDA",
+      "Glemway",
+      "CagriSema",
+      "Novo Nordisk",
+      "Infusion Pumps",
+      "CDC",
+      "Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-18-howard-lutnick-senate-grilling-nvidia-china-exports",
+    "slug": "commerce-secretary-howard-lutnick-senate-grilling-nvidia-china-exports",
+    "title": "Commerce Secretary Howard Lutnick Faces Bipartisan Senate Grilling Over Nvidia AI Chip Exports to China",
+    "excerpt": "Senators press Lutnick on semiconductor export-control enforcement and national security loopholes during a tense Banking Committee hearing on Capitol Hill.",
+    "content": [
+      "WASHINGTON — U.S. Commerce Secretary Howard Lutnick faced intense, bipartisan questioning before the Senate Banking Committee on December 17, 2026, over federal enforcement of semiconductor export controls and reports that advanced American AI microchips designed by Nvidia continued reaching buyers in China.",
+      "Lawmakers from both parties pressed Lutnick on how the Bureau of Industry and Security (BIS) audits third-country transshipment hubs, cloud-compute access loopholes, and licensing exemptions amid growing alarm in Washington over China's rapid frontier AI development.",
+      "Senators cited recent disclosures surrounding paused Nvidia shipments and multi-billion-dollar hardware supply chains, demanding clearer accountability from the Commerce Department before the new Democratic-led 120th Congress convenes in January.",
+      "Lutnick defended the administration's export-control architecture, arguing that BIS has expanded global licensing requirements for quantum and advanced compute hardware while balancing American semiconductor competitiveness against national security imperatives.",
+      "The contentious Capitol Hill hearing unfolded just days after the White House's Miami G20 Summit, where President Donald Trump's private dinner with Chinese President Xi Jinping sparked separate debate over whether Washington might ease selective chip export restrictions as part of broader bilateral trade negotiations.",
+      "Committee members signaled that stricter statutory reporting mandates and expanded enforcement funding for BIS export-control investigators will be top bipartisan priorities early in 2027, underscoring rare cross-aisle consensus on safeguarding strategic U.S. technology. Technology trade associations, meanwhile, urged lawmakers to ensure new enforcement rules remain narrowly tailored so legitimate commercial semiconductor research and international academic collaborations are not disrupted while closing national-security gaps exploited by foreign military procurement networks and illicit brokers."
+    ],
+    "image": "/uploads/news/howard-lutnick-senate-nvidia-exports-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-18T10:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Howard Lutnick",
+      "Commerce Department",
+      "Nvidia",
+      "Export Controls",
+      "U.S. Senate",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-17-trump-vetoes-epstein-files-act-house-rejects-ndaa",
     "slug": "trump-vetoes-epstein-files-transparency-act-ii-house-rejects-ndaa",
     "title": "Trump Vetoes Bipartisan 'Epstein Files Transparency Act II' as House Rejects $1.15 Trillion Defense Bill",
