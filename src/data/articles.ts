@@ -71,6 +71,268 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-21-senate-passes-fisa-702-734-confirmations",
+    "slug": "senate-passes-fisa-section-702-extension-734-confirmations",
+    "title": "Senate Passes 73-25 FISA Section 702 Extension Through June 2027 as 119th Congress Wraps With 734 Confirmations",
+    "excerpt": "Lawmakers clear a six-month surveillance compromise and confirm over 100 weekend nominees before January's Democratic takeover, while the White House marks Space Force's 7th anniversary.",
+    "content": [
+      "WASHINGTON — The U.S. Senate wrapped up a marathon lame-duck legislative weekend early Sunday, December 20, 2026, voting 73–25 to approve a six-month extension of Foreign Intelligence Surveillance Act (FISA) Section 702 authorities through June 17, 2027, sending the compromise to President Donald Trump's desk.",
+      "Following months of partisan and civil-liberties deadlock, the House and Senate compromise preserves warrantless foreign intelligence collection powers while requiring the administration to declassify a consequential intelligence assessment tied to domestic oversight.",
+      "Ahead of Democrats taking majority control of both chambers of Congress in January, the outgoing Republican-led Senate also pushed through a sweeping final confirmation package of more than 100 executive and judicial nominees. President Trump celebrated that the 119th Congress closed with 734 total confirmations, including roughly 80 lifetime Article III federal judges.",
+      "At the same time, bipartisan friction intensified over executive-branch foreign and economic maneuvers. Incoming Senate Armed Services leaders warned the administration must consult Congress before taking any offensive military steps toward Cuba, while top Democrats opposed White House efforts to bypass congressional review windows on a pending $7 billion arms sale to Israel.",
+      "In parallel developments, reports detailed how White House aides utilized alternative federal funding pathways to acquire direct equity stakes in critical-mineral mining firms without creating a congressionally chartered sovereign wealth fund, while Trump stated an ODNI midterm election interference report would remain temporarily classified.",
+      "Separately, the White House marked the 7th anniversary of the U.S. Space Force on December 20 with an official proclamation highlighting ongoing planning for a new U.S. Space Academy, underscoring the administration's dual emphasis on executive defense initiatives, orbital deterrence, and space-domain readiness heading into 2027."
+    ],
+    "image": "/uploads/news/senate-fisa-702-734-confirmations-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-21T15:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "U.S. Senate",
+      "FISA Section 702",
+      "Judicial Confirmations",
+      "119th Congress",
+      "Space Force",
+      "Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-21-alphabet-gemini-helium-senate-chip-exports",
+    "slug": "alphabet-climbs-gemini-helium-rollout-senate-ai-export-controls",
+    "title": "Alphabet Climbs on 'Gemini Helium' Rollout as Chipmakers Shrug Off Senate AI Export Controls",
+    "excerpt": "Alphabet rises over 3% pre-market following its Gemini Helium launch while Nvidia and Micron advance despite strict new Senate chip export legislation and China's warning of countermeasures.",
+    "content": [
+      "MOUNTAIN VIEW, Calif. — Alphabet Inc. shares climbed more than 3 percent in pre-market trading on Monday, December 21, 2026, following the rollout of 'Gemini Helium,' leading a broader technology rebound as semiconductor bellwethers shrugged off strict new U.S. export-control legislation.",
+      "Wall Street's upbeat tech tone arrived even after the U.S. Senate passed tighter export restrictions targeting advanced artificial intelligence accelerators and chipmaking equipment bound for China, incorporating provisions from the AI Overwatch Act and Chip Security Act.",
+      "Although Beijing vowed 'resolute measures' in response to the Senate package, leading semiconductor names including Nvidia (NVDA) and Micron Technology (MU) traded higher early Monday, signaling that institutional investors remain focused on resilient hyperscaler demand and year-end portfolio rebalancing.",
+      "Across the financial and enterprise technology sectors, however, chief information security officers faced mounting pressure over AI-powered cyberattacks targeting banking infrastructure, payment rails, and account encryption standards heading into the peak holiday transaction window.",
+      "Industry analysts noted that the divergence between Washington's escalating statutory export barriers and Wall Street's appetite for next-generation AI software—exemplified by Alphabet's Gemini Helium debut—highlights how rapid model innovation continues outpacing geopolitical headwinds.",
+      "With U.S. equity markets operating on a shortened Christmas schedule later this week, technology traders are watching whether Monday's pre-market momentum can sustain semiconductor and mega-cap cloud valuations through Wednesday's key macroeconomic inflation release. Institutional desks noted that software and cloud leaders offering clear enterprise monetization are drawing renewed capital as year-end portfolio managers rebalance away from pure hardware cyclicality and scrutinize 2027 enterprise AI software budgets and cloud-infrastructure capital returns."
+    ],
+    "image": "/uploads/news/alphabet-gemini-helium-chip-exports-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-21T14:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Alphabet",
+      "Gemini Helium",
+      "AI Chips",
+      "Export Controls",
+      "Nvidia",
+      "Cybersecurity",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-21-wall-street-holiday-week-vix-plummets-pce",
+    "slug": "wall-street-opens-holiday-week-higher-vix-plummets-pce-inflation",
+    "title": "Wall Street Opens Holiday Week Higher as VIX Fear Gauge Plummets 15% Ahead of Crucial PCE Inflation Data",
+    "excerpt": "Stocks build on Friday's strong rebound with the Dow at 49,574 and S&P 500 at 7,301, while New York Fed President John Williams's hawkish remarks push 10-year yields near 4.99%.",
+    "content": [
+      "NEW YORK — U.S. equities opened the final full trading week before Christmas on firmer footing Monday, December 21, 2026, building on a strong Friday rally that sent the CBOE Volatility Index (VIX)—Wall Street's closely watched fear gauge—tumbling nearly 15 percent to 17.39, its lowest reading since early November.",
+      "Heading into the holiday-shortened week, Friday's rebound lifted the Dow Jones Industrial Average 1.23 percent to 49,574.63, pushed the S&P 500 up 1.46 percent to 7,301.33, and propelled the Nasdaq Composite 1.92 percent higher to 24,888.18, with modest gains extending into Monday's pre-market session.",
+      "Despite easing equity volatility, bond markets remained tense after New York Federal Reserve President John Williams signaled that benchmark interest rates may still need to move higher to keep the U.S. economy in balance, strengthening the dollar and lifting the 10-year U.S. Treasury yield toward the 4.99 percent threshold.",
+      "Fixed-income desks and equity strategists are positioning cautiously ahead of Wednesday, December 23, when the Commerce Department releases the November Personal Consumption Expenditures (PCE) price index—the Federal Reserve's preferred inflation gauge—which will heavily shape expectations for the January policy meeting.",
+      "Traders must also navigate compressed holiday liquidity, with U.S. stock exchanges closing early on Christmas Eve, Thursday, December 24, and remaining shut all day on Christmas Day, Friday, December 25.",
+      "Portfolio managers noted that if Wednesday's core PCE reading confirms sticky services and housing inflation, near-5 percent Treasury yields could quickly test Wall Street's late-December Santa Claus rally. Economists added that tight labor markets and persistent tariff pass-through effects leave the Federal Reserve with minimal room to signal rate cuts in early 2027, keeping borrowing costs elevated across corporate credit, small-business loans, and residential mortgages through the winter season and into early next year."
+    ],
+    "image": "/uploads/news/wall-street-holiday-week-vix-pce-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-21T14:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Wall Street",
+      "VIX",
+      "PCE Inflation",
+      "Federal Reserve",
+      "Treasury Yields",
+      "Business"
+    ]
+  },
+  {
+    "id": "art-2026-12-21-marco-rubio-hormuz-energy-guantanamo-cuba",
+    "slug": "marco-rubio-strait-of-hormuz-energy-transit-guantanamo-cuba",
+    "title": "Marco Rubio Says Strait of Hormuz Energy Transit Rebounds to 80% as U.S. Marines Deploy Near Guantánamo Bay",
+    "excerpt": "Secretary of State credits U.S. military operations for reopening Gulf shipping lanes while fresh sanctions against Cuban entities and troop deployments near Guantánamo trigger regional alarm.",
+    "content": [
+      "WASHINGTON — U.S. Secretary of State Marco Rubio announced on December 20, 2026, that commercial energy transit through the strategic Strait of Hormuz has recovered to roughly 80 percent of normal pre-conflict levels, crediting U.S. military operations and White House policy for reopening the vital Persian Gulf waterway.",
+      "Speaking in a televised interview, Rubio noted that while international tankers have largely resumed passage through the chokepoint, Iranian crude oil shipments remain blocked under active U.S. enforcement. Iranian officials countered by asserting that Tehran's regional posture has left Washington diplomatically isolated amid ongoing friction across Gaza, Lebanon, and the Gulf.",
+      "In the Western Hemisphere, Rubio also defended federal narcotics-trafficking prosecutions against detained former Venezuelan leader Nicolás Maduro while unveiling fresh economic sanctions targeting key Cuban state entities.",
+      "Those sanctions—paired with the deployment of additional U.S. Marines and military personnel near Guantánamo Bay—sparked heightened anxiety across Latin America and Europe over the possibility of a holiday-season military escalation against Havana.",
+      "Canadian and European outlets reported that ordinary Cuban households are facing acute hardship from prolonged fuel shortages and tightening U.S. economic blockades, while congressional defense leaders in Washington demanded formal consultation before any offensive operations.",
+      "Meanwhile, in Asia-Pacific diplomacy, U.S. Senator Jim Banks urged Lithuania to preserve the official name of Taiwan's representative office in Vilnius against Beijing's pressure, and Taipei thanked Congress for passing the NASA Authorization Act of 2026 expanding U.S.–Taiwan civilian space cooperation. Diplomatic observers said Washington's simultaneous engagement across the Gulf, Caribbean, and Indo-Pacific underscores a stretched global security agenda entering 2027, with incoming congressional committees preparing oversight hearings on regional deployments."
+    ],
+    "image": "/uploads/news/marco-rubio-hormuz-guantanamo-cuba-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-21T13:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Marco Rubio",
+      "Strait of Hormuz",
+      "Cuba",
+      "Guantánamo Bay",
+      "Taiwan",
+      "World News"
+    ]
+  },
+  {
+    "id": "art-2026-12-21-avengers-doomsday-365m-record-dunesday",
+    "slug": "avengers-doomsday-shatters-domestic-opening-record-365-million-dunesday",
+    "title": "'Avengers: Doomsday' Shatters Domestic Opening Record With $365 Million as 'Dunesday' Hits $465 Million Weekend",
+    "excerpt": "Marvel's blockbuster grosses $975 million globally in its debut frame alongside $78 million domestic for 'Dune: Part Three,' delivering the highest-grossing weekend in North American history.",
+    "content": [
+      "LOS ANGELES — Hollywood's historic 'Dunesday' double feature shattered all-time box office benchmarks over the December 18–20, 2026 weekend, propelling combined North American ticket sales to an unprecedented $462 million to $465 million.",
+      "Disney and Marvel Studios' 'Avengers: Doomsday' led the record-breaking surge with an extraordinary $365 million three-day domestic opening across 4,020 theaters, eclipsing the $360 million mark set earlier this year by 'Spider-Man: Brand New Day' to become the biggest domestic opening weekend in cinema history.",
+      "Fueled by a $75 million Thursday preview haul and a staggering $180 million opening Friday, 'Avengers: Doomsday' added massive international receipts to reach an estimated $975 million worldwide debut—ranking as the second-largest global opening weekend of all time behind 'Avengers: Endgame.'",
+      "Sharing the cultural spotlight, Warner Bros. and Legendary's 'Dune: Part Three' posted a strong $78 million domestic opening across 3,602 theaters, bolstered by sold-out IMAX and premium large-format auditoriums, bringing its global weekend total to $181 million.",
+      "Theater chain executives praised the simultaneous December 18 rollout for proving that two distinct event tentpoles can coexist and expand total theatrical attendance, generating record holiday concessions revenue and multi-week repeat viewings.",
+      "Entertainment analysts noted that the $465 million industry-wide frame gives North American exhibitors tremendous momentum heading into Christmas week and New Year's holiday moviegoing. Box office trackers added that strong word-of-mouth for both 'Avengers: Doomsday' and 'Dune: Part Three' across IMAX, Dolby Cinema, and standard auditoriums is driving unprecedented repeat attendance, while overseas markets in Europe, Asia, and Latin America continue posting record single-day holiday grosses, positioning both films for massive multi-week runs into January and reshaping studio release strategies across the global entertainment industry."
+    ],
+    "image": "/uploads/news/avengers-doomsday-365m-record-dunesday-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-21T13:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Avengers Doomsday",
+      "Dune Part Three",
+      "Dunesday",
+      "Box Office Record",
+      "Marvel",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-21-iss-cardinal-muscle-nasa-moon-base",
+    "slug": "iss-astronauts-cardinal-muscle-venous-haemostasis-nasa-moon-base",
+    "title": "ISS Astronauts Advance 'Cardinal Muscle 2.0' and Blood-Clotting Biology as NASA Plans Moon Base Mission Control",
+    "excerpt": "Orbital crews test engineered muscle tissues and prepare joint NASA-ESA blood-flow experiments ahead of agency briefings on permanent Artemis lunar surface operations.",
+    "content": [
+      "HOUSTON — Astronauts aboard the International Space Station (ISS) dedicated their December 20–21, 2026 science schedule to critical microgravity human-health studies designed to safeguard crews during future multi-year Artemis lunar missions and deep-space voyages to Mars.",
+      "Mission flight engineers focused heavily on stem-cell preservation and tissue engineering inside the station's orbital laboratories, advancing the 'Cardinal Muscle 2.0' experiment to test how engineered skeletal muscle fibers respond to weightlessness and pharmaceutical countermeasures that prevent muscle atrophy.",
+      "In parallel, crew members prepared hardware for 'Venous Haemostasis,' a collaborative investigation between NASA and the European Space Agency (ESA) analyzing how prolonged microgravity alters venous blood flow, vascular circulation, and blood-clotting risks in astronaut upper bodies.",
+      "Medical researchers noted that understanding fluid shifts and clot formation in orbit is essential before astronauts spend months living in partial lunar gravity or zero-gravity transit habitats.",
+      "Down on the ground, NASA scheduled high-profile mission planning briefings outlining command-and-control architectures, surface communications, and logistics structures for permanent Artemis Moon base operations.",
+      "Space policy analysts added that the newly passed NASA Authorization Act of 2026 also reinforces international civilian space partnerships—including expanded satellite and Earth-observation collaboration with Taiwan—as commercial and government lunar programs accelerate into 2027. Together with ongoing deep-space communications upgrades and orbital life-science experiments, NASA officials say the station's biomedical findings are directly shaping next-generation radiation shielding, pharmacological countermeasures, and crew exercise protocols for multi-month Artemis surface habitats and future human missions to Mars, as commercial and government lunar partners prepare new orbital research payloads for 2027."
+    ],
+    "image": "/uploads/news/iss-cardinal-muscle-nasa-moon-base-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-21T12:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "ISS",
+      "NASA",
+      "Cardinal Muscle",
+      "Artemis",
+      "Moon Base",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-21-lions-edge-vikings-snf-miami-texas-tech-cfp",
+    "slug": "lions-edge-vikings-27-24-snf-miami-texas-tech-cfp-double-ot",
+    "title": "Detroit Lions Edge Minnesota Vikings 27-24 on Sunday Night Football as Miami Outlasts Texas Tech in CFP Double-OT Thriller",
+    "excerpt": "Detroit claims a pivotal NFC North victory in Week 15 while the Hurricanes survive a 35-33 double-overtime classic to close the College Football Playoff first round.",
+    "content": [
+      "DETROIT — The Detroit Lions outlasted the Minnesota Vikings 27–24 on Sunday Night Football, December 20, 2026, capturing a pivotal Week 15 NFC North victory that tightened the conference's late-season playoff seeding race.",
+      "Earlier Sunday across Week 15 NFL action, the Carolina Panthers routed the Cincinnati Bengals 45–20, the Green Bay Packers cruised past the Miami Dolphins 28–7, the Los Angeles Rams defeated the Dallas Cowboys 30–23, and the Baltimore Ravens and Pittsburgh Steelers battled to a grueling 13–13 overtime tie. Attention now turns to Monday Night Football featuring the New England Patriots against the Kansas City Chiefs.",
+      "On the college gridiron, the 12-team College Football Playoff wrapped up an unforgettable first-round weekend highlighted by Miami (FL) surviving Texas Tech 35–33 in a dramatic double-overtime thriller on Saturday night.",
+      "With campus-site opening games complete, the bracket's top four seeded teams—Georgia, Utah, Notre Dame, and Wake Forest—now prepare to face first-round survivors in the CFP Quarterfinals beginning with the Fiesta Bowl on December 30 and continuing on New Year's Day 2027.",
+      "On the NBA hardwood Monday, December 21, a busy 10-game regular-season slate headlines winter basketball action, led by the New York Knicks visiting the Cleveland Cavaliers, Chicago Bulls facing the Miami Heat, Indiana Pacers meeting the Los Angeles Lakers, and Denver Nuggets squaring off against the LA Clippers.",
+      "Sports broadcasters noted that the convergence of NFL divisional races, CFP quarterfinal matchups, and holiday-week NBA showdowns sets up one of the busiest sports viewing stretches of the winter calendar. Fans across the Midwest and South are already turning attention to the Fiesta Bowl and New Year's Day quarterfinal slate, where unbeaten and top-ranked contenders will test whether first-round momentum can topple rested top-four seeds in high-stakes bowl venues across Arizona, Georgia, Texas, and Louisiana as college football crowns its 2026–27 national champion."
+    ],
+    "image": "/uploads/news/lions-vikings-snf-miami-texas-tech-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-21T12:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Detroit Lions",
+      "Minnesota Vikings",
+      "Sunday Night Football",
+      "College Football Playoff",
+      "Miami Hurricanes",
+      "NBA"
+    ]
+  },
+  {
+    "id": "art-2026-12-21-us-measles-9210-flu-hospitalizations-fda-trials",
+    "slug": "us-measles-cases-top-9210-flu-hospitalizations-fda-clinical-trial-overhaul",
+    "title": "U.S. Measles Cases Top 9,210 With 22 Deaths as Flu Hospitalizations Surge and FDA Proposes Clinical Trial Overhaul",
+    "excerpt": "CDC reports the highest U.S. measles total since 1991 alongside rising A(H1N1) flu admissions, while FDA moves to modernize decades-old clinical trial regulations.",
+    "content": [
+      "ATLANTA — U.S. measles infections have surpassed 9,210 confirmed cases in 2026—the highest annual total since 1991—with 22 federally reported deaths and more than 930 hospitalizations, according to weekend surveillance data from the Centers for Disease Control and Prevention (CDC).",
+      "Roughly 10 percent of infected patients have required inpatient hospital care amid multi-state outbreaks fueled by declining childhood MMR vaccination coverage. Following more than 12 months of continuous domestic transmission, the Pan American Health Organization (PAHO) formally stripped the United States of the measles elimination status it had held since 2000.",
+      "Compound winter strain is also hitting emergency departments as CDC FluView surveillance shows seasonal influenza hospitalizations climbing sharply nationwide. Influenza A(H1N1)pdm09 accounts for roughly 99.7 percent of subtyped influenza A specimens, with most falling under newly categorized subclade E groups, prompting federal models to project elevated admissions through New Year's.",
+      "On the regulatory front, the U.S. Food and Drug Administration (FDA) closed out a record-setting year of novel therapy approvals by proposing its most sweeping modernization of clinical trial regulations in decades, aimed at streamlining evidence generation and adaptive trial designs.",
+      "Separately, the FDA's Center for Biologics Evaluation and Research (CBER) outlined updated analytical validation and quality-control benchmarks for next-generation biologics, using mRNA and lipid nanoparticle platforms as core regulatory templates.",
+      "Public health officials urged families planning holiday travel to verify MMR and seasonal flu immunizations promptly and isolate suspected respiratory or rash cases to curb further winter transmission. Hospital administrators across affected states warned that simultaneous surges in pediatric measles exposures and adult influenza admissions are straining emergency-room capacity ahead of Christmas and New Year's gatherings."
+    ],
+    "image": "/uploads/news/cdc-measles-9210-flu-fda-trials-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-21T11:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "CDC",
+      "Measles",
+      "Influenza",
+      "FDA",
+      "Clinical Trials",
+      "Public Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-21-tsa-holiday-travel-winter-storms-lake-ontario",
+    "slug": "tsa-record-holiday-travel-rush-winter-storms-lake-ontario-lawsuit",
+    "title": "TSA Braces for Record Holiday Travel Rush Amid Western Winter Storms as New York Sues Over Lake Ontario Renaming",
+    "excerpt": "Airports prepare for one of the busiest Christmas travel weeks in decades while developing western storm systems threaten delays, and New York officials challenge federal border-feature renaming.",
+    "content": [
+      "WASHINGTON — The Transportation Security Administration (TSA) and major U.S. airlines braced Monday, December 21, 2026, for what federal aviation planners project will be one of the busiest Christmas holiday travel weeks in decades, even as developing winter storm systems across the western United States threaten flight delays.",
+      "Airport screening checkpoints nationwide deployed peak seasonal staffing and extended K-9 and automated lane operations to manage surging passenger volumes ahead of Christmas Eve and New Year's transit.",
+      "Meteorologists warned travelers heading through Mountain West and Pacific Northwest hubs to monitor airline schedules closely as snow, high winds, and freezing rain sweep across regional corridors, potentially rippling into connecting hubs across the Midwest and East Coast.",
+      "Elsewhere in domestic U.S. news, local New York officials and legal advocacy groups filed a federal lawsuit challenging Trump administration executive actions aimed at unilaterally renaming geographic border features, including Lake Ontario.",
+      "Plaintiffs argued in court filings that the White House overstepped statutory authority established by Congress for geographic naming boards and ignored state and cross-border consultation requirements.",
+      "Together with ongoing federal litigation over executive branch appointments and administrative authority, the Lake Ontario suit adds another front to the legal battles shaping the final weeks of 2026 as millions of Americans hit highways and airports for the holidays. Aviation officials advised flyers to check airline mobile alerts early, arrive ahead of peak morning departure banks, and allow extra time for de-icing and winter weather rerouting across northern and western corridors. Meanwhile, New York legal analysts say the Lake Ontario naming challenge could set an important precedent governing how federal agencies apply executive geographic-naming directives without explicit congressional legislation, public hearings, or state-level review."
+    ],
+    "image": "/uploads/news/tsa-holiday-travel-lake-ontario-lawsuit-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-21T11:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": false,
+    "tags": [
+      "TSA",
+      "Holiday Travel",
+      "Winter Storms",
+      "Lake Ontario",
+      "Federal Lawsuit",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-18-congress-overrides-trump-veto-epstein-act-ii",
     "slug": "congress-overrides-trump-veto-epstein-files-transparency-act-ii",
     "title": "Congress Overwhelmingly Overrides Trump Veto to Enact 'Epstein Files Transparency Act II' Into Law",
