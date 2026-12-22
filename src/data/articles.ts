@@ -71,6 +71,268 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-22-house-passes-export-controls-modernization-act",
+    "slug": "house-passes-export-controls-modernization-act-331-0-congress",
+    "title": "House Passes Export Controls Modernization Act 331-0 as Congress Asserts Authority After Epstein Override",
+    "excerpt": "Following unanimous Senate approval, the House sends strict AI chip export legislation to President Trump's desk amid ongoing fallout from the 98-1 and 415-5 Epstein veto override.",
+    "content": [
+      "WASHINGTON — The U.S. House of Representatives voted 331–0 on December 21–22, 2026, to pass the Export Control Modernization Act (S.6088), sending sweeping new artificial intelligence semiconductor restrictions to President Donald Trump's desk just days after Congress delivered the first veto override of his second term.",
+      "Following unanimous passage in the Senate, the bipartisan House vote—championed by House Foreign Affairs Ranking Member Gregory Meeks and defense hawks—tightens federal restrictions blocking China's access to advanced U.S.-manufactured AI accelerators and computing power abroad while pressing allies such as Japan and the Netherlands to align their export regimes.",
+      "Lawmakers said the bill was propelled by intense frustration over recent disclosures involving Commerce Department oversight and Nvidia AI microchips reaching restricted Chinese buyers, marking a rare unified legislative check on executive trade enforcement.",
+      "The unanimous export-control vote followed immediately on the heels of Congress's historic bipartisan override of President Trump's midnight veto of the Epstein Files Transparency Act II, which cleared the Senate 98–1 and the House 415–5.",
+      "Under the newly enacted transparency statute, the Department of Justice is compelled to release additional unredacted investigative records concerning Jeffrey Epstein, while survivors, state attorneys general, and members of Congress gain legal standing to sue the DOJ in federal court if records are improperly withheld or redacted.",
+      "Although the White House and Justice Department signaled they may challenge portions of the transparency law in court, congressional analysts noted that the back-to-back unanimous export bill and overwhelming veto override underscore an unusually assertive Congress reclaiming statutory authority heading into 2027. Legal observers also pointed out that the incoming Democratic-controlled 120th Congress will inherit sweeping new oversight leverage over both DOJ disclosures and Commerce Department semiconductor licensing."
+    ],
+    "image": "/uploads/news/house-export-controls-331-0-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-22T11:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "U.S. House",
+      "Export Controls",
+      "AI Chips",
+      "Epstein Files",
+      "Veto Override",
+      "Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-22-us-relaxes-itar-space-tech-cybersecurity-rebound",
+    "slug": "us-relaxes-itar-space-tech-export-rules-cybersecurity-rebound",
+    "title": "U.S. Relaxes ITAR Space Tech Export Rules for Commercial Satellites as Cybersecurity Stocks Rebound",
+    "excerpt": "State, Defense, and Commerce departments ease commercial satellite export rules to boost global competitiveness while cybersecurity shares rally and enterprise AI automation expands.",
+    "content": [
+      "WASHINGTON — In a major regulatory shift for the American aerospace and technology industries, the U.S. Department of State—working alongside the Departments of Defense and Commerce—moved this week to relax export controls under the International Traffic in Arms Regulations (ITAR) governing commercial satellite systems and spacecraft-servicing equipment.",
+      "Federal officials said the updated framework removes outdated licensing bottlenecks so domestic commercial space firms can compete more effectively for international civilian launch, orbital servicing, and telecommunications satellite contracts without sacrificing core national-security safeguards.",
+      "Across equity and enterprise software markets on December 21–22, 2026, cybersecurity stocks staged a notable rebound, easing earlier 2026 investor fears that rapid generative AI adoption would cannibalize traditional security software vendors and endpoint protection platforms.",
+      "Enterprise technology integration also remained in focus as major industrial and IT services firms expanded automated operations—highlighted by HCLTech extending its AI-driven site reliability engineering framework with Volvo Group to streamline global infrastructure monitoring and reduce downtime costs.",
+      "Meanwhile, Wall Street strategists debated growing index concentration across the U.S. technology sector, noting that the top 10 stocks in the S&P 500 now represent more than 35 percent of total index weight.",
+      "Because sharp tech swings defined much of 2026, portfolio advisors increasingly recommended pairing mega-cap AI and cloud exposure with equal-weight funds, cybersecurity leaders, and aerospace beneficiaries ahead of the 2027 trading calendar. Commercial satellite operators and orbital servicing startups welcomed the ITAR reforms, noting that streamlined licensing will shorten contract timelines with allied telecommunications and Earth-observation customers across Europe and Asia, positioning U.S. launch providers for stronger 2027 export growth."
+    ],
+    "image": "/uploads/news/itar-space-tech-cybersecurity-rebound-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-22T11:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "ITAR",
+      "Commercial Space",
+      "Satellites",
+      "Cybersecurity",
+      "S&P 500",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-22-brent-crude-surges-past-90-treasury-yield-5-percent",
+    "slug": "brent-crude-surges-past-90-dollars-treasury-yield-near-5-percent",
+    "title": "Brent Crude Surges Past $90 a Barrel on Middle East Supply Fears as 10-Year Treasury Yield Hovers Near 5%",
+    "excerpt": "Energy prices climb above $90.23 for Brent and $81.28 for WTI amid shipping lane threats, keeping inflation pressure high ahead of PCE, GDP, and consumer confidence reports.",
+    "content": [
+      "NEW YORK — Global crude oil prices pushed past the $90-a-barrel milestone on December 21–22, 2026, as escalating attacks on Middle East energy infrastructure and critical maritime shipping lanes stoked fresh supply anxiety across commodity and bond markets.",
+      "International benchmark Brent crude climbed above $90.23 a barrel while U.S. West Texas Intermediate (WTI) traded near $81.28, threatening to reverse months of pump-price relief and inject renewed import-cost pressure into corporate supply chains ahead of 2027.",
+      "The energy rally kept fixed-income traders on edge, holding the U.S. 10-year Treasury yield near 4.99 percent—just shy of the psychologically critical 5 percent mark—as institutional bond desks weighed persistent fiscal deficits alongside energy-driven inflation risks.",
+      "On Wall Street, U.S. stocks entered the holiday-shortened week riding momentum from last week's sharp rebound, when the Nasdaq Composite gained roughly 5.5 percent and the S&P 500 climbed 3.3 percent as panic selling subsided.",
+      "Still, strategists cautioned that mid-week macroeconomic releases—including the November Personal Consumption Expenditures (PCE) price index, revised third-quarter GDP figures, and consumer confidence surveys—will heavily dictate whether the Federal Reserve maintains its hawkish interest rate trajectory into January.",
+      "With top-10 mega-cap concentration exceeding 35 percent of the S&P 500 and energy prices rebounding sharply, wealth managers advised clients to prepare for heightened rate sensitivity and sector rotation across energy, industrials, and defensive equities. Economists added that sustained $90-plus Brent crude could feed directly into headline consumer prices and airline operating expenses during peak winter travel, complicating the Federal Reserve's path on interest rates in early 2027 and testing corporate profit margins across transportation, retail, and manufacturing ahead of the first-quarter earnings season and upcoming Federal Open Market Committee deliberations."
+    ],
+    "image": "/uploads/news/brent-crude-90-treasury-yield-5-percent-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-22T10:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Brent Crude",
+      "Oil Prices",
+      "Treasury Yields",
+      "PCE Inflation",
+      "Wall Street",
+      "Business"
+    ]
+  },
+  {
+    "id": "art-2026-12-22-senate-foreign-relations-iran-hearings-china-visas",
+    "slug": "senate-foreign-relations-iran-hearings-us-visas-china-influence",
+    "title": "Incoming Senate Foreign Relations Chair Plans Iran Conflict Hearings as U.S. Restricts Visas Over China Influence",
+    "excerpt": "Sen. Chris Coons prepares oversight probes into U.S. military diversions to CENTCOM as Gulf missile interceptions continue and Secretary Marco Rubio penalizes Caribbean actors tied to Beijing.",
+    "content": [
+      "WASHINGTON — Incoming Senate Foreign Relations Committee Chairman Chris Coons announced plans this week to launch formal congressional hearings examining the origins and strategic toll of the ongoing U.S. military conflict with Iran, signaling intensified Capitol Hill oversight in January.",
+      "Lawmakers raised sharp questions regarding the administration's lack of prior consultation with NATO and Gulf partners, as well as mounting strain on U.S. Pacific Command readiness caused by diverting thousands of troops and air-defense assets to Central Command.",
+      "In the Persian Gulf, kinetic threats persisted on December 21–22 as Kuwaiti air defenses intercepted incoming drone and missile salvos amid Iranian Revolutionary Guard Corps (IRGC) claims of targeting U.S. Patriot missile batteries. Simultaneously, the White House pressed forward with a nearly $7 billion offensive weapons package for Israel amid political transition under Israeli Prime Minister Gadi Eisenkot.",
+      "In the Western Hemisphere, incoming House Foreign Affairs leaders threatened legislation to block funding for potential military escalations against Cuba, citing severe humanitarian strain from tightening fuel embargoes.",
+      "Separately, Secretary of State Marco Rubio announced new U.S. visa restrictions targeting individuals in Belize, Jamaica, Panama, and Trinidad and Tobago accused of acting on behalf of the Chinese Communist Party to undermine American security interests in the Caribbean and Central America.",
+      "Foreign policy analysts noted that as Washington juggles Gulf escalations, Caribbean pressure, and export-control disputes, middle powers such as India and Canada are increasingly forging independent trade and security pacts to hedge against U.S. tariff and diplomatic volatility. Senate aides indicated that Coons's planned hearings will examine troop readiness, allied burden-sharing, and war-powers accountability early in the new legislative session, potentially reshaping oversight of U.S. security assistance and regional deployments."
+    ],
+    "image": "/uploads/news/chris-coons-iran-hearings-china-visas-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-22T10:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Chris Coons",
+      "Iran Conflict",
+      "Marco Rubio",
+      "China Influence",
+      "Cuba",
+      "World News"
+    ]
+  },
+  {
+    "id": "art-2026-12-22-tributes-frankie-valli-92-avengers-doomsday",
+    "slug": "tributes-pour-in-death-legendary-vocalist-frankie-valli-92",
+    "title": "Tributes Pour In Nationwide Following Death of Legendary Vocalist Frankie Valli at Age 92",
+    "excerpt": "Music fans, fellow artists, and New Jersey leaders honor the Four Seasons frontman whose soaring falsetto defined decades of American pop and rock history.",
+    "content": [
+      "NEWARK, N.J. — Tributes poured in from musicians, fans, and cultural leaders across the United States on December 21–22, 2026, following the death of legendary vocalist Frankie Valli at the age of 92, silencing one of the most recognizable voices in American pop and rock history.",
+      "Born Francesco Stephen Castelluccio in Newark, New Jersey, Valli rose to international stardom in the 1960s as the frontman of The Four Seasons, captivating generations with his unmistakable soaring falsetto on timeless hits including 'Sherry,' 'Big Girls Don't Cry,' 'Walk Like a Man,' and 'Can't Take My Eyes Off You.'",
+      "Inducted into the Rock and Roll Hall of Fame in 1990, Valli's remarkable life story and blue-collar New Jersey roots later inspired the Tony Award-winning Broadway jukebox musical 'Jersey Boys,' introducing his catalog to millions of younger theatergoers worldwide.",
+      "Fellow recording artists and entertainment figures praised Valli's extraordinary vocal longevity and disciplined touring career, noting that his harmonies bridged doo-wop, classic pop, and soul across more than seven decades.",
+      "Elsewhere in year-end entertainment news, Disney and Marvel Studios' 'Avengers: Doomsday' continued dominating cultural conversation and holiday ticket sales after shattering North American opening-weekend box office records alongside 'Dune: Part Three.'",
+      "Meanwhile, technology and digital-culture commentators also reacted to unusual year-end artificial intelligence experiments in which autonomous software agents organized simulated structured messaging networks, sparking fresh debate over machine autonomy and creative culture heading into 2027. Radio stations, Broadway casts, and streaming playlists nationwide marked Valli's passing with marathon tributes to The Four Seasons' catalog, celebrating a musical legacy that shaped generations of American vocalists, songwriters, and live concert performers across Rock and Roll Hall of Fame eras and modern Broadway stages alike for decades to come, cementing Valli's place in music history."
+    ],
+    "image": "/uploads/news/frankie-valli-tributes-92-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-22T09:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Frankie Valli",
+      "The Four Seasons",
+      "Music History",
+      "Rock and Roll Hall of Fame",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-22-esa-nasa-gaia-stellar-motion-milky-way",
+    "slug": "esa-nasa-gaia-stellar-motion-milky-way-stars-astrobiology",
+    "title": "ESA and NASA Highlight Gaia Stellar-Motion Mapping of Milky Way Stars After Banner Astrobiology Year",
+    "excerpt": "New visualizations track the multi-year orbital dance of thousands of stars across our galaxy as NASA wraps up a milestone year led by Europa Clipper and asteroid Bennu discoveries.",
+    "content": [
+      "WASHINGTON — Astronomy platforms and space agencies spotlighted striking new visualizations from the European Space Agency's Gaia mission—processed alongside NASA scientific context—on December 21–22, 2026, revealing the intricate orbital 'dance' and proper motion of thousands of stars across the Milky Way.",
+      "By measuring minuscule shifts in stellar positions and radial velocities over multiple years of astrometric observations, the Gaia dataset allows astrophysicists to rewind and project stellar trajectories, uncovering ancient galactic mergers and hidden star clusters embedded within our galaxy's disk.",
+      "Researchers explained that precise three-dimensional star maps are also vital for exoplanet science, enabling ground- and space-based observatories—including the Nancy Grace Roman Space Telescope—to pinpoint candidate planetary systems and calibrate gravitational microlensing events.",
+      "The stellar-motion showcase capped a banner 2026 for NASA's Science Mission Directorate, which delivered major deep-space and astrobiology breakthroughs throughout the final quarter of the year.",
+      "Among the year's defining highlights, the Europa Clipper spacecraft completed a critical Earth gravity-assist flyby on its long journey to Jupiter's ice-covered ocean moon Europa, while laboratory teams analyzing OSIRIS-REx samples from asteroid Bennu confirmed life-essential phosphorus compounds including triphosphate chains found in cellular ATP.",
+      "Together with ongoing ISS biomedical experiments and Roman's wide-field galactic surveys, planetary scientists say 2026's discoveries have set an ambitious foundation for astrobiology and deep-space exploration in 2027. Next year's observational calendar will pair Gaia's precision stellar-motion catalogs with deep infrared spectroscopy to target promising icy moons and potentially habitable exoplanets across our local galactic neighborhood, deepening our understanding of planetary habitability, exoplanet atmospheres, and stellar evolution across the Milky Way."
+    ],
+    "image": "/uploads/news/gaia-stellar-motion-milky-way-nasa-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-22T09:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "NASA",
+      "ESA Gaia",
+      "Milky Way",
+      "Europa Clipper",
+      "Astrobiology",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-22-chiefs-edge-patriots-20-16-mnf-kenneth-walker",
+    "slug": "chiefs-edge-patriots-20-16-monday-night-football-kenneth-walker",
+    "title": "Chiefs Edge Patriots 20-16 on Monday Night Football Behind Kenneth Walker III's Two Touchdowns",
+    "excerpt": "Kansas City closes Week 15 with a gritty Arrowhead Stadium victory powered by 113 rushing yards from Kenneth Walker III and 2.5 sacks from Chris Jones as NBA and CFP action roll on.",
+    "content": [
+      "KANSAS CITY, Mo. — The Kansas City Chiefs closed out Week 15 of the NFL regular season on Monday Night Football, December 21, 2026, holding off the New England Patriots 20–16 in a hard-fought prime-time battle at Arrowhead Stadium.",
+      "Running back Kenneth Walker III powered Kansas City's ground attack with 113 rushing yards and two touchdowns, consistently moving the chains against a disciplined New England front in chilly December conditions.",
+      "On the defensive side of the ball, All-Pro defensive tackle Chris Jones anchored Kansas City's late-game stand with 2.5 sacks, disrupting New England's passing rhythm on crucial third-down snaps to preserve the four-point home victory.",
+      "The Monday night win sets up an immediate sprint into Week 16's holiday NFL showcase, which opens Thursday night on Christmas Eve with Houston visiting Philadelphia before a Christmas Day tripleheader featuring Packers–Bears, Bills–Broncos, and Rams–Seahawks.",
+      "On the NBA hardwood, Tuesday, December 22 brings a streamlined regular-season slate featuring Toronto at Washington, Detroit at Oklahoma City, and Dallas visiting Golden State following Monday's 10-game schedule highlighted by Pacers–Lakers and Nuggets–Clippers.",
+      "Meanwhile, college football fans are counting down to December 30, when the 12-team College Football Playoff Quarterfinals tip off at the Fiesta Bowl—including Miami (FL) vs. Utah—after last weekend's thrilling campus-site opening round. Across the NFL, Monday night's hard-fought win kept Kansas City firmly in contention for top AFC postseason seeding, while New England now turns toward a quick turnaround ahead of the league's packed holiday Week 16 slate. Analysts noted that Walker's explosive downhill running and Jones's interior pass-rush dominance give the Chiefs a formidable postseason formula entering January as they pursue another deep AFC playoff run in front of Arrowhead's home crowd, while New England evaluates offensive adjustments before its next divisional matchup in the closing weeks of the regular-season schedule."
+    ],
+    "image": "/uploads/news/chiefs-patriots-20-16-mnf-arrowhead-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-22T08:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Kansas City Chiefs",
+      "New England Patriots",
+      "Monday Night Football",
+      "Kenneth Walker III",
+      "Chris Jones",
+      "NFL"
+    ]
+  },
+  {
+    "id": "art-2026-12-22-fda-approves-lohypto-hypertension-generic-spravato",
+    "slug": "fda-approves-lohypto-hypertension-drug-first-generic-spravato",
+    "title": "FDA Approves Mineralys's 'Lohypto' Hypertension Drug and First Generic Spravato Nasal Spray",
+    "excerpt": "Regulators clear selective aldosterone synthase inhibitor lorundrostat for uncontrolled blood pressure alongside the first generic esketamine nasal spray and pediatric vedolizumab expansion.",
+    "content": [
+      "SILVER SPRING, Md. — The U.S. Food and Drug Administration (FDA) announced a slate of major therapeutic clearances on December 21–22, 2026, approving Mineralys Therapeutics' Lohypto (lorundrostat) for uncontrolled hypertension alongside the first generic version of Spravato (esketamine) nasal spray.",
+      "Lohypto, approved in 25 mg and 50 mg tablets as a highly selective aldosterone synthase inhibitor (ASI), is indicated in combination with other antihypertensive therapies for adults whose high blood pressure remains inadequately controlled, with commercial U.S. availability slated for early January 2027.",
+      "In psychiatric care, the FDA's approval of the first generic esketamine nasal spray expands access for adults with treatment-resistant depression and major depressive disorder accompanied by acute suicidal ideation. Because of sedation and dissociation risks, the generic remains governed by a strict REMS program requiring direct clinical supervision.",
+      "Separately, intravenous vedolizumab received an expanded FDA approval for treating moderately to severely active ulcerative colitis and Crohn's disease in pediatric patients aged two years and older.",
+      "The agency also formally published proposed rules under 'Operation TrialBlazer'—its first sweeping modernization of clinical trial regulations since 1987—designed to streamline sponsor requirements and accelerate decentralized trial designs, while naming nine sponsor-institution pairs for an expedited IND pilot.",
+      "Meanwhile, the CDC released its new Resident Vaccination Program Assessment Tool (VPAT) to bolster winter immunization coverage in nursing homes as health officials track measles cases past 9,210 and clarify that holiday coughs and fevers stem from familiar viral and bacterial pathogens rather than a 'mystery virus.' Clinicians urged families and long-term care administrators to prioritize timely MMR, flu, and pertussis prevention while clinical centers prepare for early-2027 rollouts of newly approved cardiovascular and psychiatric therapies."
+    ],
+    "image": "/uploads/news/fda-lohypto-hypertension-generic-spravato-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-22T08:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "FDA",
+      "Lohypto",
+      "Hypertension",
+      "Generic Spravato",
+      "Clinical Trials",
+      "CDC",
+      "Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-22-winter-storm-christmas-travel-doj-houston-lawsuit",
+    "slug": "coast-to-coast-winter-storm-christmas-travel-doj-houston-lawsuit",
+    "title": "Coast-to-Coast Winter Storm Disrupts Christmas Travel as DOJ Challenges Houston Sanctuary Policy",
+    "excerpt": "Severe winter weather triggers flight cancellations and highway delays nationwide while Justice Department litigation over local immigration policies intensifies ahead of the new Congress.",
+    "content": [
+      "HOUSTON — A sprawling, coast-to-coast winter storm system swept across the United States on December 21–22, 2026, colliding with peak Christmas holiday travel to trigger hundreds of flight cancellations, airport ground delays, and hazardous highway conditions from the West Coast to the eastern seaboard.",
+      "Airlines and federal aviation authorities urged travelers to verify flight statuses before departing for terminals as heavy snow, freezing rain, and high winds slowed operations across major hub airports and forced widespread crew and aircraft rerouting.",
+      "On the legal and domestic policy front, the U.S. Department of Justice engaged in escalating federal litigation with the City of Houston over local sanctuary-style policing policies, underscoring deepening friction between Washington and major metropolitan governments over interior immigration enforcement.",
+      "In parallel weekend operations, the Department of Homeland Security (DHS) and Immigration and Customs Enforcement (ICE) highlighted a series of targeted arrests of undocumented individuals with prior criminal convictions across multiple states.",
+      "Meanwhile, outgoing House Speaker Mike Johnson reflected on his tenure and his party's November midterm election losses in year-end exit interviews as Washington prepares for a sweeping January transition of power on Capitol Hill.",
+      "With millions of Americans navigating both severe winter weather and shifting federal-local legal battles during the final week of 2026, municipal transit agencies and emergency management teams remained on heightened alert through Christmas. Aviation forecasters warned that lingering lake-effect snow bands and coastal wind gusts could keep airline recovery schedules strained well into Wednesday, urging passengers to monitor carrier alerts and build extra buffer time into holiday connections while highway crews clear ice and drifting snow across major interstate corridors from the Rockies to New England ahead of peak Christmas Eve and Christmas Day travel."
+    ],
+    "image": "/uploads/news/winter-storm-christmas-travel-doj-houston-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-22T07:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": false,
+    "tags": [
+      "Winter Storm",
+      "Christmas Travel",
+      "DOJ",
+      "Houston",
+      "ICE",
+      "Mike Johnson",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-21-senate-passes-fisa-702-734-confirmations",
     "slug": "senate-passes-fisa-section-702-extension-734-confirmations",
     "title": "Senate Passes 73-25 FISA Section 702 Extension Through June 2027 as 119th Congress Wraps With 734 Confirmations",
