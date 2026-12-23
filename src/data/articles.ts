@@ -71,6 +71,274 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-23-trump-sell-red-cross-hq-25m-tiktok-funds",
+    "slug": "trump-sell-red-cross-hq-25m-library-democrats-probe-tiktok-funds",
+    "title": "Trump Moves to Sell Red Cross HQ for $25M Presidential Library as Democrats Probe $300M TikTok Funds",
+    "excerpt": "Bipartisan lawmakers and Red Cross officials react after the White House signs a $25 million contract near 1600 Pennsylvania Avenue while House Democrats request a GAO probe of D.C. monument spending.",
+    "content": [
+      "WASHINGTON — President Donald Trump sparked immediate bipartisan backlash on December 22–23, 2026, after announcing that the federal government signed a contract to sell the historic American Red Cross headquarters complex near the White House to his presidential library foundation for $25 million.",
+      "Trump stated that the property would be utilized for a broader White House expansion, a move that reportedly blindsided American Red Cross leadership and prompted incoming Senate Homeland Security Committee Chair Maggie Hassan and congressional Democrats to launch urgent oversight inquiries and demand General Services Administration (GSA) records.",
+      "Simultaneously, House Democrats formally asked the Government Accountability Office (GAO) to investigate whether the Trump administration legally diverted $300 million from a federal settlement with TikTok into National Park Service accounts to finance Washington construction initiatives, including a planned triumphal arch.",
+      "The twin real-estate and spending controversies unfolded as the 119th Congress adjourned for the year ahead of January 3, 2027, when Democrats are set to reclaim the House majority. Before departing Capitol Hill, lawmakers cleared a five-year farm bill, a health extenders package, a short-term FISA Section 702 extension, and a ban on prediction-market contracts tied to deaths, wars, and assassinations.",
+      "However, the fiscal 2027 National Defense Authorization Act (NDAA) effectively stalled in the Senate over Democratic-backed language restricting offensive military funding against Iran—a provision President Trump vowed to veto.",
+      "Legal and budget scholars noted that incoming House and Senate committee chairs are already preparing early-January subpoenas and GAO audits targeting both the GSA Red Cross transaction and executive-branch fund transfers. Congressional oversight aides added that preserving the Red Cross complex's institutional independence and clarifying National Park Service accounting rules will be immediate priorities when the 120th Congress convenes."
+    ],
+    "image": "/uploads/news/red-cross-hq-25m-tiktok-funds-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-23T08:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Donald Trump",
+      "American Red Cross",
+      "TikTok Settlement",
+      "GAO",
+      "NDAA",
+      "U.S. Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-23-amd-drops-7-percent-micron-china-ai-chip-nasdaq",
+    "slug": "amd-drops-7-percent-micron-falls-china-ai-chip-restrictions-nasdaq",
+    "title": "AMD Drops 7% and Micron Falls 5% as Congress's China AI Chip Restrictions Break Nasdaq Winning Streak",
+    "excerpt": "Semiconductor shares lead a Tuesday pullback with the Nasdaq falling 1.08% after lawmakers pass sweeping export curbs, while defensive blue chips cushion the Dow.",
+    "content": [
+      "NEW YORK — Wall Street's multi-day winning streak snapped on Tuesday, December 22, 2026, as major semiconductor and artificial intelligence hardware stocks tumbled following Congress's passage of sweeping new export restrictions targeting advanced AI microchips destined for China.",
+      "The tech-heavy Nasdaq Composite led major index declines, falling 1.08 percent, while the S&P 500 slipped roughly 0.42 to 0.81 percent as institutional desks trimmed high-beta chip exposure ahead of Wednesday's holiday-week economic data dump.",
+      "Leading chipmakers bore the brunt of the sell-off, with Advanced Micro Devices (AMD) dropping roughly 7 percent and Micron Technology sliding about 5 percent as traders priced in tighter export-licensing hurdles and mandated administration notifications to Capitol Hill.",
+      "By contrast, the blue-chip Dow Jones Industrial Average proved far more resilient, dipping just 18.60 points, or 0.04 percent, to finish near 49,781, cushioned by steady gains in energy majors such as Chevron and defensive consumer-staples names.",
+      "Technology policy analysts noted that the bipartisan export legislation—spurred by recent congressional scrutiny of Nvidia chip smuggling and Commerce Department enforcement gaps—forces U.S. hardware designers to navigate stricter compliance audits across overseas cloud and distributor networks.",
+      "With semiconductor valuations still sensitive to geopolitical headlines and elevated borrowing costs, market strategists expect chipmakers to remain volatile through the final shortened trading sessions of 2026. Equity analysts also noted that investors are closely tracking how AMD, Micron, and Nvidia adjust 2027 regional revenue guidance to offset tighter licensing caps on high-performance AI accelerators bound for overseas data centers, while domestic cloud providers evaluate alternative hardware roadmaps and software optimization strategies to sustain artificial intelligence performance gains without violating strict new federal export-compliance statutes."
+    ],
+    "image": "/uploads/news/amd-micron-china-ai-chip-nasdaq-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-23T08:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "AMD",
+      "Micron",
+      "Nasdaq",
+      "AI Chips",
+      "Export Controls",
+      "Semiconductors",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-23-markets-brace-november-pce-q3-gdp-dollar-high",
+    "slug": "markets-brace-november-pce-inflation-q3-gdp-dollar-21-month-high",
+    "title": "Markets Brace for November PCE Inflation and Final Q3 GDP Report as U.S. Dollar Hits 21-Month High",
+    "excerpt": "Traders await Wednesday's heavy economic slate—including PCE, GDP, durable goods, and jobless claims—with core inflation seen near 3.4% and the greenback riding strong capital inflows.",
+    "content": [
+      "NEW YORK — U.S. financial markets focused squarely on a packed Wednesday morning economic calendar on December 23, 2026, awaiting the November Personal Consumption Expenditures (PCE) price index and final third-quarter Gross Domestic Product (GDP) figures while the U.S. dollar hovered near a 21-month high.",
+      "Economists expect headline PCE inflation—the Federal Reserve's preferred price gauge—to ease modestly to an annualized pace near 3.7 percent, while core PCE (stripping out volatile food and energy costs) is projected to remain sticky around 3.3 to 3.4 percent.",
+      "Alongside inflation data, Wednesday's pre-holiday release slate includes final Q3 GDP growth estimates following prior readings near a robust 4.3 percent annualized pace, as well as fresh updates on Durable Goods Orders, Initial Jobless Claims, New Home Sales, and Building Permits.",
+      "The U.S. dollar has marched toward a 21-month peak on the back of resilient domestic expansion, heavy global capital inflows into American AI infrastructure, and growing market conviction that the Federal Reserve will maintain a firm monetary stance into 2027, even as audiences increasingly fragment across ad-supported tiers, legacy cable networks, and global theatrical event programming during the winter holidays and into the upcoming 2027 television and film awards season.",
+      "Fed funds futures continue pricing in a high probability of extended restrictive policy—or additional rate tightening—if core services inflation and energy prices refuse to cool toward the central bank's 2 percent target.",
+      "With U.S. stock and bond markets operating on shortened holiday hours ahead of Christmas Eve and Christmas Day, institutional desks warned that any surprise in Wednesday's PCE or durable goods numbers could trigger outsized swings in thin pre-holiday liquidity. Currency strategists added that sustained dollar strength near multi-year highs is also tightening financial conditions for multinational exporters and emerging-market borrowers, raising the stakes for corporate earnings calls and Federal Open Market Committee guidance when trading resumes in full force in early January across Wall Street and global bond markets."
+    ],
+    "image": "/uploads/news/pce-inflation-q3-gdp-dollar-21-month-high-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-23T07:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "PCE Inflation",
+      "GDP",
+      "U.S. Dollar",
+      "Federal Reserve",
+      "Durable Goods",
+      "Economy",
+      "Business"
+    ]
+  },
+  {
+    "id": "art-2026-12-23-trump-meets-gadi-eisenkot-somali-refugees-suit",
+    "slug": "trump-meets-israeli-pm-gadi-eisenkot-mar-a-lago-somali-refugees-suit",
+    "title": "Trump Meets Israeli PM Gadi Eisenkot at Mar-a-Lago as Coalition Sues Over Somali Refugee Deportation Directive",
+    "excerpt": "President Trump says U.S. has 'no immediate plan' for Iran escalation after talks with Israel's new prime minister, while rights groups challenge Secretary Rubio's refugee directive in Massachusetts.",
+    "content": [
+      "PALM BEACH, Fla. — President Donald Trump held his first summit with newly elected Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on December 22, 2026, stating afterward that the United States has 'no immediate plan' for military escalation against Iran while insisting Washington will wait to see if Tehran 'virtually surrenders.'",
+      "The high-stakes talks centered on regional security following months of U.S.–Israel standoff with Iran, as the international 'Board of Peace' separately declared that Iran-backed Hamas must be disarmed either diplomatically or by other means.",
+      "Across the Persian Gulf, tensions remained acute as the U.S.-led maritime blockade of the Strait of Hormuz continued squeezing Iran's economy, while regional reports cited retaliatory Iranian strikes targeting a U.S. Patriot missile battery at Kuwait's Ali Al Salem Air Base following a Baghdad–Basra highway drone strike.",
+      "Back in Washington, Democratic lawmakers pressed for formal congressional testimony from Defense Secretary Pete Hegseth regarding the administration's conduct of the Iran conflict and regional force deployments.",
+      "Meanwhile, in federal court in Massachusetts, the International Refugee Assistance Project and Democracy Forward filed a lawsuit challenging a late-night directive by Secretary of State Marco Rubio that designated thousands of lawfully admitted Somali refugees as a 'threat' to U.S. foreign policy interests to expedite deportation.",
+      "Plaintiffs argued that the sweeping nationality-based directive exceeds statutory authority and violates constitutional due-process protections, adding another high-profile legal test to the administration's year-end immigration and foreign policy agenda. Advocacy counsel requested an expedited federal hearing in Boston to halt any removals of lawfully resettled refugees while the underlying administrative challenge proceeds, arguing that sudden nationality-based removals would inflict irreparable harm on families with pending permanent-residency applications."
+    ],
+    "image": "/uploads/news/trump-gadi-eisenkot-somali-refugees-suit-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-23T07:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Gadi Eisenkot",
+      "Donald Trump",
+      "Iran",
+      "Strait of Hormuz",
+      "Somali Refugees",
+      "World News"
+    ]
+  },
+  {
+    "id": "art-2026-12-23-david-fincher-cliff-booth-netflix-hbo-the-pitt",
+    "slug": "david-fincher-cliff-booth-netflix-hbo-the-pitt-year-end-tv-roundups",
+    "title": "David Fincher's 'Cliff Booth' Netflix Debut and HBO's 'The Pitt' Lead 2026 Year-End Streaming and TV Roundups",
+    "excerpt": "Netflix drops 'The Further Mis-Adventures of Cliff Booth' from a Quentin Tarantino script as critics at The Guardian, The Independent, and NPR crown 2026's standout screen achievements.",
+    "content": [
+      "LOS ANGELES — Holiday streaming premieres and year-end critical retrospectives converged on December 22–23, 2026, led by Netflix's debut of 'The Further Mis-Adventures of Cliff Booth'—directed by David Fincher from an original script by Quentin Tarantino—and sweeping acclaim for HBO's medical drama 'The Pitt.'",
+      "As major entertainment outlets including The Guardian, The Independent, and NPR published their definitive 2026 best-of lists this week, critics highlighted how prestige television and auteur-driven streaming films shared the cultural spotlight alongside record-shattering theatrical releases.",
+      "'The Pitt' earned widespread praise across year-end television rankings for its taut, real-time emergency-room storytelling, while Fincher's long-awaited Tarantino collaboration drew intense holiday viewership on Netflix alongside fresh seasonal episodes of 'Emily in Paris' and international streaming titles such as 'Adhure Hum Adhure Tum.'",
+      "Cultural commentators noted that 2026's year-end lists reflect a remarkably diverse entertainment ecosystem—spanning gritty network and cable dramas, high-concept streaming originals, and breakthrough independent music acts.",
+      "Music critics likewise spotlighted surging digital album streams and year-end retrospective playlists, celebrating emerging indie voices alongside legacy icons whose catalogs defined American pop culture.",
+      "With millions of viewers settled in for the Christmas holiday week, streaming platforms are reporting peak concurrent traffic as families split viewing time between marquee living-room premieres and packed multiplex screenings. Television executives noted that HBO's success with 'The Pitt' and Netflix's high-profile auteur collaborations illustrate how both serialized medical dramas and big-budget original films continue driving subscriber retention into 2027, even as audiences increasingly fragment across ad-supported tiers, legacy cable networks, and global theatrical event programming during the winter holidays and into the upcoming 2027 television and film awards season."
+    ],
+    "image": "/uploads/news/david-fincher-cliff-booth-the-pitt-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-23T06:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "David Fincher",
+      "Quentin Tarantino",
+      "The Pitt",
+      "Netflix",
+      "HBO",
+      "Streaming",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-23-iss-cooling-loop-christmas-eve-spacewalk-menon",
+    "slug": "iss-cooling-loop-failure-christmas-eve-spacewalk-anil-menon-kutryk",
+    "title": "ISS Cooling Loop Failure Prompts Christmas Eve Spacewalk by NASA's Anil Menon and CSA's Joshua Kutryk",
+    "excerpt": "Flight controllers schedule urgent U.S. orbital repair spacewalks starting December 24 to replace a failed external pump module after Crew Dragon completes its sixth port relocation.",
+    "content": [
+      "HOUSTON — NASA scheduled urgent holiday spacewalk repairs aboard the International Space Station (ISS) after an external thermal cooling loop suffered a sudden failure on December 21, prompting Mission Control to activate contingency power-management procedures.",
+      "The first emergency extravehicular activity is set for Christmas Eve, Thursday, December 24, 2026, sending NASA astronaut Anil Menon and Canadian Space Agency (CSA) astronaut Joshua Kutryk outside the orbiting laboratory to replace a failed external pump module and restore full thermal regulation.",
+      "Flight directors confirmed that the Expedition crew remains safe inside the pressurized modules while non-essential science racks were temporarily powered down to balance heat rejection across the station's remaining redundant cooling loop.",
+      "The rapid spacewalk scheduling came just hours after ISS astronauts successfully executed the sixth-ever orbital port relocation of a crewed SpaceX Dragon spacecraft, autonomously undocking and redocking the capsule at the space-facing port of the Harmony module on December 21.",
+      "Engineers noted that clearing the forward docking adapter preserves orbital traffic flexibility for upcoming commercial crew and cargo arrivals scheduled in early 2027.",
+      "Astronauts and ground support teams in Houston and Huntsville will spend Wednesday completing tool checks, spacesuit leak tests, and robotic-arm choreography ahead of Menon and Kutryk's Christmas Eve excursion. Mission managers emphasized that restoring the failed external pump module is vital for sustaining full electrical power generation, thermal stability, and uninterrupted microgravity laboratory operations aboard the orbital outpost through 2027. Spaceflight observers noted that holiday-week contingency spacewalks underscore the aging station's complex maintenance demands as NASA prepares commercial orbital replacements later this decade, making international crew coordination between NASA and CSA partners essential for sustaining continuous human presence in low-Earth orbit."
+    ],
+    "image": "/uploads/news/iss-cooling-loop-christmas-eve-spacewalk-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-23T06:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "ISS",
+      "Spacewalk",
+      "NASA",
+      "Anil Menon",
+      "Joshua Kutryk",
+      "SpaceX Dragon",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-23-miami-ohio-delaware-puerto-rico-bowl-burrow",
+    "slug": "miami-ohio-delaware-puerto-rico-bowl-bengals-joe-burrow-injury",
+    "title": "Miami (OH) Rolls Past Delaware 28-9 in Puerto Rico Bowl as Bengals Monitor Joe Burrow and Chase Brown Injuries",
+    "excerpt": "RedHawks win Tuesday's bowl showcase ahead of Wednesday's four-game college slate while Cincinnati watches Burrow's rib status and Falcons tap Daniel Jones for Week 16.",
+    "content": [
+      "BAYAMÓN, P.R. — College football bowl season rolled through a packed mid-week slate on December 22–23, 2026, highlighted by Miami (OH) rolling past Delaware 28–9 in Tuesday's Puerto Rico Bowl ahead of a busy four-game Wednesday lineup.",
+      "Tuesday's action also featured Toledo meeting Georgia Southern in the Cure Bowl in Orlando and Arizona State facing No. 22 Washington in the Independence Bowl in Shreveport, setting the stage for Wednesday's New Orleans Bowl (Louisiana vs. Jacksonville State), Armed Forces Bowl (UTSA vs. Air Force), Poinsettia Bowl (Stanford vs. Oregon State), and Frisco Bowl (Liberty vs. New Mexico).",
+      "Meanwhile, survivors of the 12-team College Football Playoff First Round—including Iowa, Texas, Miami (FL), and BYU—continued preparations for the upcoming CFP Quarterfinals starting December 30 and New Year's Day.",
+      "In the NFL, Week 16 injury reports dominated Tuesday and Wednesday preparations ahead of Thursday's Texans–Eagles kickoff and Friday's Christmas Day tripleheader. The Cincinnati Bengals listed quarterback Joe Burrow as limited with a rib issue while running back Chase Brown's status against the Colts remained in serious doubt due to an ankle sprain.",
+      "Elsewhere in the NFC, the Atlanta Falcons confirmed quarterback Daniel Jones will start against Tampa Bay, while the 11–3 Chicago Bears managed a cluster of minor defensive injuries.",
+      "On the NBA and NHL fronts, Tuesday's schedules featured Pistons at Thunder, Mavericks at Warriors, and national NHL broadcasts pitting Blues at Lightning and Golden Knights at Ducks as teams enter the holiday stretch. Front-office executives across both leagues are also ramping up mid-season trade evaluations ahead of the NHL holiday roster freeze and early-January NBA deadline rumors, while NFL front offices finalize practice-squad elevations and medical clearances for Thursday's Christmas Eve kickoff in Philadelphia and Friday's nationwide NFL holiday showcase featuring Packers–Bears, Bills–Broncos, and Rams–Seahawks."
+    ],
+    "image": "/uploads/news/puerto-rico-bowl-bengals-burrow-injury-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-23T05:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "College Football Bowls",
+      "Miami RedHawks",
+      "Joe Burrow",
+      "NFL Week 16",
+      "NBA",
+      "NHL",
+      "Sports"
+    ]
+  },
+  {
+    "id": "art-2026-12-23-fda-priority-review-melanoma-mrna-intismeran",
+    "slug": "fda-priority-review-melanoma-mrna-therapy-intismeran-autogene",
+    "title": "FDA Grants Priority Review to Melanoma mRNA Therapy 'Intismeran Autogene' Combined With Pembrolizumab",
+    "excerpt": "Federal regulators target a mid-2027 decision on individualized mRNA-4157 adjuvant skin cancer therapy following a landmark year of drug approvals and clinical trial reforms.",
+    "content": [
+      "SILVER SPRING, Md. — The U.S. Food and Drug Administration (FDA) accepted and granted Priority Review on December 22, 2026, to intismeran autogene (mRNA-4157) in combination with pembrolizumab as an adjuvant post-surgical therapy for patients with stage IIB–IV melanoma, targeting a formal regulatory decision in mid-2027.",
+      "Designed as an individualized neoantigen mRNA therapy tailored to the unique mutational signature of a patient's tumor, intismeran autogene trains the immune system to recognize and eliminate residual cancer cells when paired with Merck's checkpoint inhibitor pembrolizumab.",
+      "Oncology researchers hailed the Priority Review designation as a major milestone for personalized cancer vaccines, capping a remarkably active December regulatory calendar at the FDA.",
+      "Earlier this month, federal regulators cleared Novo Nordisk's dual-action obesity therapy Glemway, Mineralys's hypertension treatment Lohypto, and the first generic Spravato nasal spray while unveiling 'Operation TrialBlazer' to modernize clinical trial regulations for the first time since 1987.",
+      "Meanwhile, public health officials at the Centers for Disease Control and Prevention (CDC) continued tracking elevated seasonal influenza and acute respiratory virus activity nationwide through clinical and wastewater surveillance ahead of Christmas and New Year's travel.",
+      "Health authorities urged eligible adults and oncology patients to consult clinicians regarding winter respiratory vaccinations as hospital systems prepare for post-holiday emergency room volume. Meanwhile, biotech analysts noted that intismeran autogene's Priority Review could usher in a broader wave of individualized neoantigen mRNA cancer immunotherapies targeting lung, renal, and pancreatic tumors over the coming years. Clinical trial investigators emphasized that individualized neoantigen sequencing represents a major shift toward precision oncology designed to prevent post-surgical relapse in high-risk melanoma patients nationwide."
+    ],
+    "image": "/uploads/news/fda-melanoma-mrna-intismeran-autogene-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-23T05:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "FDA",
+      "mRNA Therapy",
+      "Melanoma",
+      "Intismeran Autogene",
+      "Pembrolizumab",
+      "CDC",
+      "Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-23-eeoc-union-lawsuit-congress-farm-bill-e15",
+    "slug": "federal-unions-sue-eeoc-complaint-overhaul-congress-farm-bill-e15",
+    "title": "Federal Unions Sue Over EEOC Worker Complaint Overhaul as Congress Clears Five-Year Farm Bill and E15 Mandate",
+    "excerpt": "AFGE and AFL-CIO challenge new federal discrimination rules in Rhode Island court while lawmakers pass permanent nationwide E15 fuel sales and agricultural loan expansions.",
+    "content": [
+      "WASHINGTON — A coalition led by the American Federation of Government Employees (AFGE) and the AFL-CIO filed a federal lawsuit in the U.S. District Court for the District of Rhode Island this week challenging the Equal Employment Opportunity Commission's (EEOC) sweeping overhaul of federal worker discrimination complaint procedures.",
+      "Union plaintiffs argued that the new rule—which eliminates informal pre-complaint counseling and administrative judge hearings for federal civil servants—violates the Administrative Procedure Act and strips essential due-process protections from millions of government workers.",
+      "The litigation landed alongside ongoing state-level labor battles wrapping up 2026, including employer compliance adjustments to New York's newly enacted Anti-Waiver of Employment Rights Act.",
+      "On Capitol Hill, meanwhile, Congress closed out the 119th legislative session by clearing a comprehensive five-year farm bill delivering permanent year-round nationwide E15 ethanol fuel sales alongside expanded agricultural storage loans and crop-support updates.",
+      "Farm-state lawmakers and biofuel producers celebrated the permanent E15 provision as a long-sought victory for Midwest corn growers and rural energy infrastructure after years of temporary summer waivers.",
+      "As lawmakers departed Washington ahead of the January 3 convening of the 120th Congress, labor advocates and federal agency counsel prepared for early-2027 court arguments over both workplace civil-rights enforcement and executive rulemaking authority. Meanwhile, agricultural economists said the permanent E15 ethanol authorization and expanded storage financing should stabilize rural farm-credit planning throughout next year's planting season, providing welcome certainty for grain elevators, ethanol plants, and rural banking lenders across the American heartland, even as farm groups monitor export-tariff headwinds, commodity price swings, and winter input prices entering 2027 across major agricultural corridors."
+    ],
+    "image": "/uploads/news/eeoc-union-lawsuit-farm-bill-e15-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-23T04:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": false,
+    "tags": [
+      "EEOC",
+      "AFGE",
+      "Federal Unions",
+      "Farm Bill",
+      "E15",
+      "Labor Law",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-22-house-passes-export-controls-modernization-act",
     "slug": "house-passes-export-controls-modernization-act-331-0-congress",
     "title": "House Passes Export Controls Modernization Act 331-0 as Congress Asserts Authority After Epstein Override",
