@@ -71,6 +71,270 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-26-trump-vows-sign-china-ai-chip-export-bill",
+    "slug": "trump-vows-sign-china-ai-chip-export-bill-mar-a-lago",
+    "title": "Trump Vows to Sign China AI Chip Export Bill While Exercising Commercial Discretion From Mar-a-Lago",
+    "excerpt": "Spending Christmas in Florida, President Donald Trump confirms he will sign bipartisan semiconductor restrictions targeting Beijing while retaining discretion over standard commercial chip sales.",
+    "content": [
+      "PALM BEACH, Fla. — President Donald Trump announced over the Christmas holiday at Mar-a-Lago on December 25–26, 2026, that he intends to sign sweeping bipartisan legislation passed by Congress further restricting China's access to advanced U.S. artificial intelligence semiconductors and chipmaking equipment.",
+      "Cleared by overwhelming congressional margins following revelations that high-end Nvidia AI accelerators had reached Chinese competitors through indirect channels, the measure marks a sharp legislative tightening of strategic technology controls heading into 2027.",
+      "While Beijing condemned the bill and warned of swift countermeasures—including potential restrictions on critical rare-earth exports—Trump emphasized that he plans to utilize presidential discretion embedded in the legislation to safeguard top-tier frontier AI hardware while permitting standard commercial chip exports.",
+      "The holiday announcement unfolded alongside ongoing political fallout from Congress's historic pre-Christmas override of Trump's veto on the Epstein Files Transparency Act II, which passed 415–5 in the House and 98–1 in the Senate as the first veto override of his second term.",
+      "On Christmas Day, Trump also used Truth Social to contrast his administration's immigration and policing initiatives with crime rates in Democratic-led cities including New York, Chicago, and Los Angeles, while joining First Lady Melania Trump for traditional NORAD Santa-tracking calls and video greetings to U.S. troops abroad.",
+      "Political analysts noted that as the 120th Congress prepares to convene next month with Democrats taking control of the House, balancing bipartisan national-security alignment on China against sharp domestic oversight battles will define early 2027 in Washington. Trade and technology lobbyists are also closely watching how the White House drafts executive guidance defining commercial versus restricted frontier chips while managing diplomatic fallout with Beijing, Taiwan, and allied European capitals."
+    ],
+    "image": "/uploads/news/trump-china-ai-chip-bill-mar-a-lago-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-26T10:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Donald Trump",
+      "AI Chips",
+      "Export Controls",
+      "Mar-a-Lago",
+      "China",
+      "U.S. Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-26-us-china-extend-busan-trade-truce-july-2027",
+    "slug": "us-china-extend-busan-trade-truce-july-2027-ai-silicon-export-rules",
+    "title": "U.S. and China Extend Busan Trade Truce Through July 2027 as Tech Eyes AI Silicon and Export Rules",
+    "excerpt": "Washington and Beijing push their tariff-capping agreement six months further to July 10, 2027, offering macro relief even as tighter AI chip legislation reshapes semiconductor supply chains.",
+    "content": [
+      "WASHINGTON — The United States and China agreed to a six-month extension of their tariff-capping Busan trade truce, pushing the bilateral framework through July 10, 2027, and giving global technology supply chains welcome relief heading into the new year.",
+      "Originally forged in October 2025, the Busan agreement has served as a critical guardrail preventing across-the-board tariff escalations between the world's two largest economies, stabilizing agricultural, industrial, and consumer-electronics trade flows.",
+      "Yet technology executives cautioned on December 25–26, 2026, that commercial calm under the broader trade truce still coexists with intensifying national-security friction over advanced semiconductors, data centers, and artificial intelligence compute infrastructure.",
+      "With President Donald Trump confirming his intent to sign Congress's bipartisan AI chip export-control legislation, leading hardware titans such as Nvidia and Broadcom face tighter compliance audits on frontier processors and fabrication tools even as the White House signals flexibility on non-pioneering commercial chips.",
+      "Despite regulatory headwinds and mid-month sector rotations, institutional investor appetite for AI data-center buildouts and custom AI silicon (XPUs) remains a primary pillar supporting large-cap U.S. technology valuations at year-end.",
+      "Hardware analysts noted that the dual dynamic—a prolonged tariff truce paired with surgical export controls on bleeding-edge silicon—will push semiconductor designers and cloud hyperscalers to further diversify manufacturing, packaging, and enterprise AI deployment strategies across North America and allied Asian hubs in 2027. Supply-chain executives added that extending tariff certainty through July gives electronics manufacturers breathing room to plan capital budgets, inventory buffers, and multi-year fab investments through 2027 and beyond, even as national-security rules remain tightly enforced across frontier AI accelerators and advanced lithography equipment."
+    ],
+    "image": "/uploads/news/us-china-busan-trade-truce-2027-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-26T10:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "U.S.-China Trade",
+      "Busan Truce",
+      "AI Silicon",
+      "Nvidia",
+      "Broadcom",
+      "Semiconductors",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-26-wall-street-santa-claus-rally-dow-50000-dollar",
+    "slug": "wall-street-santa-claus-rally-dow-50000-us-dollar-best-year",
+    "title": "Wall Street Kicks Off 'Santa Claus Rally' Near Dow 50,000 as U.S. Dollar Tracks Best Year in Four",
+    "excerpt": "S&P 500 rises 0.7% and Dow gains 0.9% in abbreviated Christmas Eve trading to seal a second straight winning week ahead of Monday's December 28 reopening.",
+    "content": [
+      "NEW YORK — Wall Street entered the Christmas break on an upbeat note, kicking off the seasonal 'Santa Claus rally' window with a second consecutive weekly advance as the Dow Jones Industrial Average held close to the historic 50,000 milestone.",
+      "During an abbreviated Christmas Eve trading session on Thursday, December 24, 2026, the S&P 500 climbed 0.7 percent, the Dow added roughly 0.9 percent, and the Nasdaq Composite gained 0.6 percent before the New York Stock Exchange and Nasdaq closed for Christmas Day. Regular trading resumes Monday, December 28.",
+      "Market historians note that the Santa Claus rally—covering the final five trading sessions of December and the first two sessions of January—gives investors an encouraging finish to a turbulent 2026 marked by Federal Reserve rate adjustments, energy price swings, and intense AI valuation debates.",
+      "Meanwhile, in currency and fixed-income markets, sticky domestic inflation readings and expectations of sustained restrictive Federal Reserve policy kept the U.S. dollar firm, putting the greenback on pace for its strongest annual performance in four years.",
+      "Equity strategists observed that strong corporate earnings resilience in custom AI silicon, healthcare, and industrial services helped offset higher-for-longer borrowing costs across rate-sensitive housing and small-cap segments.",
+      "With only a handful of trading days remaining in 2026, institutional desks are watching whether thin year-end liquidity and pension rebalancing flows can carry the Dow decisively above 50,000 and set an optimistic tone for early January. Market strategists noted that upcoming post-holiday economic releases and fourth-quarter corporate earnings previews in early 2027 will quickly test whether Wall Street's Santa Claus rally can broaden beyond mega-cap technology leaders into industrial, financial, and cyclical value stocks across the broader S&P 500 as borrowing costs remain elevated and Treasury yields test key multi-month technical resistance levels."
+    ],
+    "image": "/uploads/news/wall-street-santa-claus-rally-dow-50000-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-26T09:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Wall Street",
+      "Santa Claus Rally",
+      "Dow 50000",
+      "U.S. Dollar",
+      "S&P 500",
+      "Business"
+    ]
+  },
+  {
+    "id": "art-2026-12-26-us-south-korea-defense-treaty-ukraine-ceasefire",
+    "slug": "us-south-korea-reaffirm-defense-treaty-ukraine-ceasefire-falters",
+    "title": "U.S. and South Korea Reaffirm Mutual Defense Treaty as Temporary Ukraine Christmas Ceasefire Falters",
+    "excerpt": "Secretary Marco Rubio reassures Seoul's foreign minister amid trade and cost-sharing debates while a 48-hour holiday pause in Eastern Europe struggles to hold through Boxing Day.",
+    "content": [
+      "WASHINGTON — U.S. Secretary of State Marco Rubio spoke with South Korean Foreign Minister Lim Woong-soon over the Christmas holiday to reaffirm Washington's ironclad commitment to the U.S.–South Korea alliance under the Mutual Defense Treaty, seeking to steady regional confidence after recent troop-cost remarks.",
+      "The diplomatic reassurance followed comments from President Donald Trump suggesting potential troop-withdrawal discussions if bilateral trade imbalances and defense cost-sharing disputes are not resolved—remarks that had rattled security planners in Seoul and Tokyo.",
+      "In Eastern Europe, meanwhile, international observers reported that a temporary 48-hour Christmas ceasefire between Russia and Ukraine—brokered at President Trump's request and slated to run through December 26—faltered under renewed artillery and drone exchanges along contested front lines.",
+      "Although Trump had expressed hope that the brief holiday lull could pave the way for broader New Year ceasefire negotiations, European diplomats warned that Moscow's continued strikes underscore the difficulty of securing durable peace terms without firm security guarantees for Kyiv.",
+      "Elsewhere in U.S. foreign policy, analysts continued assessing Washington's maximum-pressure campaign against Cuba's communist government as a sustained economic squeeze, while the Department of Justice navigated federal court challenges tied to foreign policy-driven refugee deportation directives.",
+      "With Middle East diplomacy also adjusting to new Israeli leadership under Prime Minister Gadi Eisenkot, State Department officials face a crowded slate of alliance-management tests entering January 2027. Regional security observers emphasized that maintaining deterrence on the Korean Peninsula, stabilizing Gulf shipping corridors, and resolving Eastern European ceasefire breakdowns will test Washington's diplomatic bandwidth across multiple continents simultaneously while Congress prepares for heightened foreign-policy oversight in January."
+    ],
+    "image": "/uploads/news/us-south-korea-defense-treaty-ukraine-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-26T09:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "South Korea",
+      "Marco Rubio",
+      "Ukraine Ceasefire",
+      "Mutual Defense Treaty",
+      "Cuba",
+      "World News"
+    ]
+  },
+  {
+    "id": "art-2026-12-26-north-american-box-office-crosses-10-billion",
+    "slug": "north-american-box-office-crosses-10-billion-first-time-since-2020",
+    "title": "North American Box Office Crosses $10 Billion for First Time Since 2020 on Holiday Blockbuster Surge",
+    "excerpt": "Propelled by 'Avengers: Doomsday,' 'Dune: Part Three,' and Christmas Day release 'Jumanji: Open World,' cinemas deliver the strongest theatrical year of the decade.",
+    "content": [
+      "LOS ANGELES — The North American theatrical film industry reached a major post-pandemic milestone heading into Christmas 2026, officially crossing the $10 billion annual box office threshold for the first time since 2020 and cementing the strongest cinema year of the decade.",
+      "The historic benchmark was propelled by an extraordinary late-December blockbuster slate led by Disney and Marvel Studios' 'Avengers: Doomsday' and Warner Bros. and Legendary's 'Dune: Part Three,' which together ignited unprecedented mid-December ticket demand across standard and IMAX auditoriums.",
+      "Holiday turnout accelerated even further on Christmas Day, December 25, with the wide theatrical rollout of 'Jumanji: Open World,' giving families and multi-generational moviegoers a fresh adventure tentpole alongside holdover sci-fi and superhero hits.",
+      "Theater chain executives across the United States and Canada reported packed lobbies and brisk concessions sales on Christmas Eve, Christmas Day, and Boxing Day, noting that simultaneous event releases expanded rather than cannibalized audience turnout.",
+      "Cultural retrospectives over the holiday weekend also celebrated enduring cinematic traditions, highlighted by 80th-anniversary screenings and tributes to Frank Capra's classic 'It's a Wonderful Life,' reminding audiences of the theater experience's lasting appeal.",
+      "Studio distribution chiefs said crossing $10 billion restores critical confidence across Hollywood production slates, independent theater operators, and exhibition investors ahead of 2027's awards season and spring tentpole calendar. Analysts added that strong premium large-format ticket sales, surging family-audience turnout, and viral social-media word-of-mouth proved that theatrical cinema remains an irreplaceable cultural engine even amid fierce streaming competition and shifting audience habits across North American and global markets, reinforcing confidence in theatrical windowing strategies for major 2027 studio slates and independent theatrical distributors alike."
+    ],
+    "image": "/uploads/news/north-american-box-office-10-billion-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-26T08:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Box Office",
+      "Avengers Doomsday",
+      "Dune Part Three",
+      "Jumanji Open World",
+      "Cinema",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-26-nasa-shifts-iss-coolant-spacewalk-december-27",
+    "slug": "nasa-shifts-iss-coolant-repair-spacewalk-december-27-stuck-fluid-line",
+    "title": "NASA Shifts Next ISS Coolant Repair Spacewalk to December 27 After Stuck Fluid Line Halts Christmas Eve Job",
+    "excerpt": "Anil Menon and Joshua Kutryk complete a 6-hour-20-minute excursion on Dec. 24 but hit a jammed alignment aid on Cooling Loop B, prompting Mission Control to re-plan U.S. Spacewalk 103.",
+    "content": [
+      "HOUSTON — NASA flight controllers and International Space Station (ISS) astronauts spent Boxing Day, Saturday, December 26, 2026, reviewing revised repair procedures for U.S. Spacewalk 103—now scheduled no earlier than Sunday, December 27—after a stubbornly jammed fluid line complicated Christmas Eve repairs to Cooling Loop B.",
+      "On December 24, NASA astronaut Anil Menon and Canadian Space Agency (CSA) astronaut Joshua Kutryk exited the Quest airlock for U.S. Spacewalk 102, a 6-hour, 20-minute excursion marking the 287th spacewalk in station history, to begin replacing a failed 780-pound external ammonia pump module.",
+      "The spacewalkers successfully broke torque on mounting bolts for both the failed and spare pumps, disconnected three of five electrical cables, released two of four quick-disconnect fluid lines, and positioned a grapple bar for handling the bulky hardware.",
+      "However, Menon and Kutryk ran into an unexpected snag on a half-inch fluid line blocked by a stuck spool positioning alignment aid. Despite using pry bars and troubleshooting with Mission Control, the clamp refused to release, prompting engineers to photograph the fitting and stand down for Christmas Day.",
+      "NASA emphasized that the orbital crew remains completely safe with station thermal loads stabilized on redundant Cooling Loop A while non-essential science racks stay temporarily powered down.",
+      "During Sunday's U.S. Spacewalk 103, astronauts aim to free the stuck connector, swap in the on-orbit spare pump module, and restore full cooling capacity—with a third contingency spacewalk held in reserve for late December if needed. Mission controllers in Houston praised the international crew's precision under pressure, noting that redundant thermal control hardware is essential for sustaining full orbital laboratory science through 2027 and supporting upcoming commercial crew and cargo visiting vehicles, including future SpaceX Dragon, Boeing Starliner, and international cargo dockings at the orbiting laboratory."
+    ],
+    "image": "/uploads/news/nasa-iss-spacewalk-103-cooling-loop-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-26T08:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "NASA",
+      "ISS",
+      "Spacewalk",
+      "Anil Menon",
+      "Joshua Kutryk",
+      "Cooling Loop B",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-26-nfl-nba-christmas-showcases-dukes-mayo-bowl",
+    "slug": "nfl-nba-christmas-day-showcases-dukes-mayo-bowl-boxing-day",
+    "title": "NFL and NBA Deliver Packed Christmas Day Showcases as Duke's Mayo Bowl Highlights Boxing Day Slate",
+    "excerpt": "Packers-Bears, Bills-Broncos, and Rams-Seahawks anchor the NFL's holiday tripleheader alongside five marquee NBA games before Illinois faces North Carolina in Charlotte today.",
+    "content": [
+      "CHARLOTTE, N.C. — American sports fans enjoyed a marathon Christmas Day showcase on Friday, December 25, 2026, featuring an NFL tripleheader and five NBA holiday matchups before college football's bowl calendar roared back to life on Saturday, December 26.",
+      "On the NFL gridiron Friday, Netflix broadcast an NFC North rivalry clash between the Green Bay Packers and Chicago Bears at Soldier Field at 1:00 p.m. ET, followed by an AFC heavyweight battle pitting the Buffalo Bills against the Denver Broncos at Empower Field at Mile High at 4:30 p.m. ET, and FOX's NFC West primetime showdown between the Los Angeles Rams and Seattle Seahawks at Lumen Field.",
+      "Simultaneously, the NBA rolled out its traditional five-game Christmas showcase across ABC and ESPN, opening at noon ET at Madison Square Garden with a Finals rematch between the San Antonio Spurs and New York Knicks.",
+      "The NBA holiday slate continued with Heat at Celtics, 76ers at Lakers, Thunder at Timberwolves, and a late-night Western Conference clash between the Denver Nuggets and Golden State Warriors.",
+      "After pausing on Christmas Day, college football bowl season resumed in full force Saturday, December 26, highlighted by the Duke's Mayo Bowl at Bank of America Stadium in Charlotte—where Illinois meets North Carolina at 3:30 p.m. ET on ABC—alongside a full slate of Big Ten, ACC, Big 12, and SEC bowl matchups on ESPN.",
+      "Sports analysts noted that the back-to-back holiday NFL, NBA, and bowl broadcasts delivered massive streaming and linear viewership heading into the December 30 College Football Playoff Quarterfinals. With Netflix's growing live-sports footprint, FOX's marquee NFC West showcase, and ABC/ESPN's wall-to-wall basketball and bowl coverage, fans across the country experienced one of the most heavily watched holiday sports weekends in recent memory, setting strong ratings momentum entering the new year's championship playoffs, NFL Wild Card race, and mid-winter NBA schedule across national broadcast and streaming networks."
+    ],
+    "image": "/uploads/news/nfl-nba-christmas-dukes-mayo-bowl-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-26T07:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "NFL Christmas",
+      "NBA Christmas",
+      "Duke's Mayo Bowl",
+      "College Football",
+      "Netflix",
+      "Sports"
+    ]
+  },
+  {
+    "id": "art-2026-12-26-cdc-estimates-10-million-flu-140000-hospitalizations",
+    "slug": "cdc-estimates-10-million-flu-illnesses-140000-hospitalizations-2026",
+    "title": "CDC Estimates 10 Million Flu Illnesses and 140,000 Hospitalizations Ahead of Post-Christmas Data Resume",
+    "excerpt": "Federal respiratory surveillance pauses briefly for Christmas until December 29 as Influenza A(H1N1) drives 7,800 deaths and rising pediatric RSV emergency visits.",
+    "content": [
+      "ATLANTA — The Centers for Disease Control and Prevention (CDC) paused its weekly Respiratory Illness Data Channel and FluView reporting for the Christmas federal holiday on December 25, 2026, ahead of a scheduled Tuesday, December 29 update—with cumulative seasonal estimates already reaching at least 10 million flu illnesses, 140,000 hospitalizations, and 7,800 deaths.",
+      "According to federal figures released entering the holiday week, 25 pediatric influenza deaths have been reported so far during the 2026–2027 season, while national seasonal flu activity remains elevated across most U.S. regions.",
+      "Laboratory subtyping shows Influenza A(H1N1)—specifically descendants of A(H1N1)pdm09 including subclade E strains—remains overwhelmingly dominant and antigenically well matched to this winter's seasonal vaccine formulation.",
+      "Overall acute respiratory illness (ARI) visits prompting medical care stood at moderate levels nationwide heading into Christmas, though CDC clinicians flagged rising RSV emergency-department visits and hospitalizations among children under age five alongside localized spikes in respiratory adenovirus and human metapneumovirus (HMPV).",
+      "While national COVID-19 clinical metrics remained relatively low, wastewater surveillance continued detecting elevated community viral concentrations in several metropolitan corridors.",
+      "Meanwhile, federal food and drug regulators at the FDA maintained standard holiday staffing through December 26 as hospital networks urged families gathering over New Year's to stay current on annual flu and COVID-19 immunizations to curb January transmission. Pediatricians also reminded parents to watch for early signs of RSV and respiratory distress in infants and young children as indoor winter gatherings peak across the country. Clinicians also emphasized early antiviral treatment for seniors and immunocompromised patients ahead of next week's CDC data update, when federal epidemiologists resume full national tracking of emergency-room respiratory trends."
+    ],
+    "image": "/uploads/news/cdc-10-million-flu-illnesses-140000-hospitalizations-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "CDC",
+      "Influenza",
+      "FluView",
+      "RSV",
+      "COVID-19",
+      "Public Health",
+      "Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-26-us-navy-warship-near-cuba-congressional-scrutiny",
+    "slug": "us-navy-warship-near-cuba-congressional-scrutiny-trump-troops",
+    "title": "U.S. Navy Warship Deployment Near Cuba Draws Congressional Scrutiny as Trump Marks Holiday With Troops",
+    "excerpt": "Reports of naval movement and Pentagon training discussions near Guantánamo Bay prompt early Democratic warnings over executive war powers amid severe coastal holiday weather alerts.",
+    "content": [
+      "WASHINGTON — Reports that a U.S. Navy warship was spotted moving toward Cuba amid internal Pentagon discussions over potential maritime and military training exercises near Guantánamo Bay drew immediate congressional scrutiny over the December 25–26, 2026 holiday weekend.",
+      "Democratic lawmakers issued early warnings cautioning the White House against any unauthorized military escalation or unilateral expansion of operations in the Caribbean without formal consultation and authorization from Capitol Hill.",
+      "The naval movement unfolded alongside ongoing maximum-pressure economic sanctions against Havana and heightened regional sensitivity following recent U.S. Marine deployments near Guantánamo Bay, keeping Latin American diplomats closely watching Washington's next steps.",
+      "At Mar-a-Lago on Christmas Eve and Christmas Day, President Donald Trump and First Lady Melania Trump marked the holiday by speaking via video link with deployed U.S. military service members stationed around the world, thanking troops for safeguarding maritime trade lanes and overseas bases.",
+      "Domestically, holiday travelers navigated heavy seasonal airport and highway volumes across the country, while parts of the U.S. East Coast and regional coastal counties contended with severe weather advisories and rough surf conditions entering the weekend.",
+      "As Americans prepare for New Year's travel and the January 3 convening of a newly divided 120th Congress, tensions over executive war powers, border policy, and national-security oversight are poised to take center stage immediately upon lawmakers' return. Defense analysts noted that any expanded naval posture near Cuba or Guantánamo Bay will likely trigger immediate committee briefings and bipartisan scrutiny over regional escalation risks, maritime freedom-of-navigation protocols, and executive deployment authorities entering the new year, as both parties brace for renewed legislative oversight hearings on Capitol Hill in January when the new Congress convenes."
+    ],
+    "image": "/uploads/news/us-navy-warship-cuba-guantanamo-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-26T06:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "U.S. Navy",
+      "Cuba",
+      "Guantánamo Bay",
+      "War Powers",
+      "Holiday Travel",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-23-trump-sell-red-cross-hq-25m-tiktok-funds",
     "slug": "trump-sell-red-cross-hq-25m-library-democrats-probe-tiktok-funds",
     "title": "Trump Moves to Sell Red Cross HQ for $25M Presidential Library as Democrats Probe $300M TikTok Funds",
