@@ -71,6 +71,272 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-29-trump-orders-f35-airstrikes-havana-war-powers",
+    "slug": "trump-orders-f35-airstrikes-havana-cuba-congress-war-powers",
+    "title": "Trump Orders F-35 Precision Airstrikes on Havana Naval Shipyard as Congress Reignites War Powers Fight",
+    "excerpt": "U.S. Southern Command launches the first openly acknowledged American airstrikes on Cuba since 1898, prompting bipartisan alarm on Capitol Hill over unauthorized military escalation.",
+    "content": [
+      "WASHINGTON — U.S. military forces operating under U.S. Southern Command launched predawn precision airstrikes against a naval shipyard and military installations in the Port of Havana on Monday, December 28, 2026, marking the first openly acknowledged American military attack on Cuba since 1898.",
+      "Deploying F-35 stealth fighter jets, the operation dropped 32 munitions on what the White House described as offensive drone and missile infrastructure located just 90 miles from the Florida coastline.",
+      "Speaking from Mar-a-Lago alongside Secretary of State Marco Rubio and Defense Secretary Pete Hegseth, President Donald Trump defended the raid as a necessary 'precision strike' to neutralize a direct threat to the American homeland and Florida infrastructure.",
+      "Trump warned Havana against any retaliatory response, declaring that any counterstrike would trigger a 'crippling, devastating, and overwhelming attack,' while hinting that the administration is 'not finished' and referring to Monday's raid as 'phase one.'",
+      "The strike immediately reignited a fierce constitutional confrontation on Capitol Hill. Congressional Democrats and several skeptical Republicans condemned the White House for launching an unapproved offensive military operation without prior authorization or public intelligence evidence, signaling plans to advance legislation restricting presidential war powers when the new Congress convenes.",
+      "Political analysts noted that the dramatic year-end intervention follows a bruising midterm election cycle, sharp congressional rebukes over Epstein document transparency, and mounting legislative friction entering 2027—leaving Washington braced for an immediate constitutional clash over executive war-making authority. Constitutional scholars added that lawmakers may invoke the War Powers Resolution immediately upon returning to Capitol Hill to demand formal intelligence briefings, review targeting assessments, and restrict follow-on military strikes without explicit congressional approval."
+    ],
+    "image": "/uploads/news/trump-f35-airstrikes-havana-cuba-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-29T10:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Donald Trump",
+      "Cuba Airstrikes",
+      "F-35",
+      "War Powers",
+      "U.S. Southern Command",
+      "Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-29-trump-lets-china-ai-chip-bill-advance-without-signature",
+    "slug": "trump-lets-china-ai-chip-bill-advance-without-signature-misguided",
+    "title": "Trump Lets China AI Chip Export Bill Advance Without Signature, Criticizing Measure as 'Misguided'",
+    "excerpt": "President Donald Trump declines to formally sign Congress's bipartisan semiconductor export restriction bill while allowing it to become law, leaving chipmakers navigating tighter 2027 overseas caps.",
+    "content": [
+      "WASHINGTON — President Donald Trump announced that he will allow Congress's sweeping bipartisan bill tightening China's access to advanced U.S. artificial intelligence chips and semiconductor fabrication equipment to advance into law without his formal signature, criticizing aspects of the legislation as 'misguided' and a risk to national security.",
+      "Passed overwhelmingly by both chambers earlier this month amid bipartisan alarm over reports of advanced Nvidia AI accelerators reaching Chinese competitors, the statute imposes stricter export licensing caps and mandatory congressional notifications on high-performance compute hardware.",
+      "While opting against a formal signing ceremony, Trump signaled sharp disagreement with lawmakers' rigid statutory limits, arguing that overly inflexible export bans risk undermining American commercial leadership and pushing foreign buyers toward non-U.S. semiconductor ecosystems.",
+      "On Wall Street, technology and semiconductor shares experienced heightened volatility on December 28–29, 2026, as institutional investors weighed tighter overseas sales caps against recent short-term tariff extensions under the U.S.–China Busan trade truce.",
+      "Big Tech and growth equities bore the brunt of Monday's pullback, dragging down major enterprise hardware and networking names including Cisco and IBM while traders reassessed 2027 revenue projections across AI data-center suppliers.",
+      "Industry analysts noted that hardware executives now face a complex regulatory landscape entering January—balancing booming domestic hyperscaler demand for custom AI silicon against stricter compliance audits and persistent geopolitical uncertainty. Semiconductor trade groups also warned that without coordinated allied enforcement across Europe and East Asia, unilateral U.S. export caps could create supply-chain friction for domestic equipment makers and cloud data-center operators competing globally in 2027 against foreign fabs, sovereign AI initiatives, and state-backed cloud providers."
+    ],
+    "image": "/uploads/news/china-ai-chip-bill-without-signature-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-29T10:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "AI Chips",
+      "Export Controls",
+      "Donald Trump",
+      "China",
+      "Semiconductors",
+      "Big Tech",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-29-wall-street-slips-dow-50482-treasury-fed-minutes",
+    "slug": "wall-street-slips-dow-50482-treasury-auctions-cuba-strikes-fed-minutes",
+    "title": "Wall Street Slips From Dow 50,482 as Treasury Auctions and Cuba Strikes Rattle Markets Ahead of Fed Minutes",
+    "excerpt": "U.S. stocks edge lower with travel and Big Tech shares retreating while bond desks monitor large Treasury issuances near 5% yields and await Wednesday's December Fed minutes.",
+    "content": [
+      "NEW YORK — U.S. equities opened the final trading stretch of 2026 slightly lower on Monday, December 28, as unexpected geopolitical shockwaves from U.S. military strikes on Cuba and heavy Treasury bond auctions weighed on investor risk appetite.",
+      "At Monday's closing bell, the Dow Jones Industrial Average dipped 57.02 points, or 0.11 percent, to finish at 50,482.13, while the S&P 500 slipped 0.16 percent to 7,418.97 and the tech-heavy Nasdaq Composite declined 0.38 percent to 25,090.63—recovering partially from steeper intraday losses.",
+      "Travel and leisure equities with Caribbean exposure—including cruise operators Norwegian Cruise Line and Royal Caribbean—suffered sharper pullbacks after President Donald Trump's Havana strike announcement and warning that the administration 'may go all the way.' By contrast, Asian markets including Japan's Nikkei 225, South Korea's Kospi, and Taiwan's Taiex staged modest Tuesday rebounds.",
+      "In fixed-income markets, institutional desks closely tracked large-scale U.S. Treasury auctions on December 28 and 29, with the benchmark 10-year Treasury yield hovering near the 5 percent threshold where softer auction demand could add fresh valuation pressure on growth stocks.",
+      "Traders are also positioning cautiously ahead of Wednesday, December 30, when the Federal Reserve releases minutes from its December policy meeting—where officials delivered a 25-basis-point rate hike lifting the federal funds range to 4.00–4.25 percent.",
+      "Strategists said investors will scrutinize the Fed minutes for any hawkish signals regarding the pace of potential additional rate increases in early 2027 amid persistent fiscal deficits and geopolitical energy risks. Bond traders added that thin year-end liquidity between Christmas and New Year's Day could amplify swings in Treasury yields and equity futures as institutional portfolios complete fourth-quarter rebalancing ahead of New Year's Eve and the first full trading sessions of January 2027 across Wall Street equity and bond desks."
+    ],
+    "image": "/uploads/news/wall-street-dow-50482-treasury-fed-minutes-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-29T09:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Wall Street",
+      "Dow Jones",
+      "Treasury Auctions",
+      "Federal Reserve",
+      "Cuba Strikes",
+      "Markets",
+      "Business"
+    ]
+  },
+  {
+    "id": "art-2026-12-29-cuba-severs-ties-un-security-council-havana",
+    "slug": "cuba-severs-diplomatic-ties-us-emergency-un-security-council-havana",
+    "title": "Cuba Severs Diplomatic Ties With U.S. and Calls Emergency UN Security Council Session After Havana Bombing",
+    "excerpt": "UN Secretary-General António Guterres condemns the U.S. airstrikes as a violation of international law while Russia, China, Canada, and EU allies react ahead of Tuesday's Security Council meeting.",
+    "content": [
+      "UNITED NATIONS — Cuba formally severed all remaining diplomatic relations with the United States and ordered American diplomats to depart Havana following Monday's predawn U.S. airstrikes on the Port of Havana, triggering an emergency meeting of the United Nations Security Council on Tuesday, December 29, 2026.",
+      "Cuban Foreign Minister Bruno Rodríguez vehemently denied Washington's claims that Havana was developing offensive drone and missile capabilities threatening Florida, condemning the bombing as unprovoked aggression lacking public evidence. Cuban President Miguel Díaz-Canel vowed national resistance and declared there would be no surrender.",
+      "At UN headquarters in New York, Secretary-General António Guterres strongly condemned the U.S. military operation, stating that the strikes violate international law and the UN Charter's fundamental prohibition on the use of force against a sovereign state's territorial integrity.",
+      "Following urgent diplomatic requests from Russia and China—with Beijing denouncing the attack as a flagrant breach of international law—Security Council members scheduled emergency consultations for Tuesday to debate regional stability in the Caribbean.",
+      "Traditional U.S. allies and regional partners also expressed alarm. Canada, Brazil, Mexico, the European Union, and the African Union issued coordinated statements urging immediate de-escalation, diplomatic restraint, and a return to dialogue.",
+      "Foreign policy analysts noted that the Havana bombing—representing the most direct U.S. military action on the island since the 1961 Bay of Pigs invasion—dramatically escalates Washington's hemispheric posture under what observers have dubbed the 'Donroe Doctrine.' Diplomatic observers at the United Nations warned that Tuesday's emergency Security Council session could expose widening rifts between Washington and key Western and Latin American partners over hemispheric security, international law, diplomatic immunity, and national sovereignty in the region."
+    ],
+    "image": "/uploads/news/cuba-severs-ties-un-security-council-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-29T09:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Cuba",
+      "United Nations",
+      "Security Council",
+      "António Guterres",
+      "Havana",
+      "World News"
+    ]
+  },
+  {
+    "id": "art-2026-12-29-six-films-1-billion-box-office-avengers-king",
+    "slug": "six-films-cross-1-billion-2026-global-box-office-avengers-king",
+    "title": "Six Films Cross $1 Billion in 2026 as Global Box Office Surges Behind 'Avengers: Doomsday' and 'King'",
+    "excerpt": "Hollywood's 'Avengers: Doomsday' and 'Dune: Part Three' sustain packed post-Christmas multiplexes while Shah Rukh Khan's thriller 'King' tops 326 crore rupees globally.",
+    "content": [
+      "LOS ANGELES — Global cinema closed out 2026 in triumphant fashion as six major feature films officially crossed the $1 billion worldwide box office milestone this year, propelled by a powerhouse December lineup led by 'Avengers: Doomsday,' 'Dune: Part Three,' and international blockbuster 'King.'",
+      "Following its record-shattering North American debut earlier this month, Disney and Marvel Studios' 'Avengers: Doomsday' continued drawing massive post-Christmas family and repeat audiences across domestic and overseas theaters, anchoring Hollywood's strongest theatrical year since 2020.",
+      "Alongside Marvel's multiversal juggernaut, Warner Bros. and Legendary's 'Dune: Part Three' maintained strong premium large-format and IMAX legs through the final week of December, capturing sci-fi enthusiasts and awards-season audiences alike.",
+      "On the international box office leaderboard, Shah Rukh Khan's high-octane action thriller 'King' dominated holiday ticket sales across India and global diaspora territories, surging past an estimated ₹326 crore worldwide in its opening days despite a standard post-weekend cooling off on Monday, December 28.",
+      "Regional Indian cinema also posted notable holiday resilience, with releases such as 'Irandu Vaanam' drawing steady festive crowds across southern circuits and overseas multiplexes.",
+      "Entertainment industry analysts noted that having six billion-dollar global hits in 2026—paired with North America's $10 billion annual gross—demonstrates enduring worldwide appetite for big-screen theatrical spectacles entering 2027. Studio distribution executives credited premium large-format auditoriums, synchronized global release windows, and cross-generational franchise appeal with driving record holiday concessions revenue and setting strong momentum ahead of January's awards season, Golden Globes telecast, and Oscar nominations in early 2027, as global exhibitors celebrate one of the strongest holiday box office corridors in recent global box office cinema history."
+    ],
+    "image": "/uploads/news/six-films-1-billion-box-office-avengers-king-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-29T08:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Box Office",
+      "Avengers Doomsday",
+      "Dune Part Three",
+      "Shah Rukh Khan",
+      "King",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-29-nasa-artemis-iii-sls-pad-39b-iss-cooling-niac",
+    "slug": "nasa-artemis-iii-sls-pad-39b-iss-cooling-repairs-niac-torpor",
+    "title": "NASA Rolls Artemis III SLS Rocket to Launch Pad 39B as Astronauts Wrap ISS Cooling Repairs and NIAC Funds Torpor Tech",
+    "excerpt": "Space Launch System begins critical tanking tests in Florida while Anil Menon and Joshua Kutryk prepare a final Dec. 29 ISS fluid-line spacewalk and NIAC advances Mars hibernation research.",
+    "content": [
+      "CAPE CANAVERAL, Fla. — NASA rolled its towering Space Launch System (SLS) rocket out to Launch Pad 39B at Kennedy Space Center this week to begin critical propellant tanking and short-stack integration tests ahead of the upcoming Artemis III lunar mission.",
+      "Engineers at Exploration Ground Systems said pad checkout operations mark a pivotal hardware milestone as NASA prepares launch infrastructure, mobile launcher umbilical lines, and Orion spacecraft interfaces for humanity's next crewed lunar landing campaign.",
+      "Simultaneously in low-Earth orbit, NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk prepared for a final scheduled spacewalk on Tuesday, December 29, 2026, to complete remaining fluid-line connections following their successful replacement of a failed external ammonia cooling pump module aboard the International Space Station.",
+      "Flight controllers in Houston commended Menon and Kutryk for overcoming a stubbornly jammed Christmas Eve quick-disconnect clamp during back-to-back holiday excursions that restored vital thermal redundancy to Cooling Loop B.",
+      "Looking further ahead toward human Mars exploration, NASA's Innovative Advanced Concepts (NIAC) program also advanced Project STASH (Studying Torpor in Animals for Space-health in Humans) into Phase II development.",
+      "Researchers leading Project STASH are investigating natural animal hibernation mechanisms to induce safe metabolic torpor in astronauts, aiming to reduce food, oxygen, and radiation-shielding mass during multi-month deep-space transits to Mars. Together with Artemis III pad testing in Florida and rapid ISS orbital maintenance, NASA officials say the agency is closing 2026 with unprecedented momentum across both near-Earth operations and long-term human deep-space exploration, setting an ambitious cadence for 2027 orbital, lunar, and deep-space biomedical milestones across NASA's flight centers, university partners, and commercial aerospace contractors preparing 2027 Artemis hardware."
+    ],
+    "image": "/uploads/news/nasa-artemis-iii-sls-pad-39b-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-29T08:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "NASA",
+      "Artemis III",
+      "SLS",
+      "ISS Spacewalk",
+      "NIAC",
+      "Mars",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-29-army-beats-virginia-tech-military-bowl-cfp",
+    "slug": "army-beats-virginia-tech-military-bowl-arizona-duke-cfp-quarterfinals",
+    "title": "Army Topples Virginia Tech 34-18 in Military Bowl and Arizona Beats Duke Ahead of CFP Quarterfinals",
+    "excerpt": "Black Knights cap bowl momentum in Annapolis and Noah Fifita throws for 297 yards in San Diego ahead of Tuesday's Alamo and Pop-Tarts bowls and Wednesday's Fiesta Bowl quarterfinal.",
+    "content": [
+      "ANNAPOLIS, Md. — College football's post-Christmas bowl slate delivered standout performances on Monday, December 28, 2026, as Army powered past Virginia Tech 34–18 in the Military Bowl and No. 16 Arizona defeated Duke 24–14 in the Holiday Bowl.",
+      "In Annapolis, head coach Jeff Monken's Black Knights controlled the line of scrimmage with disciplined option rushing and timely defensive stops, extending Army's strong postseason tradition against Atlantic Coast Conference competition.",
+      "Out west in San Diego, Arizona quarterback Noah Fifita threw for 297 yards to spark the Wildcats past a late Duke rally, securing a 10-win campaign in front of a lively Holiday Bowl crowd. Action continues Tuesday, December 29, with the Birmingham Bowl, Pop-Tarts Bowl, and Alamo Bowl.",
+      "All eyes now turn to Wednesday, December 30, when the 12-team College Football Playoff Quarterfinals kick off at the Vrbo Fiesta Bowl with No. 7 Miami facing No. 2 Utah, followed by New Year's Day blockbusters pitting Iowa vs. Notre Dame (Cotton Bowl), BYU vs. Georgia (Peach Bowl), and Texas vs. Wake Forest (Rose Bowl).",
+      "In the NFL, Week 16 wrapped up its holiday slate as playoff contenders shifted immediately into Week 17 seeding battles across both conferences.",
+      "Meanwhile, on the NBA hardwood, Monday's four-game schedule—highlighted by Cavaliers at Celtics and Warriors at Suns—gives way to a packed nine-game Tuesday night slate featuring Rockets at Lakers, Bucks at Thunder, Heat at Mavericks, and 76ers at Kings. Sports broadcasters noted that the convergence of bowl-season upsets, College Football Playoff quarterfinal anticipation, NFL Week 17 playoff-seeding battles, and marquee NBA cross-conference matchups makes this one of the richest viewing weeks of the winter sports calendar across ESPN, ABC, FOX, and national streaming platforms, with millions of fans tracking playoff scenarios and bowl upsets nationwide heading into New Year's Day championship action and playoff quarterfinals across major bowl venues."
+    ],
+    "image": "/uploads/news/army-virginia-tech-military-bowl-cfp-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-29T07:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Military Bowl",
+      "Army Football",
+      "Holiday Bowl",
+      "College Football Playoff",
+      "NFL",
+      "NBA",
+      "Sports"
+    ]
+  },
+  {
+    "id": "art-2026-12-29-cdc-five-pillar-measles-elimination-strategy",
+    "slug": "cdc-unveils-five-pillar-strategy-reclaim-measles-elimination-status",
+    "title": "CDC Unveils Five-Pillar National Strategy to Reclaim Measles Elimination Status After 9,000-Case Surge",
+    "excerpt": "Federal epidemiologists target declining MMR vaccination rates following a 35-year high in U.S. infections as winter flu surveillance resumes and FDA advances mRNA oversight.",
+    "content": [
+      "ATLANTA — Following the historic loss of the United States' measles elimination status after a 35-year high of more than 9,000 confirmed infections in 2026, the Centers for Disease Control and Prevention (CDC) unveiled a comprehensive five-pillar national strategy this week aimed at rebuilding routine childhood immunization rates and reclaiming the designation.",
+      "Public health officials emphasized that reversing declining measles-mumps-rubella (MMR) vaccine uptake will require coordinated state-federal outbreak rapid-response teams, targeted community clinic outreach, standardized fatality and exposure surveillance, and school-entry immunization verification.",
+      "Simultaneously, as federal health agencies resumed post-Christmas reporting on Tuesday, December 29, CDC respiratory surveillance confirmed that seasonal influenza and acute respiratory illness activity remain heavily elevated nationwide following holiday gatherings.",
+      "Wastewater monitoring and hospital admission networks across multiple regions continue tracking elevated viral circulation entering January, prompting clinicians to urge high-risk adults and pediatric caregivers to remain vigilant for early respiratory symptoms.",
+      "On the regulatory front, the U.S. Food and Drug Administration (FDA) closed out a landmark year of medical approvals—highlighted by GRAIL's multi-cancer early detection blood test and clinical trial modernization under Operation TrialBlazer—while advancing 2027 oversight frameworks for novel mRNA and lipid nanoparticle platforms.",
+      "Medical associations warned that sustaining hospital capacity through January will depend heavily on curbing both seasonal flu hospitalizations and preventable measles transmission clusters across under-vaccinated communities. Pediatricians and local health departments also urged parents to schedule catch-up MMR vaccinations ahead of winter school reopenings and monitor infants closely for early signs of respiratory distress during winter family gatherings and upcoming January school-term returns."
+    ],
+    "image": "/uploads/news/cdc-five-pillar-measles-elimination-strategy-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-29T07:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "CDC",
+      "Measles Elimination",
+      "MMR Vaccine",
+      "Influenza",
+      "FDA",
+      "Public Health",
+      "Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-29-noreaster-1000-flight-cancellations-tsa-new-years",
+    "slug": "noreaster-forces-1000-flight-cancellations-tsa-new-years-travel",
+    "title": "Powerful Nor'easter Forces Over 1,000 Flight Cancellations as TSA Prepares for New Year's Eve Travel Surge",
+    "excerpt": "Heavy winter weather snarls post-Christmas aviation hubs across the Northeast and Mid-Atlantic while federal screening checkpoints brace for millions of year-end passengers.",
+    "content": [
+      "NEW YORK — A powerful late-December nor'easter slammed major transportation corridors across the northeastern and mid-Atlantic United States on December 28–29, 2026, forcing more than 1,000 flight cancellations and snarling post-Christmas return travel just as airports brace for New Year's Eve crowds.",
+      "Heavy wet snow, coastal wind gusts, and freezing rain slowed runway operations across major hubs including New York, Boston, Newark, and Philadelphia, triggering cascading crew-scheduling disruptions and multi-hour ground delays for airlines nationwide.",
+      "Simultaneously, the Transportation Security Administration (TSA) mobilized peak holiday checkpoint staffing ahead of New Year's Eve and New Year's Day, projecting millions of travelers to pass through airport security lanes through the first weekend of January.",
+      "Federal aviation officials urged passengers rebooking disrupted post-Christmas itineraries to monitor airline mobile alerts continuously and allow substantial buffer time for baggage re-checking and winter de-icing procedures.",
+      "State highway crews and municipal emergency agencies also deployed salt trucks and utility restoration teams across coastal counties facing power outages, downed tree limbs, and localized tidal flooding.",
+      "Meteorologists forecast gradual clearing across the Interstate 95 corridor by mid-week, though lingering airline backlog recoveries and sub-freezing overnight temperatures are expected to keep travel conditions challenging into New Year's Eve. Airport authorities advised travelers departing ahead of the holiday weekend to arrive at TSA checkpoints at least two hours early, download carrier rebooking apps, and prepare for potential de-icing delays across northern hubs. Rail operators, intercity bus lines, and state transit agencies also added extra capacity to accommodate stranded air passengers shifting to regional ground routes through Wednesday ahead of New Year's Eve celebrations across major metropolitan rail and highway transit corridors."
+    ],
+    "image": "/uploads/news/noreaster-1000-flights-canceled-tsa-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-29T06:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": false,
+    "tags": [
+      "Nor'easter",
+      "Flight Cancellations",
+      "TSA",
+      "New Year's Travel",
+      "Winter Weather",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-26-trump-vows-sign-china-ai-chip-export-bill",
     "slug": "trump-vows-sign-china-ai-chip-export-bill-mar-a-lago",
     "title": "Trump Vows to Sign China AI Chip Export Bill While Exercising Commercial Discretion From Mar-a-Lago",
