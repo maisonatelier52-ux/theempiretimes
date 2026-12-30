@@ -71,6 +71,288 @@ export const articles: Article[] = [
   ]
 },
   {
+    "id": "art-2026-12-30-trump-shield-of-the-americas-cuba-epstein",
+    "slug": "trump-hosts-shield-of-the-americas-summit-mar-a-lago-cuba-epstein",
+    "title": "Trump Hosts 'Shield of the Americas' Summit at Mar-a-Lago as Critics Tie Cuba Strikes to Epstein Fallout",
+    "excerpt": "President Donald Trump claims hourly back-channel talks with Havana during Tuesday's regional summit while retired military leaders and lawmakers question the timing of the unapproved raid.",
+    "content": [
+      "PALM BEACH, Fla. — President Donald Trump hosted Latin American and Caribbean leaders at Mar-a-Lago on Tuesday, December 29, 2026, for a 'Shield of the Americas' summit, using the gathering to defend Monday's airstrikes on Havana while claiming Secretary of State Marco Rubio is engaged in 'extremely good talks' with the Cuban government on an hourly basis.",
+      "Yet even as the White House sought to project hemispheric leadership following the F-35 strike on a Havana naval shipyard, opposition lawmakers, political analysts, and former military commanders—including retired Lt. Gen. Ben Hodges—publicly argued that the sudden military action served as a geopolitical distraction.",
+      "Critics pointed sharply to the timing of the operation, which unfolded just days after a united Congress delivered a historic bipartisan rebuke by overriding Trump's veto of the Epstein Files Transparency Act II, compelling the impending release of remaining Department of Justice records on Jeffrey Epstein.",
+      "Opposition members of Congress also emphasized that the administration launched the Cuba strikes without prior congressional consultation or formal War Powers authorization, setting up an immediate executive-legislative showdown when the new 120th Congress convenes in January.",
+      "Meanwhile, the Federal Aviation Administration (FAA) adjusted certain commercial airspace restrictions over western Cuba while maintaining tighter flight blocks over the eastern half of the island following the raid.",
+      "White House aides maintained that the Mar-a-Lago gathering demonstrated broad Western Hemisphere cooperation on border enforcement, maritime interdiction, and counter-narcotics coordination, arguing that decisive deterrence was necessary to curb regional security threats.",
+      "With European allies questioning Washington's unilateral use of force and domestic transparency battles intensifying over the DOJ's Epstein disclosures, political strategists noted that the administration faces mounting pressure on both foreign and home fronts entering 2027."
+    ],
+    "image": "/uploads/news/trump-shield-of-the-americas-cuba-epstein-2026.jpg",
+    "categoryId": "cat-1",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-30T10:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Donald Trump",
+      "Shield of the Americas",
+      "Cuba",
+      "Epstein Files",
+      "Marco Rubio",
+      "U.S. Politics"
+    ]
+  },
+  {
+    "id": "art-2026-12-30-micron-plunges-alphabet-google-breach-tech-slide",
+    "slug": "micron-plunges-alphabet-google-data-breach-tech-slides-year-end",
+    "title": "Micron Plunges 4.5% and Alphabet Dips on Google Data Breach as Tech Slides Into Year-End",
+    "excerpt": "Profit-taking hits Nvidia, AMD, Broadcom, and Intel on December 29 while Alphabet faces fresh security scrutiny and investors weigh 2027 AI return-on-investment risks.",
+    "content": [
+      "NEW YORK — U.S. technology and semiconductor stocks suffered a broad year-end pullback on Tuesday, December 29, 2026, as institutional investors locked in profits following a massive 2026 artificial intelligence rally and digested fresh cybersecurity and export-control headwinds.",
+      "Memory-chip leader Micron Technology led semiconductor declines with an approximate 4.5 percent drop, accompanied by notable losses across Nvidia, Advanced Micro Devices (AMD), Broadcom, and Intel as traders trimmed exposure to high-beta AI hardware suppliers.",
+      "Mega-cap software and cloud shares also came under pressure, with Alphabet Inc. sliding after reports surfaced of a Google data breach, adding company-specific security scrutiny to a cautious tech tape.",
+      "Market analysts attributed Tuesday's tech weakness to a convergence of late-December catalysts: rising U.S. Treasury yields competing against growth-stock valuations, lingering questions over the timeline for return on massive AI data-center capital spending, and impending statutory restrictions on advanced U.S. AI chip exports to China.",
+      "Despite the late-month cooling, portfolio managers noted that both the S&P 500 and Nasdaq Composite remain sharply higher for the full 2026 calendar year, overwhelmingly powered by enterprise AI adoption and custom silicon breakthroughs.",
+      "Security researchers and enterprise chief information security officers emphasized that the reported Google data breach underscores how identity-access controls, third-party SaaS integrations, and cloud telemetry remain top boardroom priorities heading into the new budget cycle.",
+      "Entering the final trading sessions of the year, technology strategists expect selective rotation between capital-intensive hardware names and software cybersecurity providers capable of defending enterprise cloud infrastructure in 2027.",
+      "Semiconductor supply-chain analysts added that institutional desks will closely monitor January 2027 guidance from memory and foundry leaders to gauge whether hyperscale data-center capital budgets accelerate or normalize."
+    ],
+    "image": "/uploads/news/micron-alphabet-google-data-breach-tech-2026.jpg",
+    "categoryId": "cat-2",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-30T10:00:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Micron",
+      "Alphabet",
+      "Google Data Breach",
+      "Nvidia",
+      "Semiconductors",
+      "AI Stocks",
+      "Technology"
+    ]
+  },
+  {
+    "id": "art-2026-12-30-10-year-treasury-yield-5-06-dollar-fed-minutes",
+    "slug": "10-year-treasury-yield-5-06-dollar-22-month-high-fed-minutes",
+    "title": "10-Year Treasury Yield Climbs to 5.06% and U.S. Dollar Hits 22-Month High Ahead of Fed Minutes",
+    "excerpt": "Rising bond yields hit a one-month peak and the greenback nears its strongest year in a decade as Wall Street awaits today's 2:00 p.m. EST release of the FOMC's December meeting minutes.",
+    "content": [
+      "NEW YORK — Benchmark 10-year U.S. Treasury yields climbed toward 5.06 percent on December 29–30, 2026—reaching their highest level in nearly a month—while the U.S. dollar held firm near a 22-month peak ahead of Wednesday afternoon's Federal Reserve meeting minutes.",
+      "Buoyed by safe-haven demand, resilient domestic economic output, and expectations of sustained restrictive monetary policy, the greenback is tracking toward its strongest annual performance in more than a decade.",
+      "All eyes on Wall Street are now fixed on 2:00 p.m. EST on Wednesday, December 30, when the Federal Open Market Committee (FOMC) publishes minutes from its December policy meeting, where officials voted unanimously to raise the benchmark federal funds target range to 4.00–4.25 percent.",
+      "Following the central bank's updated 'dot plot' projections earlier this month—which penciled in another two or three potential quarter-point rate hikes through 2027 to stamp out sticky inflation—bond traders and equity desks will parse every line of the minutes for clues on how swiftly policymakers intend to act.",
+      "Fixed-income strategists noted that pushing the 10-year yield cleanly above the 5 percent threshold creates a stiffer valuation hurdle for long-duration technology stocks and rate-sensitive corporate borrowers entering the first quarter of 2027.",
+      "Currency desks also pointed out that a stronger greenback is tightening global financial conditions for emerging-market sovereigns and multinational U.S. exporters alike, amplifying focus on whether FOMC policymakers view wage growth and services inflation as sufficiently cooled.",
+      "With year-end portfolio rebalancing nearly complete and thin holiday liquidity persisting through Thursday's New Year's Eve close, market participants are braced for sharp afternoon moves in Treasury futures and currency pairs immediately following the 2:00 p.m. release.",
+      "Economists also noted that upcoming early-January labor and inflation releases will quickly test whether the Fed's December hawkishness remains aligned with real-economy momentum."
+    ],
+    "image": "/uploads/news/treasury-yield-5-06-dollar-fed-minutes-2026.jpg",
+    "categoryId": "cat-3",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-30T09:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "Treasury Yields",
+      "U.S. Dollar",
+      "Federal Reserve",
+      "FOMC Minutes",
+      "Interest Rates",
+      "Business"
+    ]
+  },
+  {
+    "id": "art-2026-12-30-us-cuban-envoys-clash-un-ukraine-prisoner-swap",
+    "slug": "us-cuban-envoys-clash-un-security-council-1400-prisoner-ukraine-swap",
+    "title": "U.S. and Cuban Envoys Clash at Emergency UN Security Council Session as Trump Announces 1,400-Prisoner Ukraine Swap",
+    "excerpt": "Ambassador Mike Waltz insists the U.S. 'will not be lectured' after António Guterres and Russia condemn Havana strikes, while Washington brokers a pre-New Year Russia-Ukraine captive exchange.",
+    "content": [
+      "UNITED NATIONS — Top American and Cuban diplomats clashed fiercely during an emergency open session of the UN Security Council on Tuesday, December 29, 2026, convened at Havana's request with backing from Russia and China to address Monday's U.S. airstrikes on Cuba.",
+      "Outgoing UN Secretary-General António Guterres opened the council briefing by condemning the U.S. military raid as a violation of international law and the UN Charter, warning member states against dangerous regional miscalculations.",
+      "In response, U.S. Ambassador to the United Nations Mike Waltz forcefully defended President Donald Trump's strike authorization, declaring the United States 'will not be lectured' on defending its homeland. Washington's representatives also linked Havana's alleged drone and missile ambitions to Iranian proliferation networks—drawing parallels to Tehran's arming of Houthi forces in Yemen.",
+      "Cuban diplomats rejected the threat narrative as 'utterly slanderous and false,' joined by Russia, China, North Korea, Mexico, Brazil, and the European Union in criticizing unilateral force—while Argentina, Colombia, and Cuban-American demonstrators in Miami voiced support for tougher pressure on Havana.",
+      "In separate diplomatic news on December 29, President Trump announced a forthcoming large-scale prisoner exchange involving 1,400 captives between Russia and Ukraine slated ahead of the New Year, paired with a temporary holiday ceasefire framework mediated by Washington.",
+      "Humanitarian monitors in Kyiv and Geneva welcomed the prospective prisoner swap as a critical step for families awaiting the return of detained service members and civilians, even as frontline artillery exchanges persisted along contested eastern sectors.",
+      "Foreign policy observers noted that the sharp Security Council confrontation alongside the brokered Eastern European prisoner swap underscores the administration's turbulent, multi-theater diplomacy closing out 2026.",
+      "Diplomatic envoys in New York expect follow-on consultations early in the new year as council members weigh regional maritime security alongside humanitarian corridors."
+    ],
+    "image": "/uploads/news/mike-waltz-un-cuba-ukraine-swap-2026.jpg",
+    "categoryId": "cat-4",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-30T09:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "UN Security Council",
+      "Mike Waltz",
+      "Cuba",
+      "Ukraine Prisoner Swap",
+      "António Guterres",
+      "World News"
+    ]
+  },
+  {
+    "id": "art-2026-12-30-spider-man-brand-new-day-netflix-avengers-commentary",
+    "slug": "spider-man-brand-new-day-netflix-russo-brothers-avengers-commentary",
+    "title": "'Spider-Man: Brand New Day' Hits Netflix as Russo Brothers Launch In-Theater 'Avengers: Doomsday' Commentary",
+    "excerpt": "Tom Holland's $2.5 billion blockbuster debuts on streaming while Marvel directors introduce a first-of-its-kind TheaterEars app commentary track for big-screen moviegoers.",
+    "content": [
+      "LOS ANGELES — Superhero cinema dominated both living rooms and multiplexes on December 29–30, 2026, as Tom Holland's $2.5 billion smash 'Spider-Man: Brand New Day' made its subscription streaming debut on Netflix on the eve of a first-of-its-kind theatrical innovation for 'Avengers: Doomsday.'",
+      "Directed by Destin Daniel Cretton, 'Spider-Man: Brand New Day' surged immediately atop Netflix viewing charts on December 29, giving holiday audiences at home their first subscription-streaming chance to revisit one of the highest-grossing films of the year.",
+      "Meanwhile, 'Avengers: Doomsday' directors Anthony and Joe Russo announced Wednesday, December 30, that a special filmmakers' commentary track will be made available directly inside movie theaters via the TheaterEars app during its ongoing theatrical run—allowing repeat fans to sync behind-the-scenes audio insights in real time while watching on the big screen.",
+      "Year-end cultural roundups across major networks including CBS, ABC, and AP News also highlighted 2026's defining pop-culture milestones, spanning 'Grand Theft Auto VI' in gaming, hit broadcast series such as CBS's 'Tracker,' and chart-topping music runs from Ella Langley ('Choosin' Texas'), Bad Bunny, and Harry Styles.",
+      "In celebrity news, actress Nicole Kidman drew warm attention online after sharing a heartfelt 16th birthday tribute to her youngest daughter Faith alongside ex-husband Keith Urban.",
+      "Exhibitors and studio distribution executives noted that syncing synchronized filmmaker commentary through mobile apps represents an emerging hybrid model designed to sustain premium-format repeat attendance during competitive holiday box-office windows.",
+      "Closer to home in Southern California, however, severe weather warnings forced the cancellation of downtown Los Angeles' flagship public New Year's Eve celebration at Gloria Molina Grand Park, prompting revelers to shift toward indoor concerts, network countdown specials hosted by Ryan Seacrest, and holiday moviegoing."
+    ],
+    "image": "/uploads/news/spider-man-brand-new-day-netflix-avengers-2026.jpg",
+    "categoryId": "cat-5",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-30T08:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Spider-Man Brand New Day",
+      "Netflix",
+      "Avengers Doomsday",
+      "Russo Brothers",
+      "New Year's Eve",
+      "Culture"
+    ]
+  },
+  {
+    "id": "art-2026-12-30-astronauts-complete-iss-cooling-spacewalk-jwst-uranus",
+    "slug": "astronauts-complete-iss-cooling-repair-spacewalk-jwst-uranus-rings",
+    "title": "Astronauts Complete Final ISS Cooling Loop Repair Spacewalk as JWST Captures Infrared Uranus Rings",
+    "excerpt": "NASA's Anil Menon and CSA's Joshua Kutryk restore full Loop B thermal redundancy outside the station while NASA highlights James Webb's striking view of Uranus's vertical rings and moons.",
+    "content": [
+      "HOUSTON — NASA astronaut Anil Menon and Canadian Space Agency (CSA) astronaut Joshua Kutryk successfully completed the final repair spacewalk outside the International Space Station (ISS) on Tuesday, December 29, 2026, restoring full thermal redundancy to the orbiting laboratory's Cooling Loop B.",
+      "Wrapping up a rapid-response holiday repair campaign triggered by a December 21 pump failure and complicated by a stubborn Christmas Eve fluid clamp, Menon and Kutryk finalized remaining fluid-line connections and verified leak-free ammonia circulation on the newly installed spare pump module.",
+      "Mission Control flight directors in Houston praised the international crew's precision, confirming that normal electrical power distribution and microgravity laboratory operations can now resume cleanly entering January 2027.",
+      "Down in Florida at Kennedy Space Center, NASA teams also continued milestone checkout work on the Artemis III Space Launch System (SLS) 'short stack' rocket following its rollout to Launch Pad 39B for propellant tanking and umbilical verification tests.",
+      "In deep-space astronomy, NASA's Astronomy Picture of the Day (APOD) spotlighted extraordinary infrared imagery captured by the James Webb Space Telescope (JWST), showcasing ice giant Uranus, its faint vertical ring system, and multiple orbiting moons in crisp near-infrared detail.",
+      "Engineers at Johnson Space Center emphasized that completing the Loop B restoration before year-end avoids prolonged power-down constraints on commercial research racks and keeps international crew handover schedules on track for early 2027.",
+      "Planetary scientists noted that Webb's sensitivity to Uranus's seasonal polar cap and narrow inner rings is providing critical atmospheric data ahead of future outer-solar-system flagship mission planning in the 2030s.",
+      "Spacecraft controllers also confirmed that all orbital station life-support systems and solar array tracking assemblies are operating nominally entering the New Year holiday period."
+    ],
+    "image": "/uploads/news/iss-spacewalk-complete-jwst-uranus-2026.jpg",
+    "categoryId": "cat-6",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-30T08:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "NASA",
+      "ISS Spacewalk",
+      "Anil Menon",
+      "Joshua Kutryk",
+      "James Webb",
+      "Uranus",
+      "Space Science"
+    ]
+  },
+  {
+    "id": "art-2026-12-30-utah-miami-fiesta-bowl-cfp-quarterfinal-bowls",
+    "slug": "utah-miami-fiesta-bowl-cfp-quarterfinal-alamo-pop-tarts-bowls",
+    "title": "Utah and Miami Face Off in Tonight's Fiesta Bowl CFP Quarterfinal After Clemson-Oklahoma State and Oregon-Houston Bowls",
+    "excerpt": "The 12-team College Football Playoff Quarterfinals kick off tonight in Glendale, Arizona, following Tuesday's Pop-Tarts, Alamo, and Birmingham bowls and ahead of Gator and Music City action.",
+    "content": [
+      "GLENDALE, Ariz. — The 2026–27 College Football Playoff Quarterfinals kick off tonight, Wednesday, December 30, at State Farm Stadium as No. 2 Utah meets No. 7 Miami (FL) in an exclusive evening Vrbo Fiesta Bowl showcase at 5:30 p.m. MST.",
+      "Rested after earning a first-round bye, the Utes face a battle-tested Hurricanes squad fresh off surviving Texas Tech in a dramatic double-overtime opening-round classic, with a coveted CFP semifinal berth on the line ahead of Thursday's New Year's Eve break and Friday's trio of New Year's Day quarterfinals.",
+      "Tonight's Fiesta Bowl follows a packed Tuesday, December 29 bowl slate featuring Clemson vs. Oklahoma State in Orlando's Pop-Tarts Bowl, No. 17 Oregon vs. No. 18 Houston in San Antonio's Valero Alamo Bowl, and East Carolina vs. South Carolina in the Birmingham Bowl.",
+      "Wednesday's daytime college football schedule also features the TaxSlayer Gator Bowl pitting Louisville against Auburn and the Music City Bowl matching Penn State against Kentucky before all eyes turn to Glendale.",
+      "In the NFL, Week 17 regular-season matchups are building toward the final weekend of the regular season as AFC and NFC contenders fight for division titles, first-round byes, and final Wild Card berths entering January.",
+      "College football analysts noted that the expanded 12-team playoff format has placed unprecedented emphasis on roster depth, special-teams execution, and two-week preparation windows between first-round campus games and neutral-site New Year's Six quarterfinals.",
+      "At State Farm Stadium, both Utah's disciplined defensive front and Miami's explosive passing attack are expected to test each other early in front of a sold-out desert crowd and national primetime broadcast audience.",
+      "Meanwhile, the NBA regular season continues its brisk holiday-week pace with nightly cross-conference matchups nationwide as teams hit the mid-winter stretch.",
+      "Oddsmakers and bowl organizers reported brisk ticket demand across Glendale, Jacksonville, and Nashville as traveling fanbases pack stadiums for the final week of the 2026 bowl calendar."
+    ],
+    "image": "/uploads/news/fiesta-bowl-utah-miami-cfp-quarterfinal-2026.jpg",
+    "categoryId": "cat-7",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-30T07:30:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": true,
+    "tags": [
+      "Fiesta Bowl",
+      "College Football Playoff",
+      "Utah Utes",
+      "Miami Hurricanes",
+      "Alamo Bowl",
+      "Sports"
+    ]
+  },
+  {
+    "id": "art-2026-12-30-fda-approves-biotronik-prospera-rm-plus-blood-safety",
+    "slug": "fda-approves-biotronik-prospera-rm-plus-spinal-cord-stimulator-blood-safety",
+    "title": "FDA Approves BIOTRONIK's 'Prospera RM+' Spinal Cord Stimulator and Tightens Malaria Blood-Safety Rules",
+    "excerpt": "Regulators clear an activity-monitoring chronic pain implant alongside final CBER guidances targeting transfusion-transmitted malaria as CDC FluView confirms elevated A(H1N1) spread.",
+    "content": [
+      "SILVER SPRING, Md. — The U.S. Food and Drug Administration (FDA) approved BIOTRONIK Neuro's Prospera RM+ spinal cord stimulator on December 29, 2026, clearing a next-generation chronic pain implant equipped with automatic daily activity monitoring to give physicians objective mobility data between clinic visits.",
+      "Designed for patients managing refractory chronic back and limb pain, the Prospera RM+ platform pairs remote programming with continuous objective activity tracking, allowing pain specialists to adjust stimulation therapy proactively based on real-world patient movement.",
+      "In parallel year-end regulatory actions, the FDA's Center for Biologics Evaluation and Research (CBER) issued final blood-safety guidances aimed at strengthening donor screening and reducing the risk of transfusion-transmitted malaria, alongside updated procedural rules for biological product licensing.",
+      "Those late-December actions cap a remarkably active 2026 regulatory calendar at the FDA—highlighted by recent approvals of novel resistant-hypertension therapies such as lorundrostat and the launch of Operation TrialBlazer to modernize clinical trial rules.",
+      "Meanwhile, updated CDC FluView surveillance data heading into the final days of December confirmed that national seasonal influenza activity remains elevated across the country, driven overwhelmingly by Influenza A(H1N1)pdm09—accounting for roughly 99 percent of subtyped Influenza A viruses.",
+      "Public health departments across major metropolitan areas continue urging high-risk residents, nursing facilities, and clinic staff to prioritize seasonal vaccination and early antiviral treatment as post-holiday indoor gatherings accelerate respiratory transmission.",
+      "While clinical severity has tracked largely low-to-moderate overall—with moderate impact concentrated among adults aged 65 and older—CDC epidemiologists warned that flu transmission is projected to stay elevated for several more weeks into January.",
+      "Hospital networks and blood banks welcomed the clearer CBER screening standards as essential for safeguarding winter blood supplies."
+    ],
+    "image": "/uploads/news/fda-prospera-rm-plus-blood-safety-2026.jpg",
+    "categoryId": "cat-8",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-30T07:00:00.000Z",
+    "readingTime": 4,
+    "featured": false,
+    "trending": false,
+    "tags": [
+      "FDA",
+      "Prospera RM+",
+      "BIOTRONIK",
+      "Blood Safety",
+      "CDC FluView",
+      "Influenza",
+      "Health"
+    ]
+  },
+  {
+    "id": "art-2026-12-30-two-air-force-f16s-collide-tucson-la-nye-canceled",
+    "slug": "two-air-force-f16s-collide-tucson-airport-storms-cancel-la-nye",
+    "title": "Two Air Force F-16s Collide on Tucson Airport Tarmac as Storms Cancel Los Angeles NYE Celebration",
+    "excerpt": "Both pilots escape safely after a tarmac collision sparks localized fires in Arizona, while Southern California storm warnings force the cancellation of downtown L.A.'s Grand Park party.",
+    "content": [
+      "TUCSON, Ariz. — Federal Aviation Administration (FAA) investigators and U.S. Air Force safety officials opened an inquiry after two Air Force F-16 fighter jets collided on the tarmac at Tucson International Airport, sparking localized fires from which both pilots safely escaped.",
+      "Airport emergency crews and military firefighters responded immediately to contain fuel-fed flames on the apron, preventing damage to adjacent commercial terminal operations during one of the busiest holiday travel weeks of the year.",
+      "In Southern California, meanwhile, severe incoming storm warnings and heavy rain forecasts prompted municipal organizers to cancel downtown Los Angeles' flagship public New Year's Eve celebration at Gloria Molina Grand Park, shifting thousands of holiday revelers toward indoor venues and televised countdown specials.",
+      "Across the Northeast and Mid-Atlantic, airlines continued working through residual crew and aircraft backlogs following this week's powerful nor'easter, while the Transportation Security Administration (TSA) maintained peak checkpoint staffing ahead of Thursday's New Year's Eve travel surge.",
+      "Separately, aviation regulators adjusted temporary airspace restrictions over western Cuba while keeping tighter flight prohibitions in place over eastern portions of the island following Monday's U.S. military strikes near Havana.",
+      "Air Force safety board personnel cordoned off the affected Tucson ramp sector to examine taxiway communications, ground-marshaling procedures, and aircraft telemetry as part of a standard Class A or Class B mishap investigation.",
+      "With extreme winter weather in the West, post-storm recovery in the East, and heightened military-aviation scrutiny in Arizona, federal transportation officials urged holiday travelers nationwide to confirm flight statuses before heading to airports.",
+      "Municipal emergency managers in Los Angeles also reminded residents to monitor flash-flood advisories and avoid coastal canyons as the New Year's Eve storm system moves inland."
+    ],
+    "image": "/uploads/news/tucson-f16-collision-la-nye-canceled-2026.jpg",
+    "categoryId": "cat-9",
+    "authorId": "auth-1",
+    "publishedAt": "2026-12-30T06:30:00.000Z",
+    "readingTime": 4,
+    "featured": true,
+    "trending": true,
+    "tags": [
+      "F-16",
+      "Tucson Airport",
+      "FAA",
+      "Los Angeles",
+      "New Year's Eve",
+      "Winter Storms",
+      "U.S. News"
+    ]
+  },
+  {
     "id": "art-2026-12-29-trump-orders-f35-airstrikes-havana-war-powers",
     "slug": "trump-orders-f35-airstrikes-havana-cuba-congress-war-powers",
     "title": "Trump Orders F-35 Precision Airstrikes on Havana Naval Shipyard as Congress Reignites War Powers Fight",
